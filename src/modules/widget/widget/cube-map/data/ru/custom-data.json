@@ -1,0 +1,194 @@
+[
+	[
+		{
+			"keys": [
+				"Емельяновский"
+			],
+			"values": [
+				0.5
+			],
+			"items": [],
+			"metadata": [
+				{
+					"columnName": "Процент замены",
+					"displayName": "Процент замены",
+					"tableName": "Постановление 779п",
+					"dataType": "Double",
+					"columnType": 1,
+					"min": null,
+					"max": null
+				}
+			],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Емельяновский"
+			],
+			"formattedValues": [
+				"50,0 %"
+			]
+		},
+		{
+			"keys": [
+				"Железнодорожный"
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Железнодорожный"
+			],
+			"formattedValues": [
+				"100,0 %"
+			]
+		},
+		{
+			"keys": [
+				"Кировский"
+			],
+			"values": [
+				0.6666666666666666
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Кировский"
+			],
+			"formattedValues": [
+				"66,7 %"
+			]
+		},
+		{
+			"keys": [
+				"Ленинский"
+			],
+			"values": [
+				0.75
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Ленинский"
+			],
+			"formattedValues": [
+				"75,0 %"
+			]
+		},
+		{
+			"keys": [
+				"Октябрьский"
+			],
+			"values": [
+				0.7083333333333334
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Октябрьский"
+			],
+			"formattedValues": [
+				"70,8 %"
+			]
+		},
+		{
+			"keys": [
+				"Свердловский"
+			],
+			"values": [
+				0.375
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Свердловский"
+			],
+			"formattedValues": [
+				"37,5 %"
+			]
+		},
+		{
+			"keys": [
+				"Советский"
+			],
+			"values": [
+				0.631578947368421
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Советский"
+			],
+			"formattedValues": [
+				"63,2 %"
+			]
+		},
+		{
+			"keys": [
+				"Солонцы"
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Солонцы"
+			],
+			"formattedValues": [
+				"100,0 %"
+			]
+		},
+		{
+			"keys": [
+				"Центральный"
+			],
+			"values": [
+				0.9090909090909091
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Район НП",
+				"Процент замены"
+			],
+			"formattedKeys": [
+				"Центральный"
+			],
+			"formattedValues": [
+				"90,9 %"
+			]
+		}
+	]
+]

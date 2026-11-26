@@ -1,0 +1,236 @@
+//
+// Check/radio
+//
+
+@mixin form-input-general-base($label: "label", $important: false) {
+	$postfix: "";
+	@if $important {
+		$postfix: " !important";
+	}
+	&:active + #{$label}:before {
+		filter: $form-check-input-active-filter;
+	}
+
+	&:focus + #{$label}:before {
+		border-color: $form-check-input-focus-border#{$postfix};
+		box-shadow: $form-check-input-focus-box-shadow;
+		outline: 0;
+	}
+
+	&[disabled], &:disabled {
+		&, + #{$label} {
+			pointer-events: none;
+		}
+
+		+ #{$label} {
+			cursor: default;
+			color: $form-check-input-disabled-checked-color#{$postfix};
+		}
+	}
+
+	+ #{$label} {
+		cursor: $form-check-label-cursor;
+		position: relative;
+		color: $form-check-label-color#{$postfix};
+		padding: 0 0 0 $form-check-padding-start;
+
+		&:before {
+			position: absolute;
+			display: inline-block;
+			width: $form-check-input-width;
+			height: $form-check-input-width;
+			top: 1px;
+			left: 0;
+			vertical-align: top;
+			appearance: none;
+			background-color: $form-check-input-bg#{$postfix};
+			border: $form-check-input-border#{$postfix};
+			print-color-adjust: exact; // Keep themed appearance for print
+		}
+	}
+}
+
+@mixin form-input-checkbox-base($label: "label", $important: false) {
+	$postfix: "";
+	@if $important {
+		$postfix: " !important";
+	}
+	&:checked + #{$label}:before {
+		color: $form-check-input-checked-bg#{$postfix};
+		background-color: $form-check-input-checked-border#{$postfix};
+		border-color: $form-check-input-checked-border#{$postfix};
+	}
+
+	// Use disabled attribute in addition of :disabled pseudo-class
+	// See: https://github.com/twbs/bootstrap/issues/28247
+	&[disabled], &:disabled {
+		&:not(:checked), &:checked {
+			+ #{$label}:before {
+				border-color: $form-check-input-disabled-checked-border#{$postfix};
+			}
+		}
+
+		&:checked + #{$label}:before {
+			color: $form-check-input-disabled-checked-bg#{$postfix};
+			background-color: $form-check-input-disabled-checked-border#{$postfix};
+		}
+	}
+
+	+ #{$label}:before {
+		content: $fa-var-check;
+		font-family: 'FontAwesome';
+		font-size: var(--dashboard-font-size-small-extra);
+		line-height: 14px;
+		color: transparent#{$postfix};
+		text-align: center;
+		@include border-radius($form-check-input-border-radius);
+	}
+}
+
+@mixin form-input-radio-base($label: "label", $important: false) {
+	$postfix: "";
+	@if $important {
+		$postfix: " !important";
+	}
+	&:checked {
+		+ #{$label}:before {
+			background-color: $form-check-input-checked-bg#{$postfix};
+			border-color: $form-check-input-checked-border#{$postfix};
+			border-width: 5px#{$postfix};
+		}
+	}
+
+	// Use disabled attribute in addition of :disabled pseudo-class
+	// See: https://github.com/twbs/bootstrap/issues/28247
+	&[disabled], &:disabled {
+		&:not(:checked), &:checked {
+			+ #{$label}:before {
+				border-color: $form-check-input-disabled-checked-border#{$postfix};
+			}
+		}
+
+		&:checked + #{$label}:before {
+			background-color: $form-check-input-disabled-checked-bg#{$postfix};
+		}
+	}
+
+	+ #{$label} {
+		&:before {
+			content: '';
+			// stylelint-disable-next-line property-disallowed-list
+			border-radius: $form-check-radio-border-radius;
+		}
+
+		&:after {
+			display: none;
+		}
+	}
+}
+
+.form-check {
+	display: block;
+	min-height: $form-check-min-height;
+	margin-bottom: $form-check-margin-bottom;
+}
+
+.form-check-input {
+	display: none;
+
+	&[type="checkbox"] {
+		@include form-input-checkbox-base(".form-check-label");
+	}
+
+	&[type="radio"] {
+		@include form-input-radio-base(".form-check-label");
+	}
+
+	@include form-input-general-base(".form-check-label");
+}
+
+.magic-radio {
+	display: none;
+
+	&[type="radio"] {
+		@include form-input-radio-base("label", true);
+	}
+
+	@include form-input-general-base("label", true);
+}
+
+//
+// Switch
+//
+
+.form-switch .form-check-input {
+	&:checked + .form-check-label {
+		&:after {
+			left: ($form-switch-width - ($form-check-input-width - 8px) - (($form-check-input-width * 0.5) - (($form-check-input-width - 8px) * 0.5)));
+			background-color: $form-check-input-checked-bg;
+		}
+	}
+
+	&[disabled], &:disabled {
+		&:not(:checked) + .form-check-label:after {
+			background-color: $form-check-input-disabled-checked-border;
+		}
+
+		&:checked + .form-check-label:after {
+			background-color: $form-check-input-disabled-checked-bg;
+		}
+	}
+
+	+ .form-check-label {
+		padding: 0 0 0 $form-switch-padding-start;
+
+		&:before, &:after {
+			@include transition($form-switch-transition);
+			content: '';
+		}
+
+		&:before {
+			width: $form-switch-width;
+			height: $form-check-input-width;
+			font-family: var(--dashboard-font-family);
+			left: 0;
+			border-radius: $form-switch-border-radius;
+		}
+
+		&:after {
+			position: absolute;
+			width: $form-check-input-width - 8px;
+			height: $form-check-input-width - 8px;
+			top: (($form-check-input-width * 0.5) - (($form-check-input-width - 8px) * 0.5)) + 1;
+			left: (($form-check-input-width * 0.5) - (($form-check-input-width - 8px) * 0.5));
+			background-color: $form-check-input-border-color;
+			border-radius: $form-check-radio-border-radius;
+		}
+	}
+}
+
+.form-check-inline {
+	display: inline-block;
+	margin-right: $form-check-inline-margin-end;
+}
+
+.btn-check {
+	position: absolute;
+	clip: rect(0, 0, 0, 0);
+	pointer-events: none;
+
+	&[disabled],
+	&:disabled {
+		+ .btn {
+			pointer-events: none;
+			filter: none;
+			opacity: $form-check-btn-check-disabled-opacity;
+		}
+	}
+}
+
+@if $enable-dark-mode {
+	@include color-mode(dark) {
+		.form-switch .form-check-input:not(:checked):not(:focus) {
+			--#{$prefix}form-switch-bg: #{escape-svg($form-switch-bg-image-dark)};
+		}
+	}
+}

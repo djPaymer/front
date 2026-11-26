@@ -1,0 +1,268 @@
+@use 'sass:color';
+@use "sass:math";
+
+@mixin generate-var-grid-columns($columns: 12, $container: 1860px) {
+	@if $columns > 0 {
+		@for $i from 1 through $columns {
+			--dashboard-grid-col-#{$i}: #{round(calc($container * ($i / $columns)))};
+		}
+	}
+}
+
+@mixin generate-col-grid-columns($columns: 12, $container: 1860px) {
+	@if $columns > 0 {
+		@for $i from 1 through $columns {
+			.col-container-#{$i} {
+				width: var(--dashboard-grid-col-#{$i});
+			}
+		}
+	}
+}
+
+@mixin generate-highcharts-color-palette($colorPalette: ()) {
+	@each $key, $color in $colorPalette {
+		.highcharts-series {
+			&.highcharts-bar-series.highcharts-series-#{$key},
+			&.highcharts-column-series.highcharts-series-#{$key} {
+				rect, .highcharts-point {
+					fill: #{$color} !important;
+					stroke: none !important;
+					stroke-width: 0 !important;
+				}
+			}
+
+			&.highcharts-pie-series .highcharts-color-#{$key} {
+				fill: #{$color} !important;
+				stroke: none !important;
+				stroke-width: 0 !important;
+			}
+		}
+
+		.highcharts-data-labels {
+			&.highcharts-pie-series .highcharts-data-label-connector.highcharts-color-#{$key} {
+				stroke: #{$color} !important;
+			}
+		}
+
+		.highcharts-legend-item {
+			&.highcharts-bar-series.highcharts-series-#{$key},
+			&.highcharts-column-series.highcharts-series-#{$key},
+			&.highcharts-pie-series.highcharts-color-#{$key} {
+				rect, .highcharts-point {
+					fill: #{$color} !important;
+					stroke: none !important;
+					stroke-width: 0 !important;
+				}
+			}
+		}
+	}
+}
+
+@mixin helper-table-value-classes($min: 50, $max: 500, $step: 5) {
+	@for $i from (math.div($min, $step)) through (math.div($max, $step)) {
+		$val-int: $i * $step;
+		$val: $val-int * 1px;
+		.w-fixed-#{$val-int} {
+			width: #{$val};
+		}
+
+		table {
+			th, td {
+				&.w-fixed-#{$val-int} {
+					width: #{$val};
+					min-width: #{$val};
+					max-width: #{$val};
+				}
+
+				&.miw-stretch-#{$val-int} {
+					min-width: #{$val};
+				}
+
+				&.maw-stretch-#{$val-int} {
+					max-width: #{$val};
+				}
+			}
+		}
+	}
+}
+
+@mixin helper-table-percent-classes($min: 5, $max: 100, $step: 5) {
+	@for $i from (math.div($min, $step)) through (math.div($max, $step)) {
+		$val-int: $i * $step;
+		$val: $val-int * 1%;
+		table {
+			th, td {
+				&.w-stretch-#{$val-int} {
+					width: #{$val};
+				}
+			}
+		}
+	}
+}
+
+@function hex-to-rgb($color) {
+	@return rgb(color.red($color), color.green($color), color.blue($color));
+}
+
+@function hex-to-rgba($color, $opacity) {
+	@return rgba(color.red($color), color.green($color), color.blue($color), $opacity);
+}
+
+@function lighten($color, $amount) {
+	@return color.scale($color, $lightness: $amount);
+}
+
+@function darken($color, $amount) {
+	@return color.darken($color, $amount);
+}
+
+@mixin form-control($important: false) {
+	$postfix: "";
+	@if $important {
+		$postfix: " !important";
+	}
+	display: block;
+	width: 100%;
+	padding: $input-padding-y $input-padding-x#{$postfix};
+	font-family: $input-font-family#{$postfix};
+	font-size: $input-font-size#{$postfix};
+	font-weight: $input-font-weight#{$postfix};
+	line-height: $input-line-height#{$postfix};
+	color: $input-color#{$postfix};
+	appearance: none; // Fix appearance for date inputs in Safari
+	background-color: $input-bg#{$postfix};
+	background-clip: padding-box;
+	border: $input-border-width solid $input-border-color#{$postfix};
+
+	// Note: This has no effect on <select>s in some browsers, due to the limited stylability of `<select>`s in CSS.
+	border-radius: $input-border-radius#{$postfix};
+
+	@include box-shadow($input-box-shadow);
+	@include transition($input-transition);
+
+	&[type="file"] {
+		overflow: hidden; // prevent pseudo element button overlap
+
+		&:not(:disabled):not([readonly]) {
+			cursor: pointer;
+		}
+	}
+
+	// Customize the `:focus` state to imitate native WebKit styles.
+	&:focus, &:focus-visible {
+		color: $input-focus-color#{$postfix};
+		background-color: $input-focus-bg#{$postfix};
+		border-color: $input-focus-border-color#{$postfix};
+		outline: 0;
+		@if $enable-shadows {
+			@include box-shadow($input-box-shadow, $input-focus-box-shadow);
+		} @else {
+			// Avoid using mixin so we can pass custom focus shadow properly
+			box-shadow: $input-focus-box-shadow;
+		}
+	}
+
+	&::-webkit-date-and-time-value {
+		// On Android Chrome, form-control's "width: 100%" makes the input width too small
+		// Tested under Android 11 / Chrome 89, Android 12 / Chrome 100, Android 13 / Chrome 109
+		//
+		// On iOS Safari, form-control's "appearance: none" + "width: 100%" makes the input width too small
+		// Tested under iOS 16.2 / Safari 16.2
+		min-width: 85px; // Seems to be a good minimum safe width
+
+		// Add some height to date inputs on iOS
+		// https://github.com/twbs/bootstrap/issues/23307
+		// TODO: we can remove this workaround once https://bugs.webkit.org/show_bug.cgi?id=198959 is resolved
+		// Multiply line-height by 1em if it has no unit
+		height: $input-line-height;
+
+		// Android Chrome type="date" is taller than the other inputs
+		// because of "margin: 1px 24px 1px 4px" inside the shadow DOM
+		// Tested under Android 11 / Chrome 89, Android 12 / Chrome 100, Android 13 / Chrome 109
+		margin: 0;
+	}
+
+	// Prevent excessive date input height in Webkit
+	// https://github.com/twbs/bootstrap/issues/34433
+	&::-webkit-datetime-edit {
+		display: block;
+		padding: 0;
+	}
+
+	// Placeholder
+	&::placeholder {
+		color: $input-placeholder-color;
+		// Override Firefox's unusual default opacity; see https://github.com/twbs/bootstrap/pull/11526.
+		opacity: 1;
+	}
+
+	// Disabled inputs
+	//
+	// HTML5 says that controls under a fieldset > legend:first-child won't be
+	// disabled if the fieldset is disabled. Due to implementation difficulty, we
+	// don't honor that edge case; we style them as disabled anyway.
+	&[disabled], &:disabled {
+		cursor: not-allowed;
+		color: $input-disabled-color#{$postfix};
+		background-color: $input-disabled-bg#{$postfix};
+		border-color: $input-disabled-border-color#{$postfix};
+		// iOS fix for unreadable disabled content; see https://github.com/twbs/bootstrap/issues/11655.
+		opacity: 1;
+
+		&::placeholder {
+			color: $input-disabled-color#{$postfix};
+		}
+	}
+
+	// File input buttons theming
+	&::file-selector-button {
+		padding: $input-padding-y $input-padding-x;
+		margin: (-$input-padding-y) (-$input-padding-x);
+		margin-inline-end: $input-padding-x;
+		color: $form-file-button-color;
+		@include gradient-bg($form-file-button-bg);
+		pointer-events: none;
+		border-color: inherit;
+		border-style: solid;
+		border-width: 0;
+		border-inline-end-width: $input-border-width;
+		border-radius: 0; // stylelint-disable-line property-disallowed-list
+		@include transition($btn-transition);
+	}
+
+	&:hover:not(:disabled):not([readonly])::file-selector-button {
+		background-color: $form-file-button-hover-bg;
+	}
+}
+
+@mixin form-control-alt($important: false) {
+	$postfix: "";
+	@if $important {
+		$postfix: " !important";
+	}
+	color: $alt-input-color#{$postfix};
+	background-color: $alt-input-bg#{$postfix};
+	border: $input-border-width solid $alt-input-border-color#{$postfix};
+
+	&:focus, &:focus-visible {
+		color: $alt-input-focus-color#{$postfix};
+		background-color: $alt-input-focus-bg#{$postfix};
+		border-color: $alt-input-focus-border-color#{$postfix};
+	}
+
+	// Placeholder
+	&::placeholder {
+		color: $alt-input-placeholder-color;
+	}
+
+	// Disabled inputs
+	&[disabled], &:disabled {
+		color: $alt-input-disabled-color#{$postfix};
+		background-color: $alt-input-disabled-bg#{$postfix};
+		border-color: $alt-input-disabled-border-color#{$postfix};
+
+		&::placeholder {
+			color: $alt-input-disabled-color#{$postfix};
+		}
+	}
+}

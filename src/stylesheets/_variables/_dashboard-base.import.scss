@@ -1,0 +1,40 @@
+@use "sass:math" as *;
+
+@forward "dashboard-base" as template-*  with (
+	$vars: (
+		"grid": (
+			"breakpoints": 1920px,
+			"container": 1860px,
+			"columns": 12,
+			"padding": 20px
+		),
+		"module-size": 4px,
+		"font-family": 'Open Sans',
+		"font-size": 16px,
+		"ratio": (
+			"font-size": (
+				"x2": 2,
+				"h1": 1.75,
+				"h2": 1.5,
+				"lg": 1.25,
+				"base": 1,
+				"sm": 0.875,
+				"xs": 0.75
+			),
+			"line-height": (
+				"x2": div(50, 32),
+				"h1": div(44, 28),
+				"h2": div(28, 24),
+				"lg": 1.2,
+				"base": 1.25,
+				"sm": div(20, 14),
+				"xs": div(20, 12)
+			)
+		),
+		"weight": (
+			"bold": 600,
+			"medium": 500,
+			"normal": 400
+		)
+	)
+);

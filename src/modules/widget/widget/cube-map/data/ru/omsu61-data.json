@@ -1,0 +1,3404 @@
+[
+	[
+		{
+			"keys": [
+				"Адм. Абанского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [
+				{
+					"columnName": "CallResult",
+					"displayName": "Всего сообщений в статусе ВЫПОЛНЕНО",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				},
+				{
+					"columnName": "CallServed",
+					"displayName": "Получена обратная связь",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				},
+				{
+					"columnName": "Contentment",
+					"displayName": "Заявитель удовлетворен",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				},
+				{
+					"columnName": "Удовлетворенность",
+					"displayName": "% удовлетворенности",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Double",
+					"columnType": 2,
+					"min": null,
+					"max": null
+				}
+			],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Абанского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Ачинского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Ачинского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Березовского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Березовского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Большемуртинского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Большемуртинского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Большеулуйского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Большеулуйского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Емельяновского р-на"
+			],
+			"values": [
+				2,
+				1,
+				1,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Емельяновского р-на"
+			],
+			"formattedValues": [
+				"2",
+				"1",
+				"1",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Ермаковского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Ермаковского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. ЗАТО г. Железногорск"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. ЗАТО г. Железногорск"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. ЗАТО г. Зеленогорск"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. ЗАТО г. Зеленогорск"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Ирбейского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Ирбейского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Казачинского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Казачинского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Канского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Канского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Курагинского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Курагинского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Минусинского р-на"
+			],
+			"values": [
+				1,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Минусинского р-на"
+			],
+			"formattedValues": [
+				"1",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Мотыгинского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Мотыгинского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Назаровского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Назаровского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Нижнеингашского р-на"
+			],
+			"values": [
+				1,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Нижнеингашского р-на"
+			],
+			"formattedValues": [
+				"1",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Северо-Енисейского м.о."
+			],
+			"values": [
+				1,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Северо-Енисейского м.о."
+			],
+			"formattedValues": [
+				"1",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. Ужурского р-на"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. Ужурского р-на"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Ачинска"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Ачинска"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Боготола"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Боготола"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Бородино"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Бородино"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Дивногорска"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Дивногорска"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Енисейска"
+			],
+			"values": [
+				1,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Енисейска"
+			],
+			"formattedValues": [
+				"1",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Канска"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Канска"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Красноярска"
+			],
+			"values": [
+				6,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Красноярска"
+			],
+			"formattedValues": [
+				"6",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Лесосибирска"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Лесосибирска"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Минусинска"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Минусинска"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Назарово"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Назарово"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Норильска"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Норильска"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		},
+		{
+			"keys": [
+				"Адм. г. Шарыпово"
+			],
+			"values": [
+				0,
+				0,
+				0,
+				"NaN"
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"CallResult",
+				"CallServed",
+				"Contentment",
+				"Удовлетворенность"
+			],
+			"formattedKeys": [
+				"Адм. г. Шарыпово"
+			],
+			"formattedValues": [
+				"0",
+				"0",
+				"0",
+				"NaN"
+			]
+		}
+	],
+	[
+		{
+			"keys": [
+				"Абанский р-н"
+			],
+			"values": [
+				24
+			],
+			"items": [],
+			"metadata": [
+				{
+					"columnName": "Status",
+					"displayName": "Status",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				}
+			],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Абанский р-н"
+			],
+			"formattedValues": [
+				"24"
+			]
+		},
+		{
+			"keys": [
+				"Ачинский р-н"
+			],
+			"values": [
+				15
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Ачинский р-н"
+			],
+			"formattedValues": [
+				"15"
+			]
+		},
+		{
+			"keys": [
+				"Балахтинский р-н"
+			],
+			"values": [
+				25
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Балахтинский р-н"
+			],
+			"formattedValues": [
+				"25"
+			]
+		},
+		{
+			"keys": [
+				"Березовский р-н"
+			],
+			"values": [
+				61
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Березовский р-н"
+			],
+			"formattedValues": [
+				"61"
+			]
+		},
+		{
+			"keys": [
+				"Бирилюсский м.о."
+			],
+			"values": [
+				12
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Бирилюсский м.о."
+			],
+			"formattedValues": [
+				"12"
+			]
+		},
+		{
+			"keys": [
+				"Боготольский м.о."
+			],
+			"values": [
+				7
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Боготольский м.о."
+			],
+			"formattedValues": [
+				"7"
+			]
+		},
+		{
+			"keys": [
+				"Богучанский р-н"
+			],
+			"values": [
+				30
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Богучанский р-н"
+			],
+			"formattedValues": [
+				"30"
+			]
+		},
+		{
+			"keys": [
+				"Большемуртинский р-н"
+			],
+			"values": [
+				18
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Большемуртинский р-н"
+			],
+			"formattedValues": [
+				"18"
+			]
+		},
+		{
+			"keys": [
+				"Большеулуйский р-н"
+			],
+			"values": [
+				14
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Большеулуйский р-н"
+			],
+			"formattedValues": [
+				"14"
+			]
+		},
+		{
+			"keys": [
+				"Дзержинский р-н"
+			],
+			"values": [
+				11
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Дзержинский р-н"
+			],
+			"formattedValues": [
+				"11"
+			]
+		},
+		{
+			"keys": [
+				"Емельяновский р-н"
+			],
+			"values": [
+				68
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Емельяновский р-н"
+			],
+			"formattedValues": [
+				"68"
+			]
+		},
+		{
+			"keys": [
+				"Енисейский р-н"
+			],
+			"values": [
+				14
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Енисейский р-н"
+			],
+			"formattedValues": [
+				"14"
+			]
+		},
+		{
+			"keys": [
+				"Ермаковский р-н"
+			],
+			"values": [
+				29
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Ермаковский р-н"
+			],
+			"formattedValues": [
+				"29"
+			]
+		},
+		{
+			"keys": [
+				"ЗАТО г. Железногорск"
+			],
+			"values": [
+				111
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"ЗАТО г. Железногорск"
+			],
+			"formattedValues": [
+				"111"
+			]
+		},
+		{
+			"keys": [
+				"ЗАТО г. Зеленогорск"
+			],
+			"values": [
+				53
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"ЗАТО г. Зеленогорск"
+			],
+			"formattedValues": [
+				"53"
+			]
+		},
+		{
+			"keys": [
+				"ЗАТО п. Солнечный"
+			],
+			"values": [
+				4
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"ЗАТО п. Солнечный"
+			],
+			"formattedValues": [
+				"4"
+			]
+		},
+		{
+			"keys": [
+				"Идринский р-н"
+			],
+			"values": [
+				6
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Идринский р-н"
+			],
+			"formattedValues": [
+				"6"
+			]
+		},
+		{
+			"keys": [
+				"Иланский м.о."
+			],
+			"values": [
+				21
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Иланский м.о."
+			],
+			"formattedValues": [
+				"21"
+			]
+		},
+		{
+			"keys": [
+				"Ирбейский р-н"
+			],
+			"values": [
+				16
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Ирбейский р-н"
+			],
+			"formattedValues": [
+				"16"
+			]
+		},
+		{
+			"keys": [
+				"Казачинский р-н"
+			],
+			"values": [
+				9
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Казачинский р-н"
+			],
+			"formattedValues": [
+				"9"
+			]
+		},
+		{
+			"keys": [
+				"Канский р-н"
+			],
+			"values": [
+				7
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Канский р-н"
+			],
+			"formattedValues": [
+				"7"
+			]
+		},
+		{
+			"keys": [
+				"Каратузский р-н"
+			],
+			"values": [
+				20
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Каратузский р-н"
+			],
+			"formattedValues": [
+				"20"
+			]
+		},
+		{
+			"keys": [
+				"Кежемский р-н"
+			],
+			"values": [
+				17
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Кежемский р-н"
+			],
+			"formattedValues": [
+				"17"
+			]
+		},
+		{
+			"keys": [
+				"Козульский м.о."
+			],
+			"values": [
+				7
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Козульский м.о."
+			],
+			"formattedValues": [
+				"7"
+			]
+		},
+		{
+			"keys": [
+				"Краснотуранский р-н"
+			],
+			"values": [
+				11
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Краснотуранский р-н"
+			],
+			"formattedValues": [
+				"11"
+			]
+		},
+		{
+			"keys": [
+				"Курагинский р-н"
+			],
+			"values": [
+				61
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Курагинский р-н"
+			],
+			"formattedValues": [
+				"61"
+			]
+		},
+		{
+			"keys": [
+				"Манский р-н"
+			],
+			"values": [
+				12
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Манский р-н"
+			],
+			"formattedValues": [
+				"12"
+			]
+		},
+		{
+			"keys": [
+				"Минусинский р-н"
+			],
+			"values": [
+				23
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Минусинский р-н"
+			],
+			"formattedValues": [
+				"23"
+			]
+		},
+		{
+			"keys": [
+				"Мотыгинский р-н"
+			],
+			"values": [
+				18
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Мотыгинский р-н"
+			],
+			"formattedValues": [
+				"18"
+			]
+		},
+		{
+			"keys": [
+				"Назаровский р-н"
+			],
+			"values": [
+				20
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Назаровский р-н"
+			],
+			"formattedValues": [
+				"20"
+			]
+		},
+		{
+			"keys": [
+				"Нижнеингашский р-н"
+			],
+			"values": [
+				37
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Нижнеингашский р-н"
+			],
+			"formattedValues": [
+				"37"
+			]
+		},
+		{
+			"keys": [
+				"Новоселовский м.о."
+			],
+			"values": [
+				6
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Новоселовский м.о."
+			],
+			"formattedValues": [
+				"6"
+			]
+		},
+		{
+			"keys": [
+				"Партизанский р-н"
+			],
+			"values": [
+				10
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Партизанский р-н"
+			],
+			"formattedValues": [
+				"10"
+			]
+		},
+		{
+			"keys": [
+				"Пировский м.о."
+			],
+			"values": [
+				3
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Пировский м.о."
+			],
+			"formattedValues": [
+				"3"
+			]
+		},
+		{
+			"keys": [
+				"Рыбинский р-н"
+			],
+			"values": [
+				27
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Рыбинский р-н"
+			],
+			"formattedValues": [
+				"27"
+			]
+		},
+		{
+			"keys": [
+				"Саянский р-н"
+			],
+			"values": [
+				5
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Саянский р-н"
+			],
+			"formattedValues": [
+				"5"
+			]
+		},
+		{
+			"keys": [
+				"Северо-Енисейский м.о."
+			],
+			"values": [
+				14
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Северо-Енисейский м.о."
+			],
+			"formattedValues": [
+				"14"
+			]
+		},
+		{
+			"keys": [
+				"Сухобузимский р-н"
+			],
+			"values": [
+				12
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Сухобузимский р-н"
+			],
+			"formattedValues": [
+				"12"
+			]
+		},
+		{
+			"keys": [
+				"Таймырский Долгано-Ненецкий м.р-н"
+			],
+			"values": [
+				46
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Таймырский Долгано-Ненецкий м.р-н"
+			],
+			"formattedValues": [
+				"46"
+			]
+		},
+		{
+			"keys": [
+				"Тасеевский р-н"
+			],
+			"values": [
+				7
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Тасеевский р-н"
+			],
+			"formattedValues": [
+				"7"
+			]
+		},
+		{
+			"keys": [
+				"Туруханский р-н"
+			],
+			"values": [
+				31
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Туруханский р-н"
+			],
+			"formattedValues": [
+				"31"
+			]
+		},
+		{
+			"keys": [
+				"Тюхтетский м.о."
+			],
+			"values": [
+				4
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Тюхтетский м.о."
+			],
+			"formattedValues": [
+				"4"
+			]
+		},
+		{
+			"keys": [
+				"Ужурский р-н"
+			],
+			"values": [
+				34
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Ужурский р-н"
+			],
+			"formattedValues": [
+				"34"
+			]
+		},
+		{
+			"keys": [
+				"Уярский р-н"
+			],
+			"values": [
+				17
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Уярский р-н"
+			],
+			"formattedValues": [
+				"17"
+			]
+		},
+		{
+			"keys": [
+				"Шарыповский м.о."
+			],
+			"values": [
+				17
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Шарыповский м.о."
+			],
+			"formattedValues": [
+				"17"
+			]
+		},
+		{
+			"keys": [
+				"Шушенский р-н"
+			],
+			"values": [
+				36
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Шушенский р-н"
+			],
+			"formattedValues": [
+				"36"
+			]
+		},
+		{
+			"keys": [
+				"Эвенкийский м.р-н"
+			],
+			"values": [
+				31
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"Эвенкийский м.р-н"
+			],
+			"formattedValues": [
+				"31"
+			]
+		},
+		{
+			"keys": [
+				"г. Ачинск"
+			],
+			"values": [
+				144
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Ачинск"
+			],
+			"formattedValues": [
+				"144"
+			]
+		},
+		{
+			"keys": [
+				"г. Боготол"
+			],
+			"values": [
+				31
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Боготол"
+			],
+			"formattedValues": [
+				"31"
+			]
+		},
+		{
+			"keys": [
+				"г. Бородино"
+			],
+			"values": [
+				19
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Бородино"
+			],
+			"formattedValues": [
+				"19"
+			]
+		},
+		{
+			"keys": [
+				"г. Дивногорск"
+			],
+			"values": [
+				33
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Дивногорск"
+			],
+			"formattedValues": [
+				"33"
+			]
+		},
+		{
+			"keys": [
+				"г. Енисейск"
+			],
+			"values": [
+				42
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Енисейск"
+			],
+			"formattedValues": [
+				"42"
+			]
+		},
+		{
+			"keys": [
+				"г. Канск"
+			],
+			"values": [
+				148
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Канск"
+			],
+			"formattedValues": [
+				"148"
+			]
+		},
+		{
+			"keys": [
+				"г. Красноярск"
+			],
+			"values": [
+				1492
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Красноярск"
+			],
+			"formattedValues": [
+				"1492"
+			]
+		},
+		{
+			"keys": [
+				"г. Лесосибирск"
+			],
+			"values": [
+				67
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Лесосибирск"
+			],
+			"formattedValues": [
+				"67"
+			]
+		},
+		{
+			"keys": [
+				"г. Минусинск"
+			],
+			"values": [
+				115
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Минусинск"
+			],
+			"formattedValues": [
+				"115"
+			]
+		},
+		{
+			"keys": [
+				"г. Назарово"
+			],
+			"values": [
+				56
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Назарово"
+			],
+			"formattedValues": [
+				"56"
+			]
+		},
+		{
+			"keys": [
+				"г. Норильск"
+			],
+			"values": [
+				252
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Норильск"
+			],
+			"formattedValues": [
+				"252"
+			]
+		},
+		{
+			"keys": [
+				"г. Сосновоборск"
+			],
+			"values": [
+				49
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Сосновоборск"
+			],
+			"formattedValues": [
+				"49"
+			]
+		},
+		{
+			"keys": [
+				"г. Шарыпово"
+			],
+			"values": [
+				68
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"г. Шарыпово"
+			],
+			"formattedValues": [
+				"68"
+			]
+		},
+		{
+			"keys": [
+				"п. Кедровый"
+			],
+			"values": [
+				8
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Applicant",
+				"Status"
+			],
+			"formattedKeys": [
+				"п. Кедровый"
+			],
+			"formattedValues": [
+				"8"
+			]
+		}
+	],
+	[
+		{
+			"keys": [
+				"Абанский район "
+			],
+			"values": [
+				0.80817366
+			],
+			"items": [],
+			"metadata": [
+				{
+					"columnName": "Рейтинг ГИС ГМП",
+					"displayName": "Достигнуто",
+					"tableName": "Рейтинг ГИС ГМП карта",
+					"dataType": "Double",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				}
+			],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Абанский район "
+			],
+			"formattedValues": [
+				"81 %"
+			]
+		},
+		{
+			"keys": [
+				"Ачинский район "
+			],
+			"values": [
+				0.7272417
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Ачинский район "
+			],
+			"formattedValues": [
+				"73 %"
+			]
+		},
+		{
+			"keys": [
+				"Балахтинский район "
+			],
+			"values": [
+				0.93015
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Балахтинский район "
+			],
+			"formattedValues": [
+				"93 %"
+			]
+		},
+		{
+			"keys": [
+				"Березовский район "
+			],
+			"values": [
+				0.62403333
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Березовский район "
+			],
+			"formattedValues": [
+				"62 %"
+			]
+		},
+		{
+			"keys": [
+				"Бирилюсский район "
+			],
+			"values": [
+				0.86712855
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Бирилюсский район "
+			],
+			"formattedValues": [
+				"87 %"
+			]
+		},
+		{
+			"keys": [
+				"Боготольский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Боготольский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Богучанский район "
+			],
+			"values": [
+				0.9469304
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Богучанский район "
+			],
+			"formattedValues": [
+				"95 %"
+			]
+		},
+		{
+			"keys": [
+				"Большемуртинский район "
+			],
+			"values": [
+				0.9890357
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Большемуртинский район "
+			],
+			"formattedValues": [
+				"99 %"
+			]
+		},
+		{
+			"keys": [
+				"Большеулуйский район "
+			],
+			"values": [
+				0.6915
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Большеулуйский район "
+			],
+			"formattedValues": [
+				"69 %"
+			]
+		},
+		{
+			"keys": [
+				"Дзержинский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Дзержинский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Емельяновский район "
+			],
+			"values": [
+				0.82200664
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Емельяновский район "
+			],
+			"formattedValues": [
+				"82 %"
+			]
+		},
+		{
+			"keys": [
+				"Енисейский район "
+			],
+			"values": [
+				0.93346
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Енисейский район "
+			],
+			"formattedValues": [
+				"93 %"
+			]
+		},
+		{
+			"keys": [
+				"Ермаковский район "
+			],
+			"values": [
+				0.88567144
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Ермаковский район "
+			],
+			"formattedValues": [
+				"89 %"
+			]
+		},
+		{
+			"keys": [
+				"ЗАТО г. Железногорск "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"ЗАТО г. Железногорск "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"ЗАТО г. Зеленогорск "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"ЗАТО г. Зеленогорск "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"ЗАТО п. Солнечный "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"ЗАТО п. Солнечный "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Идринский район "
+			],
+			"values": [
+				0.8352069
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Идринский район "
+			],
+			"formattedValues": [
+				"84 %"
+			]
+		},
+		{
+			"keys": [
+				"Иланский район "
+			],
+			"values": [
+				0.7735
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Иланский район "
+			],
+			"formattedValues": [
+				"77 %"
+			]
+		},
+		{
+			"keys": [
+				"Ирбейский район "
+			],
+			"values": [
+				0.9133111
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Ирбейский район "
+			],
+			"formattedValues": [
+				"91 %"
+			]
+		},
+		{
+			"keys": [
+				"Казачинский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Казачинский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Канский район "
+			],
+			"values": [
+				0.571
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Канский район "
+			],
+			"formattedValues": [
+				"57 %"
+			]
+		},
+		{
+			"keys": [
+				"Каратузский район "
+			],
+			"values": [
+				0.86909336
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Каратузский район "
+			],
+			"formattedValues": [
+				"87 %"
+			]
+		},
+		{
+			"keys": [
+				"Кежемский район "
+			],
+			"values": [
+				0.73594445
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Кежемский район "
+			],
+			"formattedValues": [
+				"74 %"
+			]
+		},
+		{
+			"keys": [
+				"Козульский район "
+			],
+			"values": [
+				0.6465875
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Козульский район "
+			],
+			"formattedValues": [
+				"65 %"
+			]
+		},
+		{
+			"keys": [
+				"Краснотуранский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Краснотуранский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Курагинский район "
+			],
+			"values": [
+				0.8850833
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Курагинский район "
+			],
+			"formattedValues": [
+				"89 %"
+			]
+		},
+		{
+			"keys": [
+				"Манский район "
+			],
+			"values": [
+				0.7898857
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Манский район "
+			],
+			"formattedValues": [
+				"79 %"
+			]
+		},
+		{
+			"keys": [
+				"Минусинский район "
+			],
+			"values": [
+				0.87694
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Минусинский район "
+			],
+			"formattedValues": [
+				"88 %"
+			]
+		},
+		{
+			"keys": [
+				"Мотыгинский район "
+			],
+			"values": [
+				0.1904
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Мотыгинский район "
+			],
+			"formattedValues": [
+				"19 %"
+			]
+		},
+		{
+			"keys": [
+				"Назаровский район "
+			],
+			"values": [
+				0.88524
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Назаровский район "
+			],
+			"formattedValues": [
+				"89 %"
+			]
+		},
+		{
+			"keys": [
+				"Нижнеингашский район "
+			],
+			"values": [
+				0.9566889
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Нижнеингашский район "
+			],
+			"formattedValues": [
+				"96 %"
+			]
+		},
+		{
+			"keys": [
+				"Новоселовский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Новоселовский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Партизанский район "
+			],
+			"values": [
+				0.84305453
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Партизанский район "
+			],
+			"formattedValues": [
+				"84 %"
+			]
+		},
+		{
+			"keys": [
+				"Пировский муниципальный округ "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Пировский муниципальный округ "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Рыбинский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Рыбинский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Саянский район "
+			],
+			"values": [
+				0.51162857
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Саянский район "
+			],
+			"formattedValues": [
+				"51 %"
+			]
+		},
+		{
+			"keys": [
+				"Северо-Енисейский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Северо-Енисейский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Сухобузимский район "
+			],
+			"values": [
+				0.55824167
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Сухобузимский район "
+			],
+			"formattedValues": [
+				"56 %"
+			]
+		},
+		{
+			"keys": [
+				"Таймырский Долгано-Ненецкий муниципальный район "
+			],
+			"values": [
+				0.8148231
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Таймырский Долгано-Ненецкий муниципальный район "
+			],
+			"formattedValues": [
+				"81 %"
+			]
+		},
+		{
+			"keys": [
+				"Тасеевский район "
+			],
+			"values": [
+				0.4
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Тасеевский район "
+			],
+			"formattedValues": [
+				"40 %"
+			]
+		},
+		{
+			"keys": [
+				"Туруханский район "
+			],
+			"values": [
+				0.6628231
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Туруханский район "
+			],
+			"formattedValues": [
+				"66 %"
+			]
+		},
+		{
+			"keys": [
+				"Тюхтетский муниципальный округ "
+			],
+			"values": [
+				0.70865
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Тюхтетский муниципальный округ "
+			],
+			"formattedValues": [
+				"71 %"
+			]
+		},
+		{
+			"keys": [
+				"Ужурский район "
+			],
+			"values": [
+				0.8691875
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Ужурский район "
+			],
+			"formattedValues": [
+				"87 %"
+			]
+		},
+		{
+			"keys": [
+				"Уярский район "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Уярский район "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Шарыповский муниципальный округ "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Шарыповский муниципальный округ "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"Шушенский район "
+			],
+			"values": [
+				0.78245455
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Шушенский район "
+			],
+			"formattedValues": [
+				"78 %"
+			]
+		},
+		{
+			"keys": [
+				"Эвенкийский муниципальный район "
+			],
+			"values": [
+				0.75205654
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"Эвенкийский муниципальный район "
+			],
+			"formattedValues": [
+				"75 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Ачинск "
+			],
+			"values": [
+				0.9057143
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Ачинск "
+			],
+			"formattedValues": [
+				"91 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Боготол "
+			],
+			"values": [
+				0.8177
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Боготол "
+			],
+			"formattedValues": [
+				"82 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Бородино "
+			],
+			"values": [
+				0.9863
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Бородино "
+			],
+			"formattedValues": [
+				"99 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Дивногорск "
+			],
+			"values": [
+				0.9007667
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Дивногорск "
+			],
+			"formattedValues": [
+				"90 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Енисейск "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Енисейск "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Канск "
+			],
+			"values": [
+				0.97916
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Канск "
+			],
+			"formattedValues": [
+				"98 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Красноярск "
+			],
+			"values": [
+				0.9174167
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Красноярск "
+			],
+			"formattedValues": [
+				"92 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Лесосибирск "
+			],
+			"values": [
+				0.6
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Лесосибирск "
+			],
+			"formattedValues": [
+				"60 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Минусинск "
+			],
+			"values": [
+				0.76404
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Минусинск "
+			],
+			"formattedValues": [
+				"76 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Назарово "
+			],
+			"values": [
+				0.7913
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Назарово "
+			],
+			"formattedValues": [
+				"79 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Норильск "
+			],
+			"values": [
+				0.89014447
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Норильск "
+			],
+			"formattedValues": [
+				"89 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Сосновоборск "
+			],
+			"values": [
+				0.75
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Сосновоборск "
+			],
+			"formattedValues": [
+				"75 %"
+			]
+		},
+		{
+			"keys": [
+				"г. Шарыпово "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"г. Шарыпово "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		},
+		{
+			"keys": [
+				"п. Кедровый "
+			],
+			"values": [
+				1
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Наименование муниципального образования",
+				"Рейтинг ГИС ГМП"
+			],
+			"formattedKeys": [
+				"п. Кедровый "
+			],
+			"formattedValues": [
+				"100 %"
+			]
+		}
+	]
+]

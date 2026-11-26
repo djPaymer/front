@@ -1,0 +1,214 @@
+@import "isolation-main-widgets";
+
+dl {
+	display: flex;
+	flex-wrap: wrap;
+	width: 100%;
+
+	> dt {
+		width: 100 / 3 * 1%;
+		padding-right: ($grid-gutter-width * 0.5);
+
+		+ dd {
+			width: 100 / 3 * 2%;
+			padding-left: ($grid-gutter-width * 0.5);
+		}
+	}
+
+	> dd {
+		width: 100%;
+
+		&:last-child, > p:last-child {
+			margin-bottom: 0;
+		}
+	}
+}
+
+a.va-widget-header:not([href]) {
+	&, &:hover {
+		text-decoration: none !important;
+	}
+}
+
+[data-color-text] {
+	color: attr(data-color-text type(*));
+}
+
+[data-bs-toggle="tooltip"] * {
+	pointer-events: none;
+}
+
+.tooltip {
+	line-height: var(--dashboard-font-line-height-small);
+
+	.tooltip-arrow {
+		pointer-events: none;
+	}
+
+	.tooltip-inner--expanded {
+		width: auto;
+		margin-left: calc(#{$tooltip-padding-x} * -1);
+		margin-right: calc(#{$tooltip-padding-x} * -1);
+
+		table {
+			th, td {
+				padding: var(--dashboard-margin-small-extra) #{$tooltip-padding-x};
+			}
+		}
+	}
+
+	.map__tooltip {
+		&__body {
+			padding-top: var(--dashboard-margin-base);
+		}
+
+		&--series-name {
+			font-weight: var(--dashboard-font-weight-bold);
+			padding-right: var(--dashboard-margin-base);
+		}
+	}
+}
+
+.dropdown-menu {
+	max-width: $tooltip-max-width;
+
+	a, button {
+		&.dropdown-item {
+			@extend .btn;
+			@extend .btn--small;
+			color: inherit !important;
+			text-align: left !important;
+			padding-left: var(--dashboard-margin-base) !important;
+			padding-right: var(--dashboard-margin-base) !important;
+			background-color: transparent !important;
+
+			&:hover {
+				background-color: var(--dashboard-theme-elems-tooltip-bg-hover) !important;
+			}
+		}
+	}
+
+	.btn {
+		border-radius: var(--dashboard-border-radius-none);
+	}
+}
+
+.breadcrumb {
+	--dashboard-icon-btn-size-base: 28px;
+	flex-wrap: nowrap;
+	height: var(--dashboard-icon-btn-size-base);
+
+	.breadcrumb-item {
+		display: inline-block;
+		line-height: var(--dashboard-icon-btn-size-base);
+
+		&:not(.active) {
+			flex: 0 0 auto;
+		}
+
+		&.active {
+			flex: 1 1 auto;
+			@include text-truncate();
+
+			.text-truncate {
+				display: inline-block;
+				max-width: 100%;
+			}
+		}
+
+		&.dropdown {
+			width: calc(var(--dashboard-margin-small) + var(--dashboard-font-size-base) + var(--dashboard-icon-btn-size-base));
+		}
+
+		.breadcrumb-link {
+			vertical-align: top;
+		}
+
+		+ .breadcrumb-item {
+			position: relative;
+
+			&:before {
+				width: var(--dashboard-font-size-base);
+				font-family: 'FontAwesome';
+				line-height: var(--dashboard-icon-btn-size-base);
+				text-align: center;
+			}
+
+			&.active .text-truncate {
+				max-width: calc(100% - var(--dashboard-font-size-base));
+			}
+		}
+	}
+}
+
+.component-legend {
+	--size-base: var(--dashboard-margin-base);
+	--size-lg: var(--dashboard-margin-large);
+	--size-sm: var(--dashboard-margin-small);
+	--size-xs: var(--dashboard-margin-small-extra);
+
+	--component-legend-size-base: 24px;
+	--component-legend-size-lg: 32px;
+	--component-legend-size-sm: 18px;
+
+	--component-legend-size: var(--component-legend-size-base);
+
+	display: flex;
+	flex-wrap: wrap;
+	place-content: center;
+	width: 100%;
+	line-height: var(--component-legend-size);
+	margin: 0;
+	vertical-align: baseline;
+	gap: var(--size-base) var(--size-lg);
+
+	&:not(.component-legend--gradient) {
+		&:not(.component-legend--sm) {
+			--component-legend-size: var(--component-legend-size-base);
+		}
+
+		&.component-legend--sm {
+			--component-legend-size: var(--component-legend-size-sm);
+		}
+
+		& {
+			line-height: var(--dashboard-font-line-height-base);
+		}
+
+		.component-legend__item {
+			display: flex;
+			align-items: center;
+			height: inherit;
+			gap: 0 var(--size-sm);
+
+			&.component-legend__item--click {
+				cursor: pointer;
+
+				&:hover .component-legend__item--title {
+					color: $link-color;
+					text-decoration: $link-decoration;
+				}
+
+				&:active .component-legend__item--title {
+					color: $link-hover-color;
+					text-decoration: $link-hover-decoration;
+				}
+			}
+
+			.component-legend__item--point {
+				transform-origin: 50% 50%;
+				flex: 0 0 auto;
+				width: var(--component-legend-size);
+				height: var(--component-legend-size);
+				background-color: attr(data-color type(*));
+				border-radius: var(--dashboard-border-radius-base);
+			}
+
+			.component-legend__item--title {
+				flex: 1 1 auto;
+				width: auto;
+				color: var(--color-base-text);
+			}
+		}
+	}
+}

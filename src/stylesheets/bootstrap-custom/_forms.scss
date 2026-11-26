@@ -1,0 +1,17 @@
+@import "./forms/labels";
+@import "../bootstrap-5.3.3/forms/form-text";
+@import "./forms/form-control";
+// @import "../bootstrap-5.3.3/forms/form-select";
+@import "./forms/form-check";
+// @import "../bootstrap-5.3.3/forms/form-range";
+// @import "../bootstrap-5.3.3/forms/floating-labels";
+@import "../bootstrap-5.3.3/forms/input-group";
+// @import "../bootstrap-5.3.3/forms/validation";
+
+.form-label {
+	line-height: var(--dashboard-font-line-height-base);
+}
+
+.form-text {
+	line-height: var(--dashboard-font-line-height-small);
+}

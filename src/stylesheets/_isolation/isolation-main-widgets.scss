@@ -1,0 +1,16 @@
+@import "isolation-highcharts";
+@import "isolation-kpi";
+@import "isolation-leaflet";
+
+/* Cтили для виджетов - индикаторы */
+.indicator-widget {
+	.value-container > span:first-child {
+		color: var(--dashboard-theme-text-main) !important;
+	}
+
+	.target-container {
+		&, .distance {
+			color: var(--dashboard-theme-text-main) !important;
+		}
+	}
+}

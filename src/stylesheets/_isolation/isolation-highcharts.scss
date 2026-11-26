@@ -1,0 +1,126 @@
+/* Cтили для виджетов - диаграммы */
+.highcharts-container {
+	--highcharts-label-icon-size-base: 24px;
+	--highcharts-label-icon-size-lg: 32px;
+	--highcharts-label-icon-size-sm: 18px;
+	--highcharts-label-icon-font-size-base: 20px;
+	--highcharts-label-icon-font-size-lg: 28px;
+	--highcharts-label-icon-font-size-sm: 14px;
+
+	.highcharts-root, .highcharts-legend-item {
+		font-family: var(--dashboard-font-family) !important;
+		font-size: var(--dashboard-font-size-small) !important;
+	}
+
+	.highcharts-root {
+		width: 100%;
+	}
+
+	.highcharts-legend-item {
+		.highcharts-point {
+			rx: var(--dashboard-border-radius-base);
+			ry: var(--dashboard-border-radius-base);
+		}
+	}
+
+	.highcharts-tooltip {
+		.highcharts-tooltip-box {
+			&:not(.highcharts-shadow) {
+				fill: $tooltip-bg !important;
+				stroke: $tooltip-bg !important;
+			}
+
+			&.highcharts-shadow {
+				opacity: 0;
+			}
+		}
+
+		text {
+			font-size: $tooltip-font-size !important;
+			fill: var(--dashboard-theme-text-main) !important;
+
+			> * {
+				font-size: inherit !important;
+				fill: inherit !important;
+
+				&[style*="color:"][style*="fill:"]:not(:first-child) {
+					display: none;
+				}
+			}
+		}
+	}
+
+	.highcharts-axis-labels--icon {
+		--highcharts-label-icon-size: var(--highcharts-label-icon-size-base);
+		--highcharts-label-icon-font-size: var(--highcharts-label-icon-font-size-base);
+		font-size: var(--highcharts-label-icon-font-size);
+		vertical-align: middle;
+
+		&.size-lg {
+			--highcharts-label-icon-size: var(--highcharts-label-icon-size-lg);
+			--highcharts-label-icon-font-size: var(--highcharts-label-icon-font-size-lg);
+		}
+
+		&.size-sm {
+			--highcharts-label-icon-size: var(--highcharts-label-icon-size-sm);
+			--highcharts-label-icon-font-size: var(--highcharts-label-icon-font-size-sm);
+		}
+
+		&, .icon, .fa, .fi {
+			display: inline-block;
+			width: var(--highcharts-label-icon-size);
+			height: var(--highcharts-label-icon-size);
+			line-height: var(--highcharts-label-icon-size);
+			text-align: center;
+		}
+
+		.icon, .fa, .fi {
+			vertical-align: top;
+		}
+	}
+
+	+ [id^="pie-title-"] {
+		font-family: var(--dashboard-font-family) !important;
+		font-weight: var(--dashboard-font-weight-medium) !important;
+		color: var(--dashboard-theme-text-main) !important;
+		z-index: -1;
+
+		* {
+			color: inherit !important;
+		}
+	}
+}
+
+.va-content ~ .highcharts-tooltip-container {
+	z-index: 10000 !important;
+
+	.highcharts-tooltip {
+		pointer-events: none;
+		z-index: 10001 !important;
+
+		.highcharts-tooltip-box {
+			&:not(.highcharts-shadow) {
+				fill: $tooltip-bg !important;
+				stroke: $tooltip-bg !important;
+			}
+
+			&.highcharts-shadow {
+				opacity: 0;
+			}
+		}
+
+		text {
+			font-size: $tooltip-font-size !important;
+			fill: var(--dashboard-theme-text-main) !important;
+
+			> * {
+				font-size: inherit !important;
+				fill: inherit !important;
+
+				&[style*="color:"][style*="fill:"]:not(:first-child) {
+					display: none;
+				}
+			}
+		}
+	}
+}

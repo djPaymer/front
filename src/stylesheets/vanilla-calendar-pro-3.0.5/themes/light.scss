@@ -1,0 +1,299 @@
+@use "sass:map";
+
+@mixin calendar-theme-light() {
+	&.vc {
+		color: #{map.get($light-theme, "text-main")};
+
+		&[data-vc-input] {
+			background-color: #{map.get($light-theme, "widget-first")};
+			border-color: #{map.get($light-theme, "widget-second")};
+		}
+
+		.vc-date {
+			&[data-vc-date-disabled] .vc-date__btn {
+				color: #{map.get($light-btns, "default-text-disabled")} !important;
+				background-color: transparent !important;
+			}
+
+			&[data-vc-date-month="prev"], &[data-vc-date-month="next"] {
+				.vc-date__btn {
+					color: #{map.get($light-btns, "primary-bg-disabled")};
+				}
+			}
+
+			&[data-vc-date-selected] {
+				&:not([data-vc-date-month="prev"]), &:not([data-vc-date-month="next"]) {
+					.vc-date__btn {
+						background-color: #{map.get($light-btns, "secondary-bg-hover")};
+					}
+				}
+
+				&[data-vc-date-month="prev"], &[data-vc-date-month="next"] {
+					.vc-date__btn {
+						background-color: #{map.get($light-btns, "secondary-bg-base")};
+						color: #{map.get($light-btns, "secondary-text-disabled")};
+					}
+				}
+			}
+
+			.vc-date__btn {
+				color: #{map.get($light-theme, "text-main")};
+				background-color: transparent;
+
+				@media (hover:hover) and (pointer:fine) {
+					&:hover {
+						background-color: #{map.get($light-btns, "secondary-bg-base")};
+					}
+				}
+			}
+		}
+
+		.vc-date-range-tooltip, .vc-date__popup {
+			color: #{map.get($light-elems, "tooltip-text-base")};
+			background-color: #{hex-to-rgba(map.get($light-elems, "tooltip-bg-base"), $tooltip-opacity)};
+			border-color: #{map.get($light-theme, "widget-second")};
+		}
+
+		.vc-time {
+			border-color: #{map.get($light-btns, "primary-bg-disabled")};
+		}
+
+		.vc-time__hour, .vc-time__minute {
+			input {
+				color: #{map.get($light-theme, "text-main")};
+				background-color: #{map.get($light-theme, "widget-second")};
+
+				&:focus-visible {
+					outline-color: var(--dashboard-color-primary-blue-300);
+				}
+
+				@media (hover:hover) and (pointer:fine) {
+					&:hover {
+						color: var(--dashboard-color-primary-white);
+						background-color: var(--dashboard-color-primary-blue-300);
+					}
+				}
+
+				&[data-vc-input-focus] {
+					color: var(--dashboard-color-primary-white);
+					background-color: var(--dashboard-color-primary-blue-300);
+				}
+			}
+		}
+
+		.vc-time__keeping {
+			color: #{map.get($light-elems, "tooltip-text-base")};
+
+			&:focus-visible {
+				outline-color: var(--dashboard-color-primary-blue-300);
+			}
+
+			@media (hover:hover) and (pointer:fine) {
+				&:hover {
+					background-color: var(--dashboard-color-primary-blue-300);
+				}
+			}
+		}
+
+		.vc-time__range {
+			&:after, &:before {
+				background-color: #{map.get($light-btns, "primary-bg-disabled")};
+			}
+
+			&:hover input::-webkit-slider-thumb,
+			&:hover input::-moz-range-thumb {
+				border-color: #{map.get($light-btns, "primary-bg-disabled")};
+			}
+
+			input {
+				&:focus-visible::-webkit-slider-thumb,
+				&:focus-visible::-moz-range-thumb {
+					border-color: var(--dashboard-color-primary-blue-300);
+				}
+
+				&::-webkit-slider-thumb {
+					background-color: #{map.get($light-theme, "widget-second")};
+					border-color: #{map.get($light-btns, "primary-bg-disabled")};
+				}
+
+				&::-moz-range-thumb {
+					background-color: #{map.get($light-theme, "widget-second")};
+					border-color: #{map.get($light-btns, "primary-bg-disabled")};
+				}
+
+				&::-webkit-slider-runnable-track {
+					background-color: #{map.get($light-btns, "primary-bg-disabled")};
+				}
+
+				&::-moz-range-track {
+					background-color: #{map.get($light-btns, "primary-bg-disabled")};
+				}
+			}
+		}
+	}
+}
+
+@mixin calendar-theme-light-alt() {
+	&.vc {
+		color: var(--dashboard-theme-text-main);
+
+		&[data-vc-input] {
+			background-color: var(--dashboard-theme-widget-first);
+			border-color: var(--dashboard-theme-widget-second);
+		}
+
+		.vc-date {
+			&[data-vc-date-disabled] .vc-date__btn {
+				color: var(--dashboard-theme-btns-default-text-disabled) !important;
+				background-color: transparent !important;
+			}
+
+			&[data-vc-date-month="prev"], &[data-vc-date-month="next"] {
+				.vc-date__btn {
+					color: var(--dashboard-theme-btns-primary-bg-disabled);
+				}
+			}
+
+			&[data-vc-date-selected] {
+				&:not([data-vc-date-month="prev"]), &:not([data-vc-date-month="next"]) {
+					.vc-date__btn {
+						background-color: var(--dashboard-theme-btns-secondary-bg-hover);
+					}
+				}
+
+				&[data-vc-date-month="prev"], &[data-vc-date-month="next"] {
+					.vc-date__btn {
+						background-color: var(--dashboard-theme-btns-secondary-bg-base);
+						color: var(--dashboard-theme-btns-secondary-text-disabled);
+					}
+				}
+			}
+
+			.vc-date__btn {
+				color: var(--dashboard-theme-text-main);
+				background-color: transparent;
+
+				@media (hover:hover) and (pointer:fine) {
+					&:hover {
+						background-color: var(--dashboard-theme-btns-secondary-bg-base);
+					}
+				}
+			}
+		}
+
+		.vc-date-range-tooltip, .vc-date__popup {
+			color: var(--dashboard-theme-elems-tooltip-text-base);
+			background-color: rgba(var(--dashboard-theme-elems-tooltip-bg-base-rgb), #{$tooltip-opacity});
+			border-color: var(--dashboard-theme-widget-second);
+		}
+
+		.vc-time {
+			border-color: var(--dashboard-theme-btns-primary-bg-disabled);
+		}
+
+		.vc-time__hour, .vc-time__minute {
+			input {
+				color: var(--dashboard-theme-text-main);
+				background-color: var(--dashboard-theme-widget-second);
+
+				&:focus-visible {
+					outline-color: var(--dashboard-color-primary-blue-300);
+				}
+
+				@media (hover:hover) and (pointer:fine) {
+					&:hover {
+						color: var(--dashboard-color-primary-white);
+						background-color: var(--dashboard-color-primary-blue-300);
+					}
+				}
+
+				&[data-vc-input-focus] {
+					color: var(--dashboard-color-primary-white);
+					background-color: var(--dashboard-color-primary-blue-300);
+				}
+			}
+		}
+
+		.vc-time__keeping {
+			color: var(--dashboard-theme-elems-tooltip-text-base);
+
+			&:focus-visible {
+				outline-color: var(--dashboard-color-primary-blue-300);
+			}
+
+			@media (hover:hover) and (pointer:fine) {
+				&:hover {
+					background-color: var(--dashboard-color-primary-blue-300);
+				}
+			}
+		}
+
+		.vc-time__range {
+			&:after, &:before {
+				background-color: var(--dashboard-theme-btns-primary-bg-disabled);
+			}
+
+			&:hover input::-webkit-slider-thumb,
+			&:hover input::-moz-range-thumb {
+				border-color: var(--dashboard-theme-btns-primary-bg-disabled);
+			}
+
+			input {
+				&:focus-visible::-webkit-slider-thumb,
+				&:focus-visible::-moz-range-thumb {
+					border-color: var(--dashboard-color-primary-blue-300);
+				}
+
+				&::-webkit-slider-thumb {
+					background-color: var(--dashboard-theme-widget-second);
+					border-color: var(--dashboard-theme-btns-primary-bg-disabled);
+				}
+
+				&::-moz-range-thumb {
+					background-color: var(--dashboard-theme-widget-second);
+					border-color: var(--dashboard-theme-btns-primary-bg-disabled);
+				}
+
+				&::-webkit-slider-runnable-track {
+					background-color: var(--dashboard-theme-btns-primary-bg-disabled);
+				}
+
+				&::-moz-range-track {
+					background-color: var(--dashboard-theme-btns-primary-bg-disabled);
+				}
+			}
+		}
+	}
+}
+
+[data-vc-theme="light"] {
+	@include calendar-theme-light();
+}
+
+.va-widget.va-widget--isolation, #dashboard-isolation {
+	&[data-dashboard-theme="light"] {
+		[data-vc="calendar"] {
+			@include calendar-theme-light();
+		}
+	}
+}
+
+#dashboard-isolation[data-dashboard-theme="light"] {
+	.va-widget {
+		&, .va-widget--isolation {
+			[data-vc="calendar"] {
+				@include calendar-theme-light();
+			}
+		}
+	}
+
+	&.dashboard-isolation--alt-light {
+		.va-widget {
+			&, .va-widget--isolation {
+				[data-vc="calendar"] {
+					@include calendar-theme-light-alt();
+				}
+			}
+		}
+	}
+}

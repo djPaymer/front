@@ -1,0 +1,93 @@
+@use "sass:map";
+
+$varsTemplateColor: () !default;
+$vars: () !default;
+
+// Variables: Dashboard "theme" = "dark"
+$theme: (
+	"dashboard-bg": map.get($vars, "dashboard-bg"),
+	"dashboard-bg-rgb": map.get($vars, "dashboard-bg-rgb"),
+	"text-main": map.get($vars, "text-main"),
+	"text-main-rgb": map.get($vars, "text-main-rgb"),
+	"text-extra": map.get($vars, "text-extra"),
+	"text-extra-rgb": map.get($vars, "text-extra-rgb"),
+	"widget-first": map.get($vars, "widget-first"),
+	"widget-second": map.get($vars, "widget-second")
+);
+
+// Variables: Dashboard "btns"
+$btns: (
+	"default-text-base": map.get($vars, "text-extra"),
+	"default-text-hover": map.get($vars, "text-main"),
+	"default-text-active": map.get($varsTemplateColor, "primary-blue-active"),
+	"default-text-disabled": #3A3D47,
+	"default-bg-base": transparent,
+
+	"primary-text-base": map.get($varsTemplateColor, "primary-white"),
+	"primary-text-hover": map.get($varsTemplateColor, "primary-white"),
+	"primary-text-active": map.get($varsTemplateColor, "primary-white"),
+	"primary-text-disabled": #B2BAC7,
+	"primary-bg-base": map.get($varsTemplateColor, "primary-blue-500"),
+	"primary-bg-hover": map.get($varsTemplateColor, "primary-blue-700"),
+	"primary-bg-active": map.get($varsTemplateColor, "primary-blue-active"),
+	"primary-bg-active-rgb": map.get($varsTemplateColor, "primary-blue-active-rgb"),
+	"primary-bg-disabled": #64748E,
+
+	"secondary-text-base": map.get($vars, "text-main"),
+	"secondary-text-hover": map.get($vars, "text-main"),
+	"secondary-text-active": map.get($vars, "text-main"),
+	"secondary-text-disabled": #595F6B,
+	"secondary-bg-base": #2D3039,
+	"secondary-bg-hover": #3C4351,
+	"secondary-bg-hover-rgb": (60, 67, 81),
+	"secondary-bg-active": #434C5E,
+	"secondary-bg-disabled": #292B34,
+
+	"secondary-alt-text-base": map.get($vars, "text-main"),
+	"secondary-alt-text-hover": map.get($vars, "text-main"),
+	"secondary-alt-text-active": map.get($vars, "text-main"),
+	"secondary-alt-text-disabled": #595F6B,
+	"secondary-alt-bg-base": #2D3039,
+	"secondary-alt-bg-hover": #3C4351,
+	"secondary-alt-bg-hover-rgb": (60, 67, 81),
+	"secondary-alt-bg-active": #434C5E,
+	"secondary-alt-bg-disabled": #292B34
+);
+
+// Variables: Dashboard "elems"
+$elems: (
+	"scrollbar": #3E414B,
+
+	"paging-text-base": map.get($vars, "text-main"),
+	"paging-text-hover": map.get($btns, "primary-text-active"),
+	"paging-text-active": map.get($vars, "text-main"),
+	"paging-text-disabled": map.get($vars, "text-extra"),
+	"paging-bg-base": map.get($vars, "widget-first"),
+	"paging-bg-hover": map.get($varsTemplateColor, "primary-blue-active"),
+	"paging-bg-active": #353A44,
+	"paging-bg-disabled": transparent,
+
+	"dropdown-container-bg": map.get($vars, "widget-first"),
+	"dropdown-color-text": map.get($vars, "text-main"),
+
+	"form-control-text-base": map.get($vars, "text-main"),
+	"form-control-text-disabled": #5C5E66,
+	"form-control-bg-base": #2D3039,
+	"form-control-bg-disabled": #20222A,
+
+	"form-control-alt-text-base": map.get($vars, "text-main"),
+	"form-control-alt-text-disabled": #5C5E66,
+	"form-control-alt-bg-base": map.get($vars, "widget-first"),
+	"form-control-alt-bg-disabled": #20222A,
+
+	"tooltip-text-base": map.get($vars, "text-main"),
+	"tooltip-bg-base": map.get($btns, "secondary-bg-hover"),
+	"tooltip-bg-base-rgb": map.get($btns, "secondary-bg-hover-rgb"),
+	"tooltip-bg-hover": map.get($btns, "secondary-bg-active"),
+
+	"dt-body-border": map.get($vars, "dt-body-border"),
+	"dt-body-border-rgb": map.get($vars, "dt-body-border-rgb")
+);
+
+// Alt dark theme
+@import "dashboard-theme-dark-alt";

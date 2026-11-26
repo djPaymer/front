@@ -1,0 +1,339 @@
+@use "sass:math" as *;
+@use "sass:map";
+
+@import "font-awesome-4.7.0/variables";
+@import "_variables/dashboard-base";
+@import "_variables/dashboard-theme-dark";
+@import "_variables/dashboard-theme-light";
+@import "_variables/datatables-theme-dark";
+@import "_variables/datatables-theme-light";
+
+@import "_partials/mixins-base";
+@import "_partials/mixins-isolation";
+
+// Configuration
+@import "bootstrap-5.3.3/functions";
+@import "bootstrap-5.3.3/variables";
+@import "bootstrap-custom/after-bs-variables";
+@import "bootstrap-5.3.3/maps";
+@import "bootstrap-5.3.3/mixins";
+@import "bootstrap-5.3.3/utilities";
+
+@import "_variables/bootstrap-base";
+
+:root {
+	/* Variables: Dashboard "grid" */
+	--dashboard-grid-padding: #{map.get($template-grid, "padding")};
+	@include generate-var-grid-columns(map.get($template-grid, "columns"), map.get($template-grid, "container"));
+
+	/* Variables: Dashboard "base" */
+	@each $key, $value in $template-base {
+		--dashboard-base-#{$key} : #{$value};
+	}
+
+	/* Variables: Dashboard "color": status, primary, secondary, other */
+	@each $key, $value in $template-color {
+		--dashboard-color-#{$key} : #{$value};
+	}
+
+	/* Variables: Dashboard "size" */
+	@each $key, $value in $template-size {
+		--dashboard-size-#{$key} : #{$value};
+	}
+
+	/* Variables: Dashboard "font" */
+	@each $key, $value in $template-font {
+		@if $key == "family" {
+			--dashboard-font-#{$key} : "#{$value}";
+		} @else {
+			--dashboard-font-#{$key} : #{$value};
+		}
+	}
+
+	/* Variables: Dashboard "icon" */
+	@each $key, $value in $template-icon {
+		--dashboard-icon-#{$key} : #{$value};
+	}
+
+	/* Variables: Dashboard "margin" */
+	@each $key, $value in $template-margin {
+		--dashboard-margin-#{$key} : #{$value};
+	}
+
+	/* Variables: Dashboard "border" */
+	@each $key, $value in $template-border {
+		--dashboard-border-#{$key} : #{$value};
+	}
+}
+
+// Vanilla Calendar Pro
+@import "vanilla-calendar-pro-3.0.5/layout";
+@import "vanilla-calendar-pro-3.0.5/custom";
+@import "vanilla-calendar-pro-3.0.5/themes/dark";
+@import "vanilla-calendar-pro-3.0.5/themes/light";
+
+#dashboard-isolation {
+	&.dashboard-isolation--alt-dark:not([data-dashboard-theme="light"]) {
+		&, .va-widget.va-widget--isolation, .modal.modal--isolation, [data-vc-theme="dark"] {
+			// Variables (alt): Dashboard "theme" = "dark"
+			@each $key, $value in $dark-themeAlt {
+				--dashboard-theme-#{$key} : #{$value};
+			}
+
+			// Variables (alt): Dashboard "btns"
+			@each $key, $value in $dark-btnsAlt {
+				--dashboard-theme-btns-#{$key} : #{$value};
+			}
+
+			// Variables (alt): Dashboard "elems"
+			@each $key, $value in $dark-elemsAlt {
+				--dashboard-theme-elems-#{$key} : #{$value};
+			}
+		}
+	}
+
+	&.dashboard-isolation--alt-light[data-dashboard-theme="light"] {
+		&, .va-widget.va-widget--isolation, .modal.modal--isolation, [data-vc-theme="light"] {
+			// Variables (alt): Dashboard "theme" = "light"
+			@each $key, $value in $light-themeAlt {
+				--dashboard-theme-#{$key} : #{$value};
+			}
+
+			// Variables (alt): Dashboard "btns"
+			@each $key, $value in $light-btnsAlt {
+				--dashboard-theme-btns-#{$key} : #{$value};
+			}
+
+			// Variables (alt): Dashboard "elems"
+			@each $key, $value in $light-elemsAlt {
+				--dashboard-theme-elems-#{$key} : #{$value};
+			}
+		}
+	}
+}
+
+#dashboard-isolation, .va-widget.va-widget--isolation, .modal.modal--isolation {
+	&:not(.dashboard-isolation--alt-dark):not([data-dashboard-theme="light"]) {
+		// Variables: Dashboard "theme" = "dark"
+		@each $key, $value in $dark-theme {
+			--dashboard-theme-#{$key} : #{$value};
+		}
+
+		// Variables: Dashboard "btns"
+		@each $key, $value in $dark-btns {
+			--dashboard-theme-btns-#{$key} : #{$value};
+		}
+
+		// Variables: Dashboard "elems"
+		@each $key, $value in $dark-elems {
+			--dashboard-theme-elems-#{$key} : #{$value};
+		}
+	}
+
+	&:not(.dashboard-isolation--alt-light)[data-dashboard-theme="light"] {
+		// Variables: Dashboard "theme" = "light"
+		@each $key, $value in $light-theme {
+			--dashboard-theme-#{$key} : #{$value};
+		}
+
+		// Variables: Dashboard "btns"
+		@each $key, $value in $light-btns {
+			--dashboard-theme-btns-#{$key} : #{$value};
+		}
+
+		// Variables: Dashboard "elems"
+		@each $key, $value in $light-elems {
+			--dashboard-theme-elems-#{$key} : #{$value};
+		}
+	}
+
+	@import "bootstrap";
+
+	// General isolation
+	@import "_isolation/helper-isolation-main";
+	@import "_isolation/isolation-main";
+}
+
+#dashboard-isolation .va-widget, .va-widget.va-widget--isolation, .modal.modal--isolation .va-widget {
+	&:not(.va-widget--custom-palette) {
+		.highcharts-container {
+			@include generate-highcharts-color-palette((
+				"0": var(--dashboard-color-primary-blue-600),
+				"1": var(--dashboard-color-primary-blue-300),
+				"2": var(--dashboard-color-secondary-violet-700),
+				"3": var(--dashboard-color-secondary-violet-400),
+				"4": var(--dashboard-color-secondary-turquoise-700),
+				"5": var(--dashboard-color-secondary-turquoise-400),
+				"6": var(--dashboard-color-secondary-pink-700),
+				"7": var(--dashboard-color-secondary-pink-400),
+				"8": var(--dashboard-color-secondary-green-700),
+				"9": var(--dashboard-color-secondary-green-400),
+				"10": var(--dashboard-color-secondary-orange-700),
+				"11": var(--dashboard-color-secondary-orange-400),
+				"12": var(--dashboard-color-other-red-700),
+				"13": var(--dashboard-color-other-red-400),
+				"14": var(--dashboard-color-other-grey-700),
+				"15": var(--dashboard-color-other-grey-400),
+				"16": var(--dashboard-color-secondary-violet-600),
+				"17": var(--dashboard-color-secondary-violet-300),
+				"18": var(--dashboard-color-secondary-turquoise-600),
+				"19": var(--dashboard-color-secondary-turquoise-300),
+				"20": var(--dashboard-color-secondary-pink-600),
+				"21": var(--dashboard-color-secondary-pink-300),
+				"22": var(--dashboard-color-secondary-green-600),
+				"23": var(--dashboard-color-secondary-green-300),
+				"24": var(--dashboard-color-secondary-orange-600),
+				"25": var(--dashboard-color-secondary-orange-300),
+				"26": var(--dashboard-color-other-red-600),
+				"27": var(--dashboard-color-other-red-300),
+				"28": var(--dashboard-color-other-grey-600),
+				"29": var(--dashboard-color-other-grey-300)
+			));
+		}
+	}
+
+	&:not(.va-widget--custom-labels) {
+		.highcharts-container {
+			.highcharts-axis-labels,
+			.highcharts-data-labels,
+			.highcharts-legend-item,
+			.highcharts-stack-labels {
+				text {
+					fill: var(--dashboard-theme-text-main) !important;
+					font-size: var(--dashboard-font-size-small) !important;
+					font-weight: var(--dashboard-font-weight-medium) !important;
+					line-height: var(--dashboard-font-line-height-small) !important;
+					stroke: none;
+				}
+			}
+
+			.highcharts-legend-item {
+				> span {
+					font-size: var(--dashboard-font-size-small) !important;
+					font-weight: var(--dashboard-font-weight-medium) !important;
+					line-height: var(--dashboard-font-line-height-small) !important;
+					color: var(--dashboard-theme-text-main) !important;
+				}
+			}
+		}
+	}
+}
+
+#dashboard-isolation {
+	@include generate-col-grid-columns(map.get($template-grid, "columns"), map.get($template-grid, "container"));
+
+	// Body isolation
+	@import "_isolation/isolation-body";
+
+	// Only dashboard designer
+	.va-content.va-dashboard-editing {
+		> *:not(#va-dashboard-container) {
+			color: var(--surface-900);
+		}
+	}
+}
+
+.va-widget.va-widget--isolation, .modal.modal--isolation {
+	#dashboard-isolation:not([data-dashboard-theme="light"]) & {
+		/* Variables: Dashboard "theme" = "dark" */
+		@each $key, $value in $dark-theme {
+			--dashboard-theme-#{$key} : #{$value};
+		}
+
+		/* Variables: Dashboard "btns" */
+		@each $key, $value in $dark-btns {
+			--dashboard-theme-btns-#{$key} : #{$value};
+		}
+
+		/* Variables: Dashboard "elems" */
+		@each $key, $value in $dark-elems {
+			--dashboard-theme-elems-#{$key} : #{$value};
+		}
+	}
+
+	#dashboard-isolation[data-dashboard-theme="light"] & {
+		/* Variables: Dashboard "theme" = "light" */
+		@each $key, $value in $light-theme {
+			--dashboard-theme-#{$key} : #{$value};
+		}
+
+		/* Variables: Dashboard "btns" */
+		@each $key, $value in $light-btns {
+			--dashboard-theme-btns-#{$key} : #{$value};
+		}
+
+		/* Variables: Dashboard "elems" */
+		@each $key, $value in $light-elems {
+			--dashboard-theme-elems-#{$key} : #{$value};
+		}
+	}
+}
+
+#dashboard-isolation .va-dashboard-container, .va-dashboard-container.va-dashboard-container--isolation {
+	z-index: #{$zindex-modal - 1};
+
+	&, .va-sheet-container {
+		position: relative;
+	}
+
+	.modal {
+		transition: none !important;
+		position: absolute;
+
+		&:before {
+			content: '';
+			display: block;
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			top: 0;
+			left: 0;
+			opacity: $modal-backdrop-opacity;
+			background-color: $modal-backdrop-bg;
+			z-index: 0;
+		}
+	}
+}
+
+.va-widget.va-widget--isolation {
+	// Widget isolation
+	@import "_isolation/isolation-widget";
+}
+
+#dashboard-isolation .va-widget, .va-widget.va-widget--isolation {
+	// Modules - blocks
+	@import "../modules/blocks/header/styles/header-base";
+
+	// Vendors
+	@import "../modules/blocks/header/styles/vendor-filter";
+
+	&:not(.va-widget--custom) {
+		.va-widget-header-container, .va-widget-body-container {
+			background-color: transparent !important;
+		}
+	}
+}
+
+.modal.modal--isolation {
+	@import "_isolation/isolation-modal";
+}
+
+.modal-backdrop {
+	--#{$prefix}backdrop-zindex: #{$zindex-modal-backdrop};
+	--#{$prefix}backdrop-bg: #{$modal-backdrop-bg};
+	--#{$prefix}backdrop-opacity: #{$modal-backdrop-opacity};
+	transition: none !important;
+	@include overlay-backdrop(var(--#{$prefix}backdrop-zindex), var(--#{$prefix}backdrop-bg), var(--#{$prefix}backdrop-opacity));
+	backdrop-filter: blur(8px) brightness(70%);
+}
+
+.va-widget {
+	@import "widgets/widget-cube-map";
+	@import "widgets/widget-datatables";
+	@import "widgets/vendor-error";
+}
+
+.va-widget-action:not(.ready) [id^="context-menu-button-"],
+.modal-container[id^="context-menu-"] .menu-item-splitter {
+	display: none;
+}

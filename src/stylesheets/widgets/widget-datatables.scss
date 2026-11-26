@@ -1,0 +1,1425 @@
+$stripe-alpha: 0.75;
+$selected-stripe-alpha: 0.9;
+
+&[data-widget-theme]:not([data-widget-theme="custom"]) {
+	/* Table: Container */
+	--dt-container-icon-size: var(--dashboard-icon-size);
+	--dt-container-icon-line-height: 16px; /* var(--dt-container-icon-size) */
+	--dt-container-icon-padding: 4px;
+	--dt-container-icon-border-radius: var(--dashboard-border-radius-small);
+
+	/* Table: Forms */
+	--dt-forms-input-border: none;
+	--dt-forms-input-border-radius: var(--dashboard-border-radius-base);
+
+	/* Table: Head */
+	--dt-head-icon-border-radius: var(--dt-container-icon-border-radius);
+	--dt-head-font-weight: var(--dashboard-font-weight-bold);
+	--dt-head-cell-padding: 14px 16px;
+	--dt-head-border-radius: var(--dashboard-border-radius-large) var(--dashboard-border-radius-large) 0 0;
+
+	/* Table: Foot */
+	--dt-foot-border-radius: 0 0 var(--dashboard-border-radius-large) var(--dashboard-border-radius-large);
+
+	/* Table: Body */
+	--dt-body-font-weight: var(--dashboard-font-weight-bold);
+	--dt-body-cell-padding: 12px 16px;
+
+	/* Table: Color control */
+	--dt-cc-padding-vert: 8px; /* calc(var(--dashboard-base-module-size) * 2) */
+	--dt-cc-padding-horiz: 12px; /* calc(var(--dashboard-base-module-size) * 3) */
+	--dt-cc-padding: 8px 12px; /* (var(--dt-cc-padding-vert) var(--dt-cc-padding-horiz) */
+	--dt-cc-dropdown-width: 300px;
+	--dt-cc-dropdown-margin: var(--dashboard-base-module-size) 0 0;
+	--dt-cc-dropdown-border-radius: var(--dashboard-border-radius-base);
+	--dt-cc-dropdown-padding-horiz: 12px; /* calc(var(--dashboard-base-module-size) * 3) */
+	--dt-cc-search-border-radius: var(--dt-forms-input-border-radius);
+	--dt-cc-buttons-max-height: calc(36px * 7); /* calc((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base) + (2 * var(--dt-cc-padding-vert))) * 7) */
+	--dt-cc-buttons-border: none;
+
+	/* Table: Stripe */
+	--dt-row-stripe-alpha: #{$stripe-alpha};
+	--dt-row-selected-stripe-alpha: #{$selected-stripe-alpha};
+
+	#dashboard-isolation:not(.dashboard-isolation--alt-dark):not([data-dashboard-theme="light"]) & {
+		@each $key, $value in $dtDark-vars {
+			--dt-theme-var-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "btns" */
+		@each $key, $value in $dtDark-btns {
+			--dt-theme-btns-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "paging" */
+		@each $key, $value in $dtDark-paging {
+			--dt-theme-paging-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "dropdown" */
+		@each $key, $value in $dtDark-dropdown {
+			--dt-theme-dropdown-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "container" */
+		@each $key, $value in $dtDark-container {
+			--dt-theme-container-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "forms" */
+		@each $key, $value in $dtDark-forms {
+			--dt-theme-forms-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "head" */
+		@each $key, $value in $dtDark-head {
+			--dt-theme-head-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "body" */
+		@each $key, $value in $dtDark-body {
+			--dt-theme-body-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "color control" */
+		@each $key, $value in $dtDark-cc {
+			--dt-theme-cc-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "cell-border" */
+		@each $key, $value in $dtDark-cell {
+			--dt-cell-#{$key} : #{$value};
+		}
+	}
+
+	#dashboard-isolation:not(.dashboard-isolation--alt-light)[data-dashboard-theme="light"] & {
+		@each $key, $value in $dtLight-vars {
+			--dt-theme-var-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "btns" */
+		@each $key, $value in $dtLight-btns {
+			--dt-theme-btns-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "paging" */
+		@each $key, $value in $dtLight-paging {
+			--dt-theme-paging-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "dropdown" */
+		@each $key, $value in $dtLight-dropdown {
+			--dt-theme-dropdown-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "container" */
+		@each $key, $value in $dtLight-container {
+			--dt-theme-container-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "forms" */
+		@each $key, $value in $dtLight-forms {
+			--dt-theme-forms-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "head" */
+		@each $key, $value in $dtLight-head {
+			--dt-theme-head-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "body" */
+		@each $key, $value in $dtLight-body {
+			--dt-theme-body-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "color control" */
+		@each $key, $value in $dtLight-cc {
+			--dt-theme-cc-#{$key} : #{$value};
+		}
+
+		/* Variables: Datatable "cell-border" */
+		@each $key, $value in $dtLight-cell {
+			--dt-cell-#{$key} : #{$value};
+		}
+	}
+
+	#dashboard-isolation.dashboard-isolation--alt-dark:not([data-dashboard-theme="light"]) & {
+		@each $key, $value in $dtDark-varsAlt {
+			--dt-theme-var-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "btns"
+		@each $key, $value in $dtDark-btnsAlt {
+			--dt-theme-btns-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "paging"
+		@each $key, $value in $dtDark-pagingAlt {
+			--dt-theme-paging-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "dropdown"
+		@each $key, $value in $dtDark-dropdownAlt {
+			--dt-theme-dropdown-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "container"
+		@each $key, $value in $dtDark-containerAlt {
+			--dt-theme-container-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "forms"
+		@each $key, $value in $dtDark-formsAlt {
+			--dt-theme-forms-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "head"
+		@each $key, $value in $dtDark-headAlt {
+			--dt-theme-head-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "body"
+		@each $key, $value in $dtDark-bodyAlt {
+			--dt-theme-body-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "color control"
+		@each $key, $value in $dtDark-ccAlt {
+			--dt-theme-cc-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "cell-border"
+		@each $key, $value in $dtDark-cellAlt {
+			--dt-cell-#{$key} : #{$value};
+		}
+	}
+
+	#dashboard-isolation.dashboard-isolation--alt-light[data-dashboard-theme="light"] & {
+		@each $key, $value in $dtLight-varsAlt {
+			--dt-theme-var-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "btns"
+		@each $key, $value in $dtLight-btnsAlt {
+			--dt-theme-btns-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "paging"
+		@each $key, $value in $dtLight-pagingAlt {
+			--dt-theme-paging-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "dropdown"
+		@each $key, $value in $dtLight-dropdownAlt {
+			--dt-theme-dropdown-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "container"
+		@each $key, $value in $dtLight-containerAlt {
+			--dt-theme-container-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "forms"
+		@each $key, $value in $dtLight-formsAlt {
+			--dt-theme-forms-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "head"
+		@each $key, $value in $dtLight-headAlt {
+			--dt-theme-head-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "body"
+		@each $key, $value in $dtLight-bodyAlt {
+			--dt-theme-body-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "color control"
+		@each $key, $value in $dtLight-ccAlt {
+			--dt-theme-cc-#{$key} : #{$value};
+		}
+
+		// Variables (alt): Datatable "cell-border"
+		@each $key, $value in $dtLight-cellAlt {
+			--dt-cell-#{$key} : #{$value};
+		}
+	}
+}
+
+&[data-widget-theme="dark"] {
+	/* Variables */
+	--dt-theme-var-dashboard-bg: #18191E;
+	--dt-theme-var-text-main: #FBFBFB;
+	--dt-theme-var-text-extra: #8E97A7;
+	--dt-theme-var-widget-first: #25272F;
+	--dt-theme-var-widget-second: #30333D;
+
+	/* Variables: "btns" */
+	--dt-theme-btns-default-text-base: var(--dt-theme-var-text-extra);
+	--dt-theme-btns-default-text-hover: var(--dt-theme-var-text-main);
+	--dt-theme-btns-default-text-active: var(--dashboard-color-primary-blue-active);
+	--dt-theme-btns-default-text-disabled: #3A3D47;
+	--dt-theme-btns-default-bg-base: transparent;
+
+	--dt-theme-btns-primary-text-base: var(--dashboard-color-primary-white);
+	--dt-theme-btns-primary-text-hover: var(--dt-theme-btns-primary-text-base);
+	--dt-theme-btns-primary-text-active: var(--dt-theme-btns-primary-text-base);
+	--dt-theme-btns-primary-text-disabled: #B2BAC7;
+	--dt-theme-btns-primary-bg-base: var(--dashboard-color-primary-blue-500);
+	--dt-theme-btns-primary-bg-hover: var(--dashboard-color-primary-blue-700);
+	--dt-theme-btns-primary-bg-active: var(--dashboard-color-primary-blue-active);
+	--dt-theme-btns-primary-bg-active-rgb: var(--dashboard-color-primary-blue-active-rgb);
+	--dt-theme-btns-primary-bg-disabled: #64748E;
+
+	--dt-theme-btns-secondary-text-base: var(--dt-theme-var-text-main);
+	--dt-theme-btns-secondary-text-hover: var(--dt-theme-btns-secondary-text-base);
+	--dt-theme-btns-secondary-text-active: var(--dt-theme-btns-secondary-text-base);
+	--dt-theme-btns-secondary-text-disabled: #595F6B;
+	--dt-theme-btns-secondary-bg-base: #2D3039;
+	--dt-theme-btns-secondary-bg-hover: #3C4351;
+	--dt-theme-btns-secondary-bg-active: #434C5E;
+	--dt-theme-btns-secondary-bg-disabled: #292B34;
+
+	/* Variables: Dashboard "paging" */
+	--dt-theme-paging-text-base: var(--dt-theme-var-text-main);
+	--dt-theme-paging-text-hover: var(--dt-theme-btns-primary-text-active);
+	--dt-theme-paging-text-active: var(--dt-theme-paging-text-base);
+	--dt-theme-paging-text-disabled: var(--dt-theme-var-text-extra);
+	--dt-theme-paging-bg-base: var(--dt-theme-var-widget-second);
+	--dt-theme-paging-bg-hover: var(--dt-theme-btns-primary-bg-active);
+	--dt-theme-paging-bg-active: #353A44;
+	--dt-theme-paging-bg-disabled: transparent;
+
+	/* Variables: "dropdown" */
+	--dt-theme-dropdown-container-bg: var(--dt-theme-var-widget-first);
+	--dt-theme-dropdown-color-text: var(--dt-theme-var-text-main);
+
+	/* Table: Container */
+	--dt-theme-container-text: var(--dt-theme-var-text-main);
+	--dt-theme-container-bg: var(--dt-theme-var-widget-first);
+	--dt-theme-container-bg-alt: var(--dt-theme-var-widget-second);
+
+	/* Table: Forms */
+	--dt-theme-forms-input-text: var(--dt-theme-var-text-extra);
+	--dt-theme-forms-input-bg: var(--dt-theme-var-widget-second);
+
+	/* Table: Head */
+	--dt-theme-head-text: #B1C1DC;
+	--dt-theme-head-bg: #2D3039;
+	--dt-theme-head-icon: var(--dt-theme-head-text);
+	--dt-theme-head-icon-hover: var(--dt-theme-container-text);
+
+	/* Table: Body */
+	--dt-theme-body-text: var(--dt-theme-container-text);
+	--dt-theme-body-bg: var(--dt-theme-container-bg);
+	--dt-theme-body-border: #353A44;
+	--dt-theme-body-border-rgb: 53, 58, 68;
+
+	/* Table: Color control */
+	--dt-theme-cc-dropdown-text: var(--dt-theme-container-text);
+	--dt-theme-cc-dropdown-bg: var(--dt-theme-container-bg);
+	--dt-theme-cc-dropdown-bg-alt: var(--dt-theme-container-bg-alt);
+	--dt-theme-cc-dropdown-border: var(--dt-theme-head-bg);
+	--dt-theme-cc-search-text: var(--dt-theme-container-text);
+	--dt-theme-cc-search-text-active: var(--dt-theme-head-text);
+	--dt-theme-cc-search-bg: var(--dt-theme-head-bg);
+	--dt-theme-cc-search-bg-alt: var(--dt-theme-container-bg);
+
+	/* Table: Cell-border */
+	--dt-cell-border: 1px solid var(--dashboard-theme-text-extra);
+}
+
+&[data-widget-theme="light"] {
+	/* Variables */
+	--dt-theme-var-dashboard-bg: #F2F5FF;
+	--dt-theme-var-text-main: #2D3748;
+	--dt-theme-var-text-extra: #A9B2C2;
+	--dt-theme-var-widget-first: #FBFBFB;
+	--dt-theme-var-widget-second: #F2F5FF;
+
+	/* Variables: "btns" */
+	--dt-theme-btns-default-text-base: var(--dt-theme-var-text-extra);
+	--dt-theme-btns-default-text-hover: var(--dt-theme-var-text-main);
+	--dt-theme-btns-default-text-active: var(--dashboard-color-primary-blue-active);
+	--dt-theme-btns-default-text-disabled: #EBECF0;
+	--dt-theme-btns-default-bg-base: transparent;
+
+	--dt-theme-btns-primary-text-base: var(--dashboard-color-primary-white);
+	--dt-theme-btns-primary-text-hover: var(--dt-theme-btns-primary-text-base);
+	--dt-theme-btns-primary-text-active: var(--dt-theme-btns-primary-text-base);
+	--dt-theme-btns-primary-text-disabled: var(--dt-theme-btns-primary-text-base);
+	--dt-theme-btns-primary-bg-base: var(--dashboard-color-primary-blue-500);
+	--dt-theme-btns-primary-bg-hover: var(--dashboard-color-primary-blue-700);
+	--dt-theme-btns-primary-bg-active: var(--dashboard-color-primary-blue-active);
+	--dt-theme-btns-primary-bg-active-rgb: var(--dashboard-color-primary-blue-active-rgb);
+	--dt-theme-btns-primary-bg-disabled: #D1E2FF;
+
+	--dt-theme-btns-secondary-text-base: var(--dashboard-color-primary-blue-600);
+	--dt-theme-btns-secondary-text-hover: var(--dt-theme-btns-secondary-text-base);
+	--dt-theme-btns-secondary-text-active: var(--dashboard-color-primary-blue-active);
+	--dt-theme-btns-secondary-text-disabled: rgba(110, 165, 244, 0.5); /* #6EA5F4 50% */
+	--dt-theme-btns-secondary-bg-base: #E5ECFB;
+	--dt-theme-btns-secondary-bg-hover: #D0DFFE;
+	--dt-theme-btns-secondary-bg-active: var(--dt-theme-btns-secondary-bg-base);
+	--dt-theme-btns-secondary-bg-disabled: var(--dt-theme-btns-secondary-bg-base);
+
+	/* Variables: Dashboard "paging" */
+	--dt-theme-paging-text-base: var(--dt-theme-var-text-main);
+	--dt-theme-paging-text-hover: var(--dt-theme-btns-primary-text-active);
+	--dt-theme-paging-text-active: var(--dt-theme-paging-text-base);
+	--dt-theme-paging-text-disabled: var(--dt-theme-var-text-extra);
+	--dt-theme-paging-bg-base: var(--dt-theme-var-widget-second);
+	--dt-theme-paging-bg-hover: var(--dt-theme-btns-primary-bg-active);
+	--dt-theme-paging-bg-active: #DDE9FD;
+	--dt-theme-paging-bg-disabled: transparent;
+
+	/* Variables: "dropdown" */
+	--dt-theme-dropdown-container-bg: var(--dt-theme-var-widget-first);
+	--dt-theme-dropdown-color-text: var(--dt-theme-var-text-main);
+
+	/* Table: Container */
+	--dt-theme-container-text: var(--dt-theme-var-text-main);
+	--dt-theme-container-bg: var(--dt-theme-var-widget-first);
+	--dt-theme-container-bg-alt: var(--dt-theme-var-widget-second);
+
+	/* Table: Forms */
+	--dt-theme-forms-input-text: var(--dt-theme-var-text-extra);
+	--dt-theme-forms-input-bg: var(--dt-theme-var-widget-second);
+
+	/* Table: Head */
+	--dt-theme-head-text: #48669E;
+	--dt-theme-head-bg: #F1F4FF;
+	--dt-theme-head-icon: var(--dt-theme-head-text);
+	--dt-theme-head-icon-hover: var(--dt-theme-container-text);
+
+	/* Table: Body */
+	--dt-theme-body-text: var(--dt-theme-container-text);
+	--dt-theme-body-bg: var(--dt-theme-container-bg);
+	--dt-theme-body-bg-alt: var(--dt-theme-container-bg-alt);
+	--dt-theme-body-border: #EDF2F7;
+	--dt-theme-body-border-rgb: 237, 242, 247;
+
+	/* Table: Color control */
+	--dt-theme-cc-dropdown-text: var(--dt-theme-container-text);
+	--dt-theme-cc-dropdown-bg: var(--dt-theme-container-bg);
+	--dt-theme-cc-dropdown-bg-alt: var(--dt-theme-container-bg-alt);
+	--dt-theme-cc-dropdown-border: var(--dt-theme-head-bg);
+	--dt-theme-cc-search-text: var(--dt-theme-container-text);
+	--dt-theme-cc-search-text-active: var(--dt-theme-head-text);
+	--dt-theme-cc-search-bg: var(--dt-theme-head-bg);
+	--dt-theme-cc-search-bg-alt: var(--dt-theme-container-bg);
+
+	/* Table: Cell-border */
+	--dt-cell-border: 1px solid var(--dashboard-theme-text-extra);
+}
+
+&, #dashboard-isolation &, &.va-widget--isolation {
+	.va-widget-body--datatable {
+		position: relative;
+		overflow: hidden;
+
+		&.dt-container--initialized {
+			overflow: initial;
+
+			div.dt-processing--outside {
+				display: none;
+			}
+		}
+
+		&.va-widget-body--datatable-layout-collapse-margin {
+			div.dt-layout-row {
+				margin: 0;
+
+				+ div.dt-layout-row {
+					margin-top: var(--dashboard-margin-base);
+				}
+			}
+		}
+
+		div.dt-processing--outside {
+			display: block;
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			backdrop-filter: blur(4px);
+			z-index: 10;
+		}
+
+		div.dt-layout-start-title {
+			font-size: var(--dashboard-font-size-h3);
+			font-weight: var(--dashboard-font-weight-heading);
+			line-height: var(--dashboard-font-line-height-h3);
+		}
+	}
+
+	.dt-container {
+		.dtfh-floatingparent {
+			.dtfc-top-blocker, .dtfc-bottom-blocker {
+				background-color: transparent;
+			}
+		}
+
+		.dt-layout-cell {
+			> .dt-scroll {
+				.dtfc-top-blocker, .dtfc-bottom-blocker {
+					background-color: transparent;
+				}
+
+				.dt-scroll-head, .dt-scroll-body, .dt-scroll-foot {
+					table.dataTable {
+						thead, tfoot {
+							&::before {
+								display: none;
+							}
+						}
+					}
+				}
+
+				.dt-scroll-head, .dt-scroll-foot {
+					table.dataTable {
+						background-color: var(--dt-theme-head-bg);
+					}
+				}
+
+				.dt-scroll-head {
+					table.dataTable {
+						border-radius: var(--dt-head-border-radius);
+
+						tr {
+							> th, > td {
+								&:first-child {
+									&.dtfc-fixed-start {
+										border-radius: var(--dashboard-border-radius-large) 0 0 0;
+									}
+								}
+
+								&:last-child {
+									&.dtfc-fixed-end {
+										border-radius: 0 var(--dashboard-border-radius-large) 0 0;
+									}
+								}
+							}
+
+							> .dtfc-fixed-start, > .dtfc-fixed-end {
+								background-color: var(--dt-theme-head-bg);
+							}
+						}
+					}
+				}
+
+				.dt-scroll-foot {
+					table.dataTable {
+						border-radius: var(--dt-foot-border-radius);
+
+						tr {
+							> th, > td {
+								&:first-child {
+									&.dtfc-fixed-start {
+										border-radius: 0 0 0 var(--dashboard-border-radius-large);
+									}
+								}
+
+								&:last-child {
+									&.dtfc-fixed-end {
+										border-radius: 0 0 var(--dashboard-border-radius-large) 0;
+									}
+								}
+							}
+
+							> .dtfc-fixed-start, > .dtfc-fixed-end {
+								background-color: var(--dt-theme-head-bg);
+							}
+						}
+					}
+				}
+			}
+
+			> table.dataTable {
+				thead, tfoot {
+					&, tr > .dtfc-fixed-start, tr > .dtfc-fixed-end {
+						background-color: var(--dt-theme-head-bg);
+					}
+
+					&::before {
+						display: none;
+					}
+				}
+
+				thead {
+					border-radius: var(--dt-head-border-radius);
+				}
+
+				tfoot {
+					border-radius: var(--dt-foot-border-radius);
+				}
+			}
+		}
+	}
+
+	.dt-container,
+	div.dt-container .dt-length .dt-input,
+	div.dt-container .dt-search input,
+	table.dataTable,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls button.dtcc-list-selectAll,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls button.dtcc-list-selectNone,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search,
+	div.dtcc-dropdown button.dtcc-button,
+	div.dtcc-dropdown div.dtcc-search > div select,
+	div.dtcc-dropdown div.dtcc-search > div input,
+	table.dataTable span.dtcc div.dtcc-search > div select,
+	table.dataTable span.dtcc div.dtcc-search > div input {
+		font-size: var(--dashboard-font-size-base);
+		line-height: var(--dashboard-font-line-height-base);
+	}
+
+	.dt-container,
+	.dt-container input,
+	.dt-container button {
+		font-family: var(--dashboard-font-family);
+	}
+
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button,
+	div.dtcc-dropdown button.dtcc-button span.dtcc-button-text {
+		overflow: visible;
+		text-overflow: initial;
+		white-space: normal;
+	}
+
+	.dt-container {
+		color: var(--dt-theme-container-text);
+		background-color: var(--dt-theme-container-bg);
+	}
+
+	.dt-container::before, .dt-container::after {
+		content: '';
+		display: table;
+		clear: both;
+	}
+
+	div.dt-container div.dt-layout-row {
+		margin: var(--dashboard-margin-base) 0;
+	}
+
+	div.dt-container.dt-empty-footer .dt-scroll-body,
+	div.dt-container.dt-empty-footer tbody > tr:last-child > * {
+		border-bottom: 1px solid var(--dt-theme-body-border);
+	}
+
+	div.dt-container div.dt-backdrop {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		top: 0;
+		left: 0;
+		background: none;
+		z-index: 2001;
+	}
+
+	div.dt-button-background {
+		display: none !important;
+	}
+
+	/* Offset styles depending on the positioning (buttons, pagination) */
+	div.dt-container div.dt-layout-start > *:not(:last-child) {
+		margin-right: var(--dashboard-margin-base);
+	}
+
+	div.dt-container div.dt-layout-end > *:not(:first-child) {
+		margin-left: var(--dashboard-margin-base);
+	}
+
+	.dt-container .dt-layout-start div.dt-buttons {
+		margin-right: calc(var(--dashboard-margin-small-extra) * -1);
+	}
+
+	.dt-container .dt-layout-start div.dt-buttons > .dt-button,
+	.dt-container .dt-layout-start div.dt-buttons > div.dt-button-split .dt-button {
+		margin: var(--dashboard-margin-small-extra) var(--dashboard-margin-small-extra) 0 0;
+	}
+
+	div.dt-container div.dt-layout-start > div.dt-buttons:not(:last-child) {
+		margin-right: calc(var(--dashboard-margin-base) - var(--dashboard-margin-small-extra));
+	}
+
+	.dt-container .dt-layout-end div.dt-buttons {
+		margin-left: calc(var(--dashboard-margin-small-extra) * -1);
+	}
+
+	.dt-container .dt-layout-end div.dt-buttons > .dt-button,
+	.dt-container .dt-layout-end div.dt-buttons > div.dt-button-split .dt-button {
+		margin: var(--dashboard-margin-small-extra) 0 0 var(--dashboard-margin-small-extra);
+	}
+
+	div.dt-container div.dt-layout-end > div.dt-buttons:not(:first-child) {
+		margin-left: calc(var(--dashboard-margin-base) - var(--dashboard-margin-small-extra));
+	}
+
+	.dt-container .dt-layout-start div.dt-paging {
+		margin-right: calc(var(--dashboard-margin-small) * -1);
+	}
+
+	.dt-container .dt-layout-start div.dt-paging .dt-paging-button,
+	.dt-container .dt-layout-start div.dt-paging .ellipsis {
+		margin: var(--dashboard-margin-small) var(--dashboard-margin-small) 0 0;
+	}
+
+	div.dt-container div.dt-layout-start > div.dt-paging:not(:last-child) {
+		margin-right: calc(var(--dashboard-margin-base) - var(--dashboard-margin-small));
+	}
+
+
+	.dt-container .dt-layout-end div.dt-paging {
+		margin-left: calc(var(--dashboard-margin-small) * -1);
+	}
+
+	.dt-container .dt-layout-end div.dt-paging .dt-paging-button,
+	.dt-container .dt-layout-end div.dt-paging .ellipsis {
+		margin: var(--dashboard-margin-small) 0 0 var(--dashboard-margin-small);
+	}
+
+	div.dt-container div.dt-layout-end > div.dt-paging:not(:first-child) {
+		margin-left: calc(var(--dashboard-margin-base) - var(--dashboard-margin-small));
+	}
+
+	/* Button block styles */
+	.dt-container div.dt-buttons {
+		font-size: 0;
+		margin-top: calc(var(--dashboard-margin-small-extra) * -1);
+	}
+
+	.dt-container div.dt-buttons > .dt-button {
+		display: inline-block;
+		font-size: var(--dashboard-font-size-base);
+		font-weight: var(--dashboard-font-weight-bold);
+		line-height: var(--dashboard-font-line-height-base);
+		color: var(--dt-theme-btns-secondary-text-base);
+		padding: var(--dashboard-margin-small) var(--dashboard-margin-large-extra);
+		border-radius: var(--dashboard-border-radius-base);
+		background: var(--dt-theme-btns-secondary-bg-base);
+	}
+
+	.dt-container div.dt-buttons > .dt-button,
+	.dt-container div.dt-buttons > .dt-button:hover,
+	.dt-container div.dt-buttons > .dt-button.active,
+	.dt-container div.dt-buttons > .dt-button:active,
+	.dt-container div.dt-buttons > .dt-button.disabled,
+	.dt-container div.dt-buttons > .dt-button:disabled {
+		border: none;
+	}
+
+	.dt-container div.dt-buttons > .dt-button:not(.disabled):focus,
+	.dt-container div.dt-buttons > .dt-button:not(:disabled):focus,
+	table.dataTable span.dtcc button.dtcc-button span.dtcc-button-icon:focus,
+	table.dataTable span.dtcc button.dtcc-button span.dtcc-button-icon svg:focus {
+		outline: none;
+	}
+
+	.dt-container div.dt-buttons > .dt-button:hover {
+		color: var(--dt-theme-btns-secondary-text-hover);
+		background: var(--dt-theme-btns-secondary-bg-hover);
+	}
+
+	.dt-container div.dt-buttons > .dt-button.active,
+	.dt-container div.dt-buttons > .dt-button:active,
+	.dt-container div.dt-buttons > .dt-button.active:hover,
+	.dt-container div.dt-buttons > .dt-button:active:hover {
+		color: var(--dt-theme-btns-secondary-text-active);
+		background: var(--dt-theme-btns-secondary-bg-active);
+	}
+
+	.dt-container div.dt-buttons > .dt-button.disabled,
+	.dt-container div.dt-buttons > .dt-button:disabled {
+		color: var(--dt-theme-btns-secondary-text-disabled);
+		background: var(--dt-theme-btns-secondary-bg-disabled);
+	}
+
+	.dt-container div.dt-buttons > .dt-button.btn--primary {
+		color: var(--dt-theme-btns-primary-text-base);
+		background: var(--dt-theme-btns-primary-bg-base);
+	}
+
+	.dt-container div.dt-buttons > .dt-button.btn--primary:hover {
+		color: var(--dt-theme-btns-primary-text-hover);
+		background: var(--dt-theme-btns-primary-bg-hover);
+	}
+
+	.dt-container div.dt-buttons > .dt-button.btn--primary.active,
+	.dt-container div.dt-buttons > .dt-button.btn--primary:active,
+	.dt-container div.dt-buttons > .dt-button.btn--primary.active:hover,
+	.dt-container div.dt-buttons > .dt-button.btn--primary:active:hover {
+		color: var(--dt-theme-btns-primary-text-active);
+		background: var(--dt-theme-btns-primary-bg-active);
+	}
+
+	.dt-container div.dt-buttons > .dt-button.btn--primary.disabled,
+	.dt-container div.dt-buttons > .dt-button.btn--primary:disabled {
+		color: var(--dt-theme-btns-primary-text-disabled);
+		background: var(--dt-theme-btns-primary-bg-disabled);
+	}
+
+	.dt-container div.dt-buttons div.dt-button-collection {
+		width: var(--dashboard-size-dropdown-width);
+		max-width: var(--dashboard-size-dropdown-width-max);
+		max-height: 360px;
+		color: var(--dt-theme-dropdown-color-text);
+		margin: var(--dashboard-margin-small-extra) 0 0;
+		padding: 0;
+		overflow-y: auto !important;
+		background-color: var(--dt-theme-dropdown-container-bg);
+		border: none;
+		border-radius: var(--dashboard-border-radius-base);
+		box-shadow: none;
+	}
+
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button {
+		font-size: var(--dashboard-font-size-base);
+		font-weight: var(--dashboard-font-weight-bold);
+		line-height: var(--dashboard-font-line-height-base);
+		padding: var(--dashboard-margin-small) var(--dashboard-margin-base);
+	}
+
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button,
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button:hover,
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button.active,
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button:active,
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button.disabled,
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button:disabled {
+		background-color: transparent;
+	}
+
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button.buttons-columnVisibility {
+		padding-right: 40px; /* calc(var(--dt-container-icon-size) + (var(--dt-cc-padding-vert) * 2)) */
+	}
+
+	.dt-container div.dt-buttons div.dt-button-collection .dt-button.dt-button-active:after {
+		pointer-events: none;
+		content: '\f00c';
+		position: absolute;
+		display: inline-block;
+		width: var(--dt-container-icon-size);
+		height: var(--dt-container-icon-size);
+		top: 6px; /* calc((((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) - var(--dt-container-icon-size)) / 2) */
+		right: var(--dt-cc-padding-vert);
+		font-family: 'FontAwesome';
+		font-size: var(--dashboard-icon-font-size-small);
+		line-height: var(--dt-container-icon-line-height);
+		text-align: center;
+		color: inherit;
+		margin: 0;
+		padding: var(--dt-container-icon-padding);
+		box-sizing: border-box;
+	}
+
+	/* Block styles for selecting the number of entries */
+	div.dt-container .dt-length .dt-input,
+	div.dt-container .dt-search {
+		color: var(--dt-theme-cc-search-text);
+	}
+
+	div.dt-container .dt-length .dt-input,
+	div.dt-container .dt-search input {
+		border-radius: var(--dt-forms-input-border-radius);
+		background-color: var(--dt-theme-cc-search-bg);
+	}
+
+	div.dt-container .dt-length .dt-input {
+		cursor: pointer;
+		display: inline-block;
+		font-weight: var(--dashboard-font-weight-bold);
+	}
+
+	div.dt-container .dt-length select.dt-input {
+		padding: var(--dashboard-margin-small) var(--dashboard-margin-base);
+	}
+
+	div.dt-container .dt-length .dt-input,
+	div.dt-container .dt-length .dt-input:hover,
+	div.dt-container .dt-length .dt-input.active,
+	div.dt-container .dt-length .dt-input:active,
+	div.dt-container .dt-length .dt-input.disabled,
+	div.dt-container .dt-length .dt-input:disabled {
+		border: none;
+	}
+
+	div.dt-container .dt-length .dt-input:not(.disabled):focus,
+	div.dt-container .dt-length .dt-input:not(:disabled):focus {
+		outline: none;
+	}
+
+	div.dt-container .dt-length .dt-input.disabled,
+	div.dt-container .dt-length .dt-input:disabled {
+		color: var(--dt-theme-btns-secondary-text-disabled);
+		background: var(--dt-theme-btns-secondary-bg-disabled);
+	}
+
+	/* Filtering block styles */
+	div.dt-container .dt-search {
+		position: relative;
+	}
+
+	div.dt-container .dt-search > * {
+		color: inherit;
+	}
+
+	div.dt-container .dt-search::before {
+		pointer-events: none;
+		content: '\f002';
+		position: absolute;
+		display: inline-block;
+		width: var(--dt-container-icon-size);
+		height: var(--dt-container-icon-size);
+		top: 6px; /* calc((((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) - var(--dt-container-icon-size)) / 2) */
+		left: var(--dt-cc-padding-vert);
+		font-family: 'FontAwesome';
+		font-size: inherit;
+		line-height: var(--dt-container-icon-line-height);
+		text-align: center;
+		color: inherit;
+		padding: var(--dt-container-icon-padding);
+		box-sizing: border-box;
+	}
+
+	div.dt-container .dt-search label {
+		display: none !important;
+	}
+
+	div.dt-container .dt-search input {
+		width: 360px;
+		margin: 0;
+		padding: var(--dt-cc-padding);
+		padding-left: 40px; /* calc(var(--dt-container-icon-size) + (var(--dt-cc-padding-vert) * 2)) */
+		border: var(--dt-forms-input-border);
+		outline: none;
+	}
+
+	/* Styles of the pagination block */
+	div.dt-container .dt-paging {
+		margin-top: calc(var(--dashboard-margin-small) * -1);
+	}
+
+	div.dt-container .dt-paging .dt-paging-button,
+	div.dt-container .dt-paging .ellipsis {
+		display: inline-block;
+		min-width: 36px; /* calc((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (2 * var(--dashboard-margin-small))) */
+		font-size: var(--dashboard-font-size-base);
+		font-weight: var(--dashboard-font-weight-medium);
+		line-height: var(--dashboard-font-line-height-base);
+		text-align: center;
+		color: var(--dt-theme-paging-text-base);
+		padding: var(--dashboard-margin-small);
+		background: var(--dt-theme-paging-bg-base);
+		border: none !important;
+		border-radius: var(--dashboard-border-radius-base);
+		box-shadow: none !important;
+	}
+
+	div.dt-container .dt-paging .dt-paging-button:hover {
+		color: var(--dt-theme-paging-text-hover) !important;
+		background: var(--dt-theme-paging-bg-hover);
+	}
+
+	div.dt-container .dt-paging .dt-paging-button:active,
+	div.dt-container .dt-paging .dt-paging-button.current,
+	div.dt-container .dt-paging .dt-paging-button.current:hover {
+		color: var(--dt-theme-paging-text-active) !important;
+		background: var(--dt-theme-paging-bg-active);
+	}
+
+	div.dt-container .dt-paging .dt-paging-button.disabled {
+		pointer-events: none;
+		color: var(--dt-theme-paging-text-disabled) !important;
+		background: var(--dt-theme-paging-bg-disabled);
+	}
+
+	div.dt-container .dt-paging .dt-paging-button:not(.disabled):focus,
+	div.dt-container .dt-paging .dt-paging-button:not(:disabled):focus {
+		outline: none;
+	}
+
+	/* Table styles */
+	table.dataTable tbody {
+		word-break: break-word;
+	}
+
+	table.dataTable thead,
+	table.dataTable tfoot,
+	table.dataTable thead tr > .dtfc-fixed-start,
+	table.dataTable thead tr > .dtfc-fixed-end,
+	table.dataTable tfoot tr > .dtfc-fixed-start,
+	table.dataTable tfoot tr > .dtfc-fixed-end {
+		font-weight: var(--dt-head-font-weight);
+		color: var(--dt-theme-head-text);
+	}
+
+	table.dataTable thead th,
+	table.dataTable tfoot th,
+	table.dataTable tbody,
+	table.dataTable tbody tr > .dtfc-fixed-start,
+	table.dataTable tbody tr > .dtfc-fixed-end {
+		font-weight: var(--dt-body-font-weight);
+	}
+
+	table.dataTable thead,
+	table.dataTable thead tr,
+	table.dataTable tfoot,
+	table.dataTable tfoot tr {
+		position: relative;
+	}
+
+	table.dataTable thead tr > .dtfc-fixed-start,
+	table.dataTable thead tr > .dtfc-fixed-end,
+	table.dataTable tfoot tr > .dtfc-fixed-start,
+	table.dataTable tfoot tr > .dtfc-fixed-end {
+		background-color: var(--dt-theme-body-bg);
+	}
+
+	table.dataTable thead::before {
+		border-radius: var(--dt-head-border-radius);
+	}
+
+	table.dataTable tfoot::before {
+		border-radius: var(--dt-foot-border-radius);
+	}
+
+	table.dataTable thead tr,
+	table.dataTable tfoot tr {
+		z-index: 1;
+	}
+
+	table.dataTable thead tr.tr-column-title--hide .dt-column-title,
+	table.dataTable tfoot tr.tr-column-title--hide .dt-column-title {
+		display: none;
+	}
+
+	table.dataTable thead tr.tr-column-title--hide .dt-column-title + span.dtcc,
+	table.dataTable tfoot tr.tr-column-title--hide .dt-column-title + span.dtcc {
+		flex: 1 1 auto;
+	}
+
+	table.dataTable > thead > tr > th,
+	table.dataTable > thead > tr > td,
+	table.dataTable > tfoot > tr > th,
+	table.dataTable > tfoot > tr > td {
+		padding: var(--dt-head-cell-padding);
+		border: none;
+	}
+
+	table.dataTable tbody,
+	table.dataTable tbody tr > .dtfc-fixed-start,
+	table.dataTable tbody tr > .dtfc-fixed-end {
+		color: var(--dt-theme-body-text);
+		background-color: var(--dt-theme-body-bg);
+	}
+
+	table.dataTable > tbody > tr.selected > * {
+		color: var(--dt-theme-btns-primary-text-active);
+		box-shadow: inset 0 0 0 9999px var(--dt-theme-btns-primary-bg-active);
+	}
+
+	table.dataTable.dtfc-scrolling-left > tbody > tr.selected > .dtfc-fixed-left::after {
+		box-shadow: inset 10px 0 8px -8px var(--dt-theme-btns-primary-bg-active);
+	}
+
+	table.dataTable.dtfc-scrolling-right > tbody > tr.selected > .dtfc-fixed-right::after {
+		box-shadow: inset -10px 0 8px -8px var(--dt-theme-btns-primary-bg-active);
+	}
+
+	table.dataTable tbody tr.selected th,
+	table.dataTable tbody tr.selected td {
+		border-bottom: 1px solid var(--dt-theme-btns-primary-bg-base);
+	}
+
+	table.dataTable tr > .dtfc-fixed-left::after,
+	table.dataTable tr > .dtfc-fixed-right::after {
+		opacity: 0.2;
+		transition: box-shadow .3s, opacity .3s;
+	}
+
+	table.dataTable.dtfc-scrolling-left tr > .dtfc-fixed-left::after {
+		box-shadow: inset 10px 0 8px -8px var(--dt-theme-body-bg);
+	}
+
+	table.dataTable.dtfc-scrolling-right tr > .dtfc-fixed-right::after {
+		box-shadow: inset -10px 0 8px -8px var(--dt-theme-body-bg);
+	}
+
+	table.dataTable tbody tr td.dtcr-moving {
+		background-color: var(--dt-theme-body-bg-alt);
+	}
+
+	table.dataTable tbody tr td.dtcr-moving-first {
+		border-left: 1px solid var(--dt-theme-body-border);
+	}
+
+	table.dataTable tbody tr td.dtcr-moving-last {
+		border-right: 1px solid var(--dt-theme-body-border);
+	}
+
+	table.dataTable tbody tr th,
+	table.dataTable tbody tr td {
+		padding: var(--dt-body-cell-padding);
+		border: none;
+		border-bottom: 1px solid var(--dt-theme-body-border);
+	}
+
+	table.dataTable th.dt-type-numeric div.dt-column-header,
+	table.dataTable th.dt-type-numeric div.dt-column-footer,
+	table.dataTable th.dt-type-date div.dt-column-header,
+	table.dataTable th.dt-type-date div.dt-column-footer,
+	table.dataTable td.dt-type-numeric div.dt-column-header,
+	table.dataTable td.dt-type-numeric div.dt-column-footer,
+	table.dataTable td.dt-type-date div.dt-column-header,
+	table.dataTable td.dt-type-date div.dt-column-footer {
+		flex-direction: row;
+	}
+
+	table.dataTable th.dt-type-numeric,
+	table.dataTable th.dt-type-date,
+	table.dataTable td.dt-type-numeric,
+	table.dataTable td.dt-type-date {
+		text-align: left;
+	}
+
+	table.dataTable .dtrg-group {
+		background-color: var(--dt-theme-body-bg);
+	}
+
+	table.dataTable span.dtcc {
+		margin-top: calc(var(--dt-container-icon-padding) * -0.5);
+		margin-bottom: calc(var(--dt-container-icon-padding) * -0.5);
+	}
+
+	table.dataTable span.dtcc button.dtcc-button,
+	table.dataTable span.dtcc button.dtcc-button:hover {
+		opacity: 1;
+		background: transparent;
+		border: none;
+	}
+
+	table.dataTable span.dtcc button.dtcc-button {
+		display: inline-block;
+		width: var(--dt-container-icon-size);
+		height: var(--dt-container-icon-size);
+		line-height: var(--dt-container-icon-line-height);
+		text-align: center;
+		color: var(--dt-theme-head-icon);
+		padding: var(--dt-container-icon-padding);
+		border-radius: var(--dt-head-icon-border-radius);
+
+		&:not(.dtcc-button_active):hover {
+			color: var(--dt-theme-head-icon-hover);
+		}
+
+		&.dtcc-button_active {
+			color: var(--dashboard-color-primary-blue-active);
+		}
+	}
+
+	table.dataTable span.dtcc button.dtcc-button span.dtcc-button-icon,
+	table.dataTable span.dtcc button.dtcc-button span.dtcc-button-icon svg {
+		width: var(--dt-container-icon-line-height);
+		height: var(--dt-container-icon-line-height);
+		line-height: var(--dt-container-icon-line-height);
+		vertical-align: initial;
+	}
+
+	table.dataTable span.dtcc button.dtcc-button span.dtcc-button-icon {
+		font-size: inherit;
+		color: inherit;
+	}
+
+	/* Styles for "Column control" */
+	div.dtcc-dropdown {
+		width: var(--dt-cc-dropdown-width);
+		margin: var(--dt-cc-dropdown-margin);
+		padding: 0;
+		border: 2px solid var(--dt-theme-cc-dropdown-border);
+		border-radius: var(--dt-cc-dropdown-border-radius);
+		box-shadow: none;
+	}
+
+	div.dtcc-dropdown,
+	div.dtcc-dropdown button.dtcc-button,
+	div.dtcc-dropdown div.dtcc-search > div,
+	div.dtcc-dropdown div.dtcc-search > div div svg {
+		color: var(--dt-theme-cc-dropdown-text);
+	}
+
+	div.dtcc-dropdown,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-buttons,
+	div.dtcc-dropdown button.dtcc-button,
+	div.dtcc-dropdown button.dtcc-button:hover,
+	div.dtcc-dropdown div.dtcc-search > div {
+		background-color: var(--dt-theme-cc-dropdown-bg);
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-buttons,
+	div.dtcc-dropdown button.dtcc-button,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search,
+	div.dtcc-dropdown div.dtcc-search > div,
+	div.dtcc-dropdown div.dtcc-search > div select,
+	div.dtcc-dropdown div.dtcc-search > div input,
+	table.dataTable span.dtcc div.dtcc-search > div select,
+	table.dataTable span.dtcc div.dtcc-search > div input {
+		border: var(--dt-cc-buttons-border);
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search,
+	div.dtcc-dropdown button.dtcc-button,
+	div.dtcc-dropdown div.dtcc-search,
+	div.dtcc-dropdown div.dtcc-search > div select,
+	div.dtcc-dropdown div.dtcc-search > div select option,
+	table.dataTable span.dtcc div.dtcc-search > div select,
+	table.dataTable span.dtcc div.dtcc-search > div select option,
+	div.dtcc-dropdown div.dtcc-search > div input,
+	table.dataTable span.dtcc div.dtcc-search > div input {
+		padding: var(--dt-cc-padding);
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls {
+		gap: var(--dt-cc-padding-vert);
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls button.dtcc-list-selectAll,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls button.dtcc-list-selectNone,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls button.dtcc-list-selectAll:hover,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls button.dtcc-list-selectNone:hover {
+		text-decoration: none;
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search,
+	div.dtcc-dropdown div.dtcc-search > div select,
+	div.dtcc-dropdown div.dtcc-search > div select option,
+	div.dtcc-dropdown div.dtcc-search > div input {
+		color: var(--dt-theme-cc-search-text);
+		background-color: var(--dt-theme-cc-search-bg);
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search::placeholder,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search::-webkit-input-placeholder,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search::-moz-placeholder,
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search:-ms-input-placeholder,
+	div.dtcc-dropdown div.dtcc-search > div input::placeholder,
+	div.dtcc-dropdown div.dtcc-search > div input::-webkit-input-placeholder,
+	div.dtcc-dropdown div.dtcc-search > div input::-moz-placeholder,
+	div.dtcc-dropdown div.dtcc-search > div input:-ms-input-placeholder,
+	table.dataTable span.dtcc div.dtcc-search > div input::placeholder,
+	table.dataTable span.dtcc div.dtcc-search > div input::-webkit-input-placeholder,
+	table.dataTable span.dtcc div.dtcc-search > div input::-moz-placeholder,
+	table.dataTable span.dtcc div.dtcc-search > div input:-ms-input-placeholder {
+		color: var(--dt-theme-cc-search-text);
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search::-moz-placeholder,
+	div.dtcc-dropdown div.dtcc-search > div input::-moz-placeholder,
+	table.dataTable span.dtcc div.dtcc-search > div input::-moz-placeholder {
+		opacity: 1;
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search,
+	div.dtcc-dropdown div.dtcc-search > div select,
+	div.dtcc-dropdown div.dtcc-search > div input,
+	table.dataTable span.dtcc div.dtcc-search > div select,
+	table.dataTable span.dtcc div.dtcc-search > div input {
+		border-radius: var(--dt-cc-search-border-radius);
+		outline: none;
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-controls input.dtcc-list-search:active {
+		color: var(--dt-theme-cc-search-text-active);
+	}
+
+	div.dtcc-dropdown div.dtcc-list div.dtcc-list-buttons {
+		max-height: var(--dt-cc-buttons-max-height);
+	}
+
+	div.dtcc-dropdown button.dtcc-button span.dtcc-button-icon,
+	div.dtcc-dropdown div.dtcc-search > div div,
+	div.dtcc-dropdown div.dtcc-search > div span.dtcc-search-clear,
+	div.dtcc-dropdown div.dtcc-search > div .dtcc-search-type-icon::after,
+	table.dataTable span.dtcc div.dtcc-search > div span.dtcc-search-clear {
+		width: var(--dt-container-icon-size);
+		height: var(--dt-container-icon-size);
+		padding: var(--dt-container-icon-padding);
+	}
+
+	div.dtcc-dropdown button.dtcc-button span.dtcc-button-icon,
+	div.dtcc-dropdown div.dtcc-search > div div {
+		margin: 0 var(--dt-cc-padding-horiz) 0 0;
+	}
+
+	div.dtcc-dropdown button.dtcc-button span.dtcc-button-icon svg,
+	div.dtcc-dropdown div.dtcc-search > div div svg,
+	div.dtcc-dropdown div.dtcc-search > div span.dtcc-search-clear svg,
+	table.dataTable span.dtcc div.dtcc-search > div span.dtcc-search-clear svg {
+		width: var(--dt-container-icon-line-height);
+		height: var(--dt-container-icon-line-height);
+		vertical-align: initial;
+	}
+
+	div.dtcc-dropdown div.dtcc-search > div div {
+		flex: 0 0 var(--dt-container-icon-size);
+	}
+
+	div.dtcc-dropdown div.dtcc-search > div .dtcc-search-type-icon::after {
+		pointer-events: none;
+		content: '\f078';
+		position: absolute;
+		display: inline-block;
+		top: 6px; /* calc((((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) - var(--dt-container-icon-size)) / 2) */
+		right: var(--dt-cc-padding-vert);
+		font-family: 'FontAwesome';
+		font-size: var(--dashboard-icon-font-size-small);
+		line-height: var(--dt-container-icon-line-height);
+		text-align: center;
+		color: inherit;
+		box-sizing: border-box;
+	}
+
+	div.dtcc-dropdown div.dtcc-search > div select,
+	div.dtcc-dropdown div.dtcc-search > div input {
+		flex: 1 1 calc(100% - 36px); /* calc(100% - (var(--dt-container-icon-size) + var(--dt-cc-padding-horiz))) */
+		padding-right: 40px; /* calc(var(--dt-container-icon-size) + (var(--dt-cc-padding-vert) * 2)) */
+	}
+
+	div.dtcc-dropdown div.dtcc-search > div select,
+	table.dataTable span.dtcc div.dtcc-search > div select {
+		-webkit-appearance: none;
+		-moz-appearance: none;
+		appearance: none;
+		-webkit-user-select: none;
+		-moz-user-select: none;
+		user-select: none;
+	}
+
+	div.dtcc-dropdown div.dtcc-search > div select::-ms-expand,
+	table.dataTable span.dtcc div.dtcc-search > div select::-ms-expand {
+		display: none;
+	}
+
+	div.dtcc-dropdown div.dtcc-search > div input,
+	div.dtcc-dropdown div.dtcc-search > div div.dtcc-search-icon {
+		margin-top: var(--dt-cc-padding-vert);
+	}
+
+	div.dtcc-dropdown div.dtcc-search > div span.dtcc-search-clear {
+		right: var(--dt-cc-padding-vert);
+		bottom: calc((((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) - var(--dt-container-icon-size)) / 2);
+	}
+
+	div.dtcc-dropdown div.dtcc-spacer {
+		margin: var(--dashboard-margin-small) 0;
+		border-bottom: 1px solid var(--dt-theme-cc-dropdown-bg-alt);
+	}
+
+	table.dataTable span.dtcc div.dtcc-search > div {
+		position: relative;
+	}
+
+	table.dataTable span.dtcc div.dtcc-search > div div.dtcc-search-type-icon svg {
+		color: var(--dt-theme-cc-search-text);
+	}
+
+	table.dataTable span.dtcc div.dtcc-search > div div.dtcc-search-type-icon,
+	table.dataTable span.dtcc div.dtcc-search > div select {
+		width: 36px; /* calc((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) */
+		height: 36px; /* calc((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) */
+		padding: var(--dt-cc-padding-vert);
+	}
+
+	table.dataTable span.dtcc div.dtcc-search > div select,
+	table.dataTable span.dtcc div.dtcc-search > div select option,
+	table.dataTable span.dtcc div.dtcc-search > div input {
+		color: var(--dt-theme-cc-search-text);
+		background-color: var(--dt-theme-cc-search-bg-alt);
+	}
+
+	table.dataTable span.dtcc div.dtcc-search > div input {
+		padding-right: 60px; /* calc((var(--dt-container-icon-size) + (var(--dt-cc-padding-vert) * 2)) + var(--dt-container-icon-size)) */
+	}
+
+	table.dataTable span.dtcc div.dtcc-search > div span.dtcc-search-clear {
+		top: calc((((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) - var(--dt-container-icon-size)) / 2);
+		right: 36px; /* calc((var(--dashboard-font-size-base) * var(--dashboard-font-line-height-base)) + (var(--dt-cc-padding-vert) * 2)) */
+	}
+
+	/* Table: Stripe */
+	table.dataTable.stripe {
+		> tbody > tr {
+			> * {
+				background-color: var(--dt-theme-body-bg);
+			}
+
+			&:nth-child(even) {
+				> * {
+					box-shadow: inset 0 0 0 9999px var(--dt-theme-body-border);
+					box-shadow: inset 0 0 0 9999px rgba(var(--dt-theme-body-border-rgb), var(--dt-row-stripe-alpha));
+				}
+
+				&.selected > * {
+					box-shadow: inset 0 0 0 9999px var(--dt-theme-btns-primary-bg-active);
+					box-shadow: inset 0 0 0 9999px rgba(var(--dt-theme-btns-primary-bg-active-rgb), var(--dt-row-selected-stripe-alpha));
+				}
+			}
+
+			&:nth-child(odd) {
+				> * {
+					box-shadow: inset 0 0 0 9999px var(--dt-theme-body-bg);
+				}
+
+				&.selected > * {
+					box-shadow: inset 0 0 0 9999px var(--dt-theme-btns-primary-bg-active);
+				}
+			}
+		}
+
+		&.dtfc-scrolling-left > tbody > tr {
+			&:nth-child(even).selected > .dtfc-fixed-left::after {
+				box-shadow: inset 10px 0 8px -8px var(--dt-theme-btns-primary-bg-active);
+				box-shadow: inset 10px 0 8px -8px rgba(var(--dt-theme-btns-primary-bg-active-rgb), var(--dt-row-selected-stripe-alpha));
+			}
+
+			&:nth-child(odd).selected > .dtfc-fixed-left::after {
+				box-shadow: inset 10px 0 8px -8px var(--dt-theme-btns-primary-bg-active);
+			}
+		}
+
+		&.dtfc-scrolling-right > tbody > tr {
+			&:nth-child(even).selected > .dtfc-fixed-right::after {
+				box-shadow: inset -10px 0 8px -8px var(--dt-theme-btns-primary-bg-active);
+				box-shadow: inset -10px 0 8px -8px rgba(var(--dt-theme-btns-primary-bg-active-rgb), var(--dt-row-selected-stripe-alpha));
+			}
+
+			&:nth-child(odd).selected > .dtfc-fixed-right::after {
+				box-shadow: inset -10px 0 8px -8px var(--dt-theme-btns-primary-bg-active);
+			}
+		}
+	}
+
+	/* Table: Cell-border */
+	table.dataTable.cell-border {
+		border-collapse: separate;
+
+		> thead, > tbody, > tfoot {
+			> tr > * {
+				border-right: var(--dt-cell-border);
+				border-bottom: var(--dt-cell-border);
+
+				&:first-child {
+					border-left: var(--dt-cell-border);
+				}
+			}
+		}
+
+		> thead > tr:first-child > * {
+			border-top: var(--dt-cell-border);
+		}
+	}
+
+	div.dt-container.dt-empty-footer table.dataTable.cell-border > tbody > tr:last-child > * {
+		border-bottom: var(--dt-cell-border);
+	}
+}

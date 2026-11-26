@@ -1,0 +1,270 @@
+@use "sass:map";
+
+.btn, .btn-primary, .btn-secondary, .btn-success, .btn-info, .btn-warning, .btn-danger, .btn-light, .btn-dark {
+	--bs-btn-active-shadow: none;
+
+	&:not(.disabled), &:not(:disabled) {
+		&:focus, &:focus-visible {
+			outline: none;
+			box-shadow: none;
+		}
+	}
+}
+
+.btn, .btn-success, .btn-info, .btn-warning, .btn-danger, .btn-light, .btn-dark {
+	--bs-btn-disabled-color: var(--dashboard-theme-btns-default-text-disabled);
+	--bs-btn-disabled-bg: var(--dashboard-theme-btns-default-bg-base);
+	--bs-btn-disabled-border-color: var(--dashboard-theme-btns-default-bg-base);
+
+	--bs-btn-disabled-color: var(--dashboard-theme-btns-default-text-disabled);
+	--bs-btn-disabled-bg: var(--dashboard-theme-btns-default-bg-base);
+	--bs-btn-disabled-border-color: var(--dashboard-theme-btns-default-bg-base);
+}
+
+.btn {
+	--bs-btn-color: var(--dashboard-theme-btns-default-text-base);
+	--bs-btn-bg: var(--dashboard-theme-btns-default-bg-base);
+	--bs-btn-border-color: var(--dashboard-theme-btns-default-bg-base);
+
+	--bs-btn-hover-color: var(--dashboard-theme-btns-default-text-hover);
+	--bs-btn-hover-bg: var(--dashboard-theme-btns-default-bg-base);
+	--bs-btn-hover-border-color: var(--dashboard-theme-btns-default-bg-base);
+
+	--bs-btn-active-color: var(--dashboard-theme-btns-default-text-active);
+	--bs-btn-active-bg: var(--dashboard-theme-btns-default-bg-base);
+	--bs-btn-active-border-color: var(--dashboard-theme-btns-default-bg-base);
+
+	--bs-btn-disabled-color: var(--dashboard-theme-btns-default-text-disabled);
+	--bs-btn-disabled-bg: var(--dashboard-theme-btns-default-bg-base);
+	--bs-btn-disabled-border-color: var(--dashboard-theme-btns-default-bg-base);
+
+	--bs-btn-focus-box-shadow: none;
+
+	&:not(.btn-link) {
+		text-decoration: none !important;
+	}
+}
+
+.btn-primary {
+	--bs-btn-color: var(--dashboard-theme-btns-primary-text-base);
+	--bs-btn-bg: var(--dashboard-theme-btns-primary-bg-base);
+	--bs-btn-border-color: var(--dashboard-theme-btns-primary-bg-base);
+
+	--bs-btn-hover-color: var(--dashboard-theme-btns-primary-text-hover);
+	--bs-btn-hover-bg: var(--dashboard-theme-btns-primary-bg-hover);
+	--bs-btn-hover-border-color: var(--dashboard-theme-btns-primary-bg-hover);
+
+	--bs-btn-active-color: var(--dashboard-theme-btns-primary-text-active);
+	--bs-btn-active-bg: var(--dashboard-theme-btns-primary-bg-active);
+	--bs-btn-active-border-color: var(--dashboard-theme-btns-primary-bg-active);
+
+	--bs-btn-disabled-color: var(--dashboard-theme-btns-primary-text-disabled);
+	--bs-btn-disabled-bg: var(--dashboard-theme-btns-primary-bg-disabled);
+	--bs-btn-disabled-border-color: var(--dashboard-theme-btns-primary-bg-disabled);
+}
+
+.btn-secondary {
+	--bs-btn-color: var(--dashboard-theme-btns-secondary-text-base);
+	--bs-btn-bg: var(--dashboard-theme-btns-secondary-bg-base);
+	--bs-btn-border-color: var(--dashboard-theme-btns-secondary-bg-base);
+
+	--bs-btn-hover-color: var(--dashboard-theme-btns-secondary-text-hover);
+	--bs-btn-hover-bg: var(--dashboard-theme-btns-secondary-bg-hover);
+	--bs-btn-hover-border-color: var(--dashboard-theme-btns-secondary-bg-hover);
+
+	--bs-btn-active-color: var(--dashboard-theme-btns-secondary-text-active);
+	--bs-btn-active-bg: var(--dashboard-theme-btns-secondary-bg-active);
+	--bs-btn-active-border-color: var(--dashboard-theme-btns-secondary-bg-active);
+
+	--bs-btn-disabled-color: var(--dashboard-theme-btns-secondary-text-disabled);
+	--bs-btn-disabled-bg: var(--dashboard-theme-btns-secondary-bg-disabled);
+	--bs-btn-disabled-border-color: var(--dashboard-theme-btns-secondary-bg-disabled);
+
+	&--alt {
+		--bs-btn-color: var(--dashboard-theme-btns-secondary-alt-text-base);
+		--bs-btn-bg: var(--dashboard-theme-btns-secondary-alt-bg-base);
+		--bs-btn-border-color: var(--dashboard-theme-btns-secondary-alt-bg-base);
+
+		--bs-btn-hover-color: var(--dashboard-theme-btns-secondary-alt-text-hover);
+		--bs-btn-hover-bg: var(--dashboard-theme-btns-secondary-alt-bg-hover);
+		--bs-btn-hover-border-color: var(--dashboard-theme-btns-secondary-alt-bg-hover);
+
+		--bs-btn-active-color: var(--dashboard-theme-btns-secondary-alt-text-active);
+		--bs-btn-active-bg: var(--dashboard-theme-btns-secondary-alt-bg-active);
+		--bs-btn-active-border-color: var(--dashboard-theme-btns-secondary-alt-bg-active);
+
+		--bs-btn-disabled-color: var(--dashboard-theme-btns-secondary-alt-text-disabled);
+		--bs-btn-disabled-bg: var(--dashboard-theme-btns-secondary-alt-bg-disabled);
+		--bs-btn-disabled-border-color: var(--dashboard-theme-btns-secondary-alt-bg-disabled);
+	}
+}
+
+.btn-success {
+	--bs-btn-color: var(--dashboard-color-primary-white);
+	--bs-btn-bg: var(--dashboard-color-secondary-green-700);
+	--bs-btn-border-color: var(--dashboard-color-secondary-green-700);
+
+	--bs-btn-hover-color: var(--dashboard-color-primary-white);
+	--bs-btn-hover-bg: var(--dashboard-color-secondary-green-600);
+	--bs-btn-hover-border-color: var(--dashboard-color-secondary-green-600);
+
+	--bs-btn-active-color: var(--dashboard-color-primary-white);
+	--bs-btn-active-bg: var(--dashboard-color-status-green);
+	--bs-btn-active-border-color: var(--dashboard-color-status-green);
+}
+
+.btn-info {
+	--bs-btn-color: var(--dashboard-color-primary-white);
+	--bs-btn-bg: var(--dashboard-color-primary-blue-600);
+	--bs-btn-border-color: var(--dashboard-color-primary-blue-600);
+
+	--bs-btn-hover-color: var(--dashboard-color-primary-white);
+	--bs-btn-hover-bg: var(--dashboard-color-primary-blue-500);
+	--bs-btn-hover-border-color: var(--dashboard-color-primary-blue-500);
+
+	--bs-btn-active-color: var(--dashboard-color-primary-white);
+	--bs-btn-active-bg: var(--dashboard-color-primary-blue-700);
+	--bs-btn-active-border-color: var(--dashboard-color-primary-blue-700);
+}
+
+.btn-warning {
+	--bs-btn-color: var(--dashboard-color-primary-white);
+	--bs-btn-bg: var(--dashboard-color-other-yellow-700);
+	--bs-btn-border-color: var(--dashboard-color-other-yellow-700);
+
+	--bs-btn-hover-color: var(--dashboard-color-primary-white);
+	--bs-btn-hover-bg: var(--dashboard-color-other-yellow-600);
+	--bs-btn-hover-border-color: var(--dashboard-color-other-yellow-600);
+
+	--bs-btn-active-color: var(--dashboard-color-primary-white);
+	--bs-btn-active-bg: var(--dashboard-color-status-yellow);
+	--bs-btn-active-border-color: var(--dashboard-color-status-yellow);
+}
+
+.btn-danger {
+	--bs-btn-color: var(--dashboard-color-primary-white);
+	--bs-btn-bg: var(--dashboard-color-other-red-700);
+	--bs-btn-border-color: var(--dashboard-color-other-red-700);
+
+	--bs-btn-hover-color: var(--dashboard-color-primary-white);
+	--bs-btn-hover-bg: var(--dashboard-color-other-red-600);
+	--bs-btn-hover-border-color: var(--dashboard-color-other-red-600);
+
+	--bs-btn-active-color: var(--dashboard-color-primary-white);
+	--bs-btn-active-bg: var(--dashboard-color-status-red);
+	--bs-btn-active-border-color: var(--dashboard-color-status-red);
+}
+
+.btn-light {
+	--bs-btn-color: #{map.get($light-theme, "text-main")};
+	--bs-btn-bg: #{map.get($light-theme, "dashboard-bg")};
+	--bs-btn-border-color: #{map.get($light-theme, "dashboard-bg")};
+
+	--bs-btn-hover-color: #{map.get($light-theme, "text-main")};
+	--bs-btn-hover-bg: #{map.get($light-theme, "widget-second")};
+	--bs-btn-hover-border-color: #{map.get($light-theme, "widget-second")};
+
+	--bs-btn-active-color: #{map.get($light-theme, "text-main")};
+	--bs-btn-active-bg: #{map.get($light-theme, "widget-first")};
+	--bs-btn-active-border-color: #{map.get($light-theme, "widget-first")};
+}
+
+.btn-dark {
+	--bs-btn-color: #{map.get($dark-theme, "text-main")};
+	--bs-btn-bg: #{map.get($dark-theme, "dashboard-bg")};
+	--bs-btn-border-color: #{map.get($dark-theme, "dashboard-bg")};
+
+	--bs-btn-hover-color: #{map.get($dark-theme, "text-main")};
+	--bs-btn-hover-bg: #{map.get($dark-theme, "widget-second")};
+	--bs-btn-hover-border-color: #{map.get($dark-theme, "widget-second")};
+
+	--bs-btn-active-color: #{map.get($dark-theme, "text-main")};
+	--bs-btn-active-bg: #{map.get($dark-theme, "widget-first")};
+	--bs-btn-active-border-color: #{map.get($dark-theme, "widget-first")};
+}
+
+.btn-check:checked + .btn,
+:not(.btn-check) + .btn:active, 
+.btn:active,
+.btn.active,
+.btn.show {
+	color: var(--bs-btn-active-color);
+	background-color: var(--bs-btn-active-bg);
+	border-color: var(--bs-btn-active-border-color);
+}
+
+.btn-link {
+	--bs-btn-color: #{$btn-link-color};
+	--bs-btn-hover-color: #{$btn-link-hover-color};
+	--bs-btn-active-color: var(--dashboard-theme-btns-primary-bg-base);
+}
+
+.btn-sm {
+	line-height: var(--dashboard-font-line-height-small);
+}
+
+.btn--primary, .btn-outline-primary, .btn.btn--active {
+	@extend .btn-primary;
+}
+
+.btn--secondary, .btn-outline-secondary {
+	@extend .btn-secondary;
+}
+
+.btn--success, .btn-outline-success {
+	@extend .btn-success;
+}
+
+.btn--info, .btn-outline-info {
+	@extend .btn-info;
+}
+
+.btn--warning, .btn-outline-warning {
+	@extend .btn-warning;
+}
+
+.btn--danger, .btn-outline-danger {
+	@extend .btn-danger;
+}
+
+.btn--light, .btn-outline-light {
+	@extend .btn-light;
+}
+
+.btn--dark, .btn-outline-dark {
+	@extend .btn-dark;
+}
+
+.btn--active {
+	@extend .btn-primary;
+}
+
+.btn--large, .btn--size-lg {
+	@extend .btn-lg;
+}
+
+.btn--small, .btn--size-sm {
+	@extend .btn-sm;
+}
+
+.btn-icon {
+	--dashboard-icon-btn-size-base: #{(((map.get($template-font, "size-base") * map.get($template-font, "line-height-base"))) + (map.get($template-margin, "small") * 2))};
+	--dashboard-icon-btn-font-size: var(--dashboard-font-size-large);
+	width: var(--dashboard-icon-btn-size-base);
+	height: var(--dashboard-icon-btn-size-base);
+	font-size: var(--dashboard-icon-btn-font-size);
+	line-height: var(--dashboard-icon-btn-size-base);
+	margin: 0;
+	padding: 0;
+	border-radius: 50%;
+
+	&.btn-lg, &.btn--large, &.btn--size-lg {
+		--dashboard-icon-btn-size-base: #{(((map.get($template-font, "size-base") * map.get($template-font, "line-height-base"))) + (map.get($template-margin, "base") * 2))};
+		--dashboard-icon-btn-font-size: var(--dashboard-font-size-h2);
+	}
+
+	&.btn-sm, &.btn--small, &.btn--size-sm {
+		--dashboard-icon-btn-size-base: #{(((map.get($template-font, "size-base") * map.get($template-font, "line-height-base"))) + (map.get($template-margin, "small-extra") * 2))};
+		--dashboard-icon-btn-font-size: var(--dashboard-font-size-base);
+	}
+}

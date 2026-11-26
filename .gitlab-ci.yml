@@ -1,0 +1,61 @@
+image: repos.krskcit.ru:5050/open/docker-images:node_22.19.0-slim
+
+deploy-prod:
+  stage: deploy
+  tags:
+    - runner-repos-docker
+  before_script:
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan $DEPLOY_HOST_PROD >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+  script:
+    - npm run prod
+    - scp -r www/portalImages/assets $DEPLOY_USER@$DEPLOY_HOST_PROD:$DEPLOY_PATH_ASSETS/
+    - scp -r www/customjs $DEPLOY_USER@$DEPLOY_HOST_PROD:$DEPLOY_PATH_CUSTOMJS/
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      when: always
+    - when: never
+
+deploy-test:
+  stage: deploy
+  tags:
+    - runner-repos-docker
+  before_script:
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan $DEPLOY_HOST_TEST >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+  script:
+    - npm run prod
+    - scp -r www/portalImages/assets $DEPLOY_USER@$DEPLOY_HOST_TEST:$DEPLOY_PATH_ASSETS/
+    - scp -r www/customjs $DEPLOY_USER@$DEPLOY_HOST_TEST:$DEPLOY_PATH_CUSTOMJS/
+  rules:
+    - if: $CI_COMMIT_BRANCH == "release_test"
+      when: always
+    - when: never
+
+deploy-demo:
+  stage: deploy
+  tags:
+    - runner-repos-docker
+  before_script:
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan $DEPLOY_HOST_DEMO >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+  script:
+    - ssh $DEPLOY_USER@$DEPLOY_HOST_DEMO "cd $DEPLOY_PATH_DEMO_MASTER && docker compose down && git pull && docker compose up -d && cd $DEPLOY_PATH_DEMO_TEST && docker compose down && git pull && docker compose up -d"
+  rules:
+    - if: $CI_COMMIT_BRANCH == "release_test"
+      when: always
+    - if: $CI_COMMIT_BRANCH == "master"
+      when: always
+    - when: never

@@ -1,0 +1,25 @@
+@use "sass:map";
+
+@forward "datatables-theme-dark" as dtDark-* with (
+	$varsTemplateColor: $template-color,
+	$vars: (
+		"dashboard-bg": #18191E,
+		"dashboard-bg-rgb": (24, 25, 30),
+		"text-main": #FBFBFB,
+		"text-main-rgb": (251, 251, 251),
+		"text-extra": #B1C1DC,
+		"text-extra-rgb": (177, 193, 220),
+		"widget-first": #25272F,
+		"widget-second": #30333D
+	),
+	$varsAlt: (
+		"dashboard-bg": #1E293B,
+		"dashboard-bg-rgb": (30, 41, 59),
+		"text-main": #FBFBFB,
+		"text-main-rgb": (251, 251, 251),
+		"text-extra": #B2BECE,
+		"text-extra-rgb": (178, 190, 206),
+		"widget-first": #2A3649,
+		"widget-second": #39475B
+	)
+);

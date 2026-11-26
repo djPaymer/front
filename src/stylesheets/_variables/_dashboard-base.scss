@@ -1,0 +1,134 @@
+@use "sass:math" as *;
+@use "sass:map";
+
+$vars: () !default;
+
+// Variables: Dashboard "grid"
+$grid: (
+	"breakpoints": map.get($vars, "grid", "breakpoints"),
+	"container": map.get($vars, "grid", "container"),
+	"columns": map.get($vars, "grid", "columns"),
+	"padding": map.get($vars, "grid", "padding")
+);
+
+// Variables: Dashboard "base"
+$base: (
+	"module-size": map.get($vars, "module-size"),
+);
+
+// Variables: Dashboard "color": status, primary, secondary, other
+$color: (
+	"status-red": #CE3434,
+	"status-red-rgb": (206, 52, 52),
+	"status-yellow": #E59708,
+	"status-yellow-rgb": (229, 151, 8),
+	"status-green": #14AE5C,
+	"status-green-rgb": (20, 174, 92),
+	"primary-white": #FBFBFB,
+	"primary-black": #2D3748,
+	"primary-blue-700": #053C8E,
+	"primary-blue-600": #2567C9,
+	"primary-blue-500": #2A72DE,
+	"primary-blue-400": #538BDF,
+	"primary-blue-300": #6EA5F4,
+	"primary-blue-300-rgb": (110, 165, 244),
+	"primary-blue-active": #166FF2,
+	"primary-blue-active-rgb": (22, 111, 242),
+	"secondary-violet-700": #7115B7,
+	"secondary-violet-600": #8719E0,
+	"secondary-violet-500": #9446ED,
+	"secondary-violet-400": #A368FC,
+	"secondary-violet-300": #B990FF,
+	"secondary-turquoise-700": #07818F,
+	"secondary-turquoise-600": #099AA4,
+	"secondary-turquoise-500": #2CB1BC,
+	"secondary-turquoise-400": #38BEC9,
+	"secondary-turquoise-300": #7DD1D8,
+	"secondary-pink-700": #AD2167,
+	"secondary-pink-600": #C42D78,
+	"secondary-pink-500": #DA4A91,
+	"secondary-pink-400": #E668A7,
+	"secondary-pink-300": #F191C1,
+	"secondary-green-700": #2F855A,
+	"secondary-green-600": #38A169,
+	"secondary-green-500": #48BB78,
+	"secondary-green-400": #68D391,
+	"secondary-green-300": #9AE6B4,
+	"secondary-orange-700": #C95921,
+	"secondary-orange-600": #DD6B20,
+	"secondary-orange-500": #ED8936,
+	"secondary-orange-400": #F6AD55,
+	"secondary-orange-300": #FBD38D,
+	"other-yellow-700": #F0B429,
+	"other-yellow-600": #F7C948,
+	"other-yellow-500": #FADB5F,
+	"other-yellow-400": #FCE588,
+	"other-yellow-300": #F8E3A3,
+	"other-red-700": #A61B1B,
+	"other-red-600": #BA2525,
+	"other-red-500": #D64545,
+	"other-red-400": #E66A6A,
+	"other-red-300": #F29B9B,
+	"other-grey-700": #323F4B,
+	"other-grey-600": #3E4C59,
+	"other-grey-500": #52606D,
+	"other-grey-400": #616E7C,
+	"other-grey-300": #7B8794
+);
+
+// Variables: Dashboard "size"
+$size: (
+	"dropdown-width": auto,
+	"dropdown-width-min": 150px,
+	"dropdown-width-max": 300px
+);
+
+// Variables: Dashboard "font"
+$font: (
+	"family": map.get($vars, "font-family"),
+	"size-base": map.get($vars, "font-size"),
+	"size-large": ceil(map.get($vars, "font-size") * map.get($vars, "ratio", "font-size", "lg")),
+	"size-small": ceil(map.get($vars, "font-size") * map.get($vars, "ratio", "font-size", "sm")),
+	"size-small-extra": ceil(map.get($vars, "font-size") * map.get($vars, "ratio", "font-size", "xs")),
+
+	"size-x2": ceil(map.get($vars, "font-size") * map.get($vars, "ratio", "font-size", "x2")),
+	"size-h1": ceil(map.get($vars, "font-size") * map.get($vars, "ratio", "font-size", "h1")),
+	"size-h2": ceil(map.get($vars, "font-size") * map.get($vars, "ratio", "font-size", "h2")),
+	"size-h3": ceil(map.get($vars, "font-size") * map.get($vars, "ratio", "font-size", "lg")),
+	"weight-bold": map.get($vars, "weight", "bold"),
+	"weight-medium": map.get($vars, "weight", "medium"),
+	"weight-normal": map.get($vars, "weight", "normal"),
+	"weight-heading": map.get($vars, "weight", "bold"),
+	"line-height-base": map.get($vars, "ratio", "line-height", "base"),
+	"line-height-large": map.get($vars, "ratio", "line-height", "lg"),
+	"line-height-small": map.get($vars, "ratio", "line-height", "sm"),
+	"line-height-x2": map.get($vars, "ratio", "line-height", "x2"),
+	"line-height-h1": map.get($vars, "ratio", "line-height", "h1"),
+	"line-height-h2": map.get($vars, "ratio", "line-height", "h2"),
+	"line-height-h3": map.get($vars, "ratio", "line-height", "lg")
+);
+
+// Variables: Dashboard "icon"
+$icon: (
+	"size": ceil(map.get($font, "size-base") * 1.5),
+	"font-size": map.get($font, "size-base"),
+	"font-size-small": map.get($font, "size-small-extra")
+);
+
+// Variables: Dashboard "margin"
+$margin: (
+	"base": ceil(map.get($vars, "module-size") * 3),
+	"large": ceil(map.get($vars, "module-size") * 4),
+	"large-extra": ceil(map.get($vars, "module-size") * 6),
+	"small": ceil(map.get($vars, "module-size") * 2),
+	"small-extra": map.get($vars, "module-size"),
+	"grid": ceil(map.get($vars, "module-size") * 5)
+);
+
+// Variables: Dashboard "border"
+$border: (
+	"radius-base": ceil(map.get($vars, "module-size") * 1.5),
+	"radius-large": ceil(map.get($vars, "module-size") * 3),
+	"radius-small": map.get($vars, "module-size"),
+	"radius-none": 0px
+);

@@ -1,0 +1,277 @@
+[
+	{
+		"general": {
+			"renderTo": "9824bebc77b7482e8f5b5a8b530e8e0c",
+			"type": "UserWidget",
+			"drillPath": []
+		},
+		"colors": [
+			"rgba(40, 238, 150, 1)",
+			"rgba(255, 217, 0, 1)",
+			"rgba(255, 70, 69, 1)",
+			"rgba(181, 181, 181, 1)",
+			"rgba(60, 146, 255, 1)",
+			"rgba(100, 229, 114, 1)",
+			"rgba(255, 150, 85, 1)",
+			"rgba(255, 242, 99, 1)",
+			"rgba(106, 249, 196, 1)",
+			"rgba(145, 232, 225, 1)"
+		],
+		"data": {
+			"primaryData": {
+				"keys": [
+					"root"
+				],
+				"values": [],
+				"items": [],
+				"metadata": [],
+				"cols": []
+			},
+			"secondaryData": null
+		},
+		"props": {
+			"msDataTemplate": {
+				"Всего сообщений в статусе ВЫПОЛНЕНО": null,
+				"Получена обратная связь": null,
+				"Заявитель удовлетворен": null,
+				"% удовлетворенности": null
+			},
+			"msColumns": {
+				"keys": [
+					"Executor"
+				],
+				"values": [
+					"Всего сообщений в статусе ВЫПОЛНЕНО",
+					"Получена обратная связь",
+					"Заявитель удовлетворен",
+					"% удовлетворенности"
+				]
+			},
+			"msTemplatePath": "/admin/portal/assets/config/widget-cube-map/scheme-krsk-omsu61.json",
+			"msTemplateClass": "omsu omsu--61",
+			"msNamingKey": "adm",
+			"msLegendItems": {
+				"max": {
+					"title": "MAX",
+					"color": "#14ae5c",
+					"col": "",
+					"operator": "<|<=|==|!=|>=|>",
+					"value": 80,
+					"min": null,
+					"max": null
+				},
+				"avg": {
+					"title": "AVG",
+					"color": "#e59708",
+					"col": "",
+					"operator": "<|<=|==|!=|>=|>",
+					"value": null,
+					"min": 50,
+					"max": 80
+				},
+				"min": {
+					"title": "MIN",
+					"color": "#ce3434",
+					"col": "",
+					"operator": "<|<=|==|!=|>=|>",
+					"value": 50,
+					"min": null,
+					"max": null
+				}
+			},
+			"msTemplateCustomMap": false,
+			"msTemplateCustomPath": "/admin/portal/assets/config/widget-cube-map",
+			"msTemplateIokkMap": false,
+			"msTemplateOmsu61Map": true,
+			"msDisplayColumnName": "% удовлетворенности",
+			"msDisplayTooltip": true,
+			"msHeaderTooltipShow": false,
+			"msHeaderTooltipContent": "",
+			"msNamingFull": false,
+			"msNamingAdm": true,
+			"msNamingUsePostfix": false,
+			"msNamingPostfix": "",
+			"msLegendHiddenTitle": false,
+			"msLegendShowCount": false,
+			"msLegendMinimize": false,
+			"msLegendGradient": true,
+			"msLegendGradientMin": "rgb(206,52,52)",
+			"msLegendGradientMax": "rgb(20,174,92)",
+			"msLegendGradientUseThirdColor": true,
+			"msLegendGradientCenter": "rgb(229,151,8)",
+			"msBaseItemColorUse": false,
+			"msBaseItemColor": "rgb(48,51,61)",
+			"msDataMaxValueDisplayColumn": 100,
+			"msSelectDataByCubeLegend": true
+		},
+		"maper": {}
+	},
+	{
+		"general": {
+			"renderTo": "e0c66321b2454cac83caad333dc7b67e",
+			"type": "UserWidget",
+			"drillPath": []
+		},
+		"colors": [
+			"rgba(40, 238, 150, 1)",
+			"rgba(255, 217, 0, 1)",
+			"rgba(255, 70, 69, 1)",
+			"rgba(181, 181, 181, 1)",
+			"rgba(60, 146, 255, 1)",
+			"rgba(100, 229, 114, 1)",
+			"rgba(255, 150, 85, 1)",
+			"rgba(255, 242, 99, 1)",
+			"rgba(106, 249, 196, 1)",
+			"rgba(145, 232, 225, 1)"
+		],
+		"data": {
+			"primaryData": {
+				"keys": [
+					"root"
+				],
+				"values": [],
+				"items": [],
+				"metadata": [],
+				"cols": []
+			},
+			"secondaryData": null
+		},
+		"props": {
+			"msTemplateCustomMap": false,
+			"msTemplateCustomPath": "/admin/portal/assets/config/widget-cube-map",
+			"msTemplateIokkMap": false,
+			"msTemplateOmsu61Map": true,
+			"msDisplayColumnName": "",
+			"msDisplayTooltip": true,
+			"msHeaderTooltipShow": true,
+			"msHeaderTooltipContent": "Переключение цветовых схем через \"destroy\"",
+			"msNamingFull": false,
+			"msNamingAdm": false,
+			"msNamingUsePostfix": false,
+			"msNamingPostfix": "Красноярского края",
+			"msLegendHiddenTitle": false,
+			"msLegendShowCount": false,
+			"msLegendMinimize": false,
+			"msLegendGradient": false,
+			"msLegendGradientMin": "rgb(20,174,92)",
+			"msLegendGradientMax": "rgb(206,52,52)",
+			"msLegendGradientUseThirdColor": false,
+			"msLegendGradientCenter": "rgb(229,151,8)",
+			"msBaseItemColorUse": false,
+			"msBaseItemColor": "rgb(110,165,243)",
+			"msSelectDataByCubeLegend": true,
+			"msSelectDataByMapCell": true,
+			"msLegendItems": {
+				"max": {
+					"title": "От 1000",
+					"color": "#14ae5c",
+					"col": "Status",
+					"operator": ">=",
+					"value": 1000,
+					"min": null,
+					"max": null
+				},
+				"avg": {
+					"title": "От 100 до 1000",
+					"color": "#e59708",
+					"col": "Status",
+					"operator": "[>=, <]",
+					"value": null,
+					"min": 100,
+					"max": 1000
+				},
+				"min": {
+					"title": "До 100",
+					"color": "#ce3434",
+					"col": "Status",
+					"operator": "<",
+					"value": 100,
+					"min": null,
+					"max": null
+				}
+			}
+		}
+	},
+	{
+		"general": {
+			"renderTo": "d8354c93469a488592de956537e6fb4e",
+			"type": "UserWidget",
+			"drillPath": [],
+			"animation": true
+		},
+		"colors": [
+			"rgba(40, 238, 150, 1)",
+			"rgba(255, 217, 0, 1)",
+			"rgba(255, 70, 69, 1)",
+			"rgba(181, 181, 181, 1)",
+			"rgba(60, 146, 255, 1)",
+			"rgba(100, 229, 114, 1)",
+			"rgba(255, 150, 85, 1)",
+			"rgba(255, 242, 99, 1)",
+			"rgba(106, 249, 196, 1)",
+			"rgba(145, 232, 225, 1)"
+		],
+		"data": {
+			"primaryData": {
+				"keys": [
+					"root"
+				],
+				"values": [],
+				"items": [],
+				"metadata": [],
+				"cols": []
+			},
+			"secondaryData": null
+		},
+		"props": {
+			"msTemplateCustomMap": false,
+			"msTemplateCustomPath": "/admin/portal/assets/config/widget-cube-map",
+			"msTemplateIokkMap": false,
+			"msTemplateOmsu61Map": true,
+			"msDisplayColumnName": "Достигнуто",
+			"msDisplayTooltip": true,
+			"msHeaderTooltipShow": false,
+			"msHeaderTooltipContent": "",
+			"msNamingFull": false,
+			"msNamingAdm": false,
+			"msNamingUsePostfix": false,
+			"msNamingPostfix": "Красноярского края",
+			"msLegendHiddenTitle": false,
+			"msLegendShowCount": true,
+			"msLegendMinimize": true,
+			"msLegendGradient": true,
+			"msLegendGradientMin": "rgb(206,52,52)",
+			"msLegendGradientMax": "rgb(20,174,92)",
+			"msLegendTextMin": "0%",
+			"msLegendTextMax": "100%",
+			"msLegendGradientUseThirdColor": false,
+			"msLegendGradientCenter": "rgb(229,151,8)",
+			"msBaseItemColorUse": false,
+			"msBaseItemColor": "rgb(48,51,61)",
+			"msSelectDataByCubeLegend": false,
+			"msSelectDataByMapCell": false,
+			"msLegendItems": {
+				"max": {
+					"title": "100%",
+					"color": "#14ae5c",
+					"operator": "==",
+					"value": 1
+				},
+				"avg": {
+					"title": "От 30 до 100%",
+					"color": "#e59708",
+					"operator": "[>=, <]",
+					"min": 0.3,
+					"max": 1
+				},
+				"min": {
+					"title": "До 30%",
+					"color": "#ce3434",
+					"operator": "[>=, <]",
+					"min": 0,
+					"max": 0.3
+				}
+			}
+		}
+	}
+]

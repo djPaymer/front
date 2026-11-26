@@ -1,0 +1,50 @@
+@use "sass:map";
+
+// scss-docs-start: Theme colors map
+$theme-colors: (
+	"primary": $primary,
+	"secondary": $secondary,
+	"success": $success,
+	"info": $info,
+	"warning": $warning,
+	"danger": $danger,
+	"light": $light,
+	"dark": $dark,
+	"red": map.get($template-color, "status-red"),
+	"yellow": map.get($template-color, "status-yellow"),
+	"green": map.get($template-color, "status-green")
+);
+// scss-docs-end: Theme colors map
+
+// scss-docs-start: Theme text variables
+$primary-text-emphasis: map.get($template-color, "primary-white");
+$secondary-text-emphasis: map.get($template-color, "primary-white");
+$success-text-emphasis: map.get($template-color, "primary-white");
+$info-text-emphasis: map.get($template-color, "primary-white");
+$warning-text-emphasis: map.get($template-color, "primary-white");
+$danger-text-emphasis: map.get($template-color, "primary-white");
+$light-text-emphasis: map.get($light-theme, "text-main");
+$dark-text-emphasis: map.get($dark-theme, "text-main");
+// scss-docs-end: Theme text variables
+
+// scss-docs-start: Theme bg subtle variables
+$primary-bg-subtle: var(--dashboard-color-primary-blue-active);
+$secondary-bg-subtle: var(--dashboard-color-secondary-violet-600);
+$success-bg-subtle: var(--dashboard-color-status-green);
+$info-bg-subtle: var(--dashboard-color-secondary-turquoise-600);
+$warning-bg-subtle: var(--dashboard-color-status-yellow);
+$danger-bg-subtle: var(--dashboard-color-status-red);
+$light-bg-subtle: map.get($light-theme, "widget-second");
+$dark-bg-subtle: map.get($dark-theme, "widget-second");
+// scss-docs-end: Theme bg subtle variables
+
+// scss-docs-start: Theme border subtle variables
+$primary-border-subtle: var(--dashboard-color-primary-blue-300);
+$secondary-border-subtle: var(--dashboard-color-secondary-violet-400);
+$success-border-subtle: var(--dashboard-color-secondary-green-300);
+$info-border-subtle: var(--dashboard-color-secondary-turquoise-400);
+$warning-border-subtle: var(--dashboard-color-other-yellow-300);
+$danger-border-subtle: var(--dashboard-color-other-red-300);
+$dark-border-subtle: map.get($light-btns, "primary-bg-disabled");
+$dark-border-subtle: map.get($dark-btns, "primary-bg-disabled");
+// scss-docs-end: Theme border subtle variables

@@ -1,0 +1,25 @@
+&:not(.va-widget--custom) {
+	@include isolation-widget-base();
+
+	&:not(.va-widget--header) {
+		padding: var(--dashboard-border-radius-large) !important;
+	}
+
+	.va-widget-header-container {
+		align-items: flex-start;
+		gap: var(--dashboard-margin-base);
+
+		.va-widget-header {
+			@include isolation-widget-header();
+
+			+ .icon-group {
+				display: flex;
+				gap: var(--dashboard-margin-small);
+
+				&, .btn-icon {
+					flex: 0 0 auto;
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,29 @@
+@use "sass:map";
+
+@forward "dashboard-theme-light" as light-* with (
+	$varsTemplateColor: $template-color,
+	$vars: (
+		"dashboard-bg": #DBDEE3,
+		"dashboard-bg-rgb": (219, 222, 227),
+		"text-main": #1F2937,
+		"text-main-rgb": (31, 41, 55),
+		"text-extra": #5C6572,
+		"text-extra-rgb": (92, 101, 114),
+		"widget-first": #FBFBFB,
+		"widget-second": #EBECEF,
+		"dt-body-border": #B8BEC6,
+		"dt-body-border-rgb": (184, 190, 198)
+	),
+	$varsAlt: (
+		"dashboard-bg": #F2F5FF,
+		"dashboard-bg-rgb": (242, 245, 255),
+		"text-main": #2D3748,
+		"text-main-rgb": (45, 55, 72),
+		"text-extra": #48669E,
+		"text-extra-rgb": (72, 102, 158),
+		"widget-first": #FBFBFB,
+		"widget-second": #F2F5FF,
+		"dt-body-border": #EDF2F7,
+		"dt-body-border-rgb": (237, 242, 247)
+	)
+);

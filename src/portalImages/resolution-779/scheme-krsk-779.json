@@ -1,0 +1,86 @@
+[
+	{
+		"area": "1 / 4",
+		"title": "Советский",
+		"bsPlacement": "bottom",
+		"templates": {
+			"name": "Советский",
+			"nameFull": "Советский",
+			"adm": "Советский",
+			"admFull": "Советский",
+			"otherNames": []
+		}
+	},
+	{
+		"area": "2 / 3",
+		"title": "Центральный",
+		"bsPlacement": "bottom",
+		"templates": {
+			"name": "Центральный",
+			"nameFull": "Центральный",
+			"adm": "Центральный",
+			"admFull": "Центральный",
+			"otherNames": []
+		}
+	},
+	{
+		"area": "3 / 4",
+		"title": "Ленинский",
+		"bsPlacement": "left",
+		"templates": {
+			"name": "Ленинский",
+			"nameFull": "Ленинский",
+			"adm": "Ленинский",
+			"admFull": "Ленинский",
+			"otherNames": []
+		}
+	},
+	{
+		"area": "3 / 2",
+		"title": "Железнодорожный",
+		"bsPlacement": "bottom",
+		"templates": {
+			"name": "Железнодорожный",
+			"nameFull": "Железнодорожный",
+			"adm": "Железнодорожный",
+			"admFull": "Железнодорожный",
+			"otherNames": []
+		}
+	},
+	{
+		"area": "4 / 4",
+		"title": "Кировский",
+		"bsPlacement": "bottom",
+		"templates": {
+			"name": "Кировский",
+			"nameFull": "Кировский",
+			"adm": "Кировский",
+			"admFull": "Кировский",
+			"otherNames": []
+		}
+	},
+	{
+		"area": "3 / 1",
+		"title": "Октябрьский",
+		"bsPlacement": "right",
+		"templates": {
+			"name": "Октябрьский",
+			"nameFull": "Октябрьский",
+			"adm": "Октябрьский",
+			"admFull": "Октябрьский",
+			"otherNames": []
+		}
+	},
+	{
+		"area": "4 / 3",
+		"title": "Свердловский",
+		"bsPlacement": "top",
+		"templates": {
+			"name": "Свердловский",
+			"nameFull": "Свердловский",
+			"adm": "Свердловский",
+			"admFull": "Свердловский",
+			"otherNames": []
+		}
+	}
+]

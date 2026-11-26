@@ -1,0 +1,98 @@
+@use "sass:map";
+
+$varsTemplateColor: () !default;
+$varsAlt: () !default;
+
+// Variables (alt): Datatable "btns" = "dark"
+$btnsAlt: (
+	"default-text-base": map.get($varsAlt, "text-extra"),
+	"default-text-hover": map.get($varsAlt, "text-main"),
+	"default-text-active": map.get($varsTemplateColor, "primary-blue-active"),
+	"default-text-disabled": #64748B,
+	"default-bg-base": transparent,
+
+	"primary-text-base": map.get($varsTemplateColor, "primary-white"),
+	"primary-text-hover": map.get($varsTemplateColor, "primary-white"),
+	"primary-text-active": map.get($varsTemplateColor, "primary-white"),
+	"primary-text-disabled": #A4B1C3,
+	"primary-bg-base": map.get($varsTemplateColor, "primary-blue-500"),
+	"primary-bg-hover": map.get($varsTemplateColor, "primary-blue-700"),
+	"primary-bg-active": map.get($varsTemplateColor, "primary-blue-active"),
+	"primary-bg-active-rgb": map.get($varsTemplateColor, "primary-blue-active-rgb"),
+	"primary-bg-disabled": #64748E,
+
+	"secondary-text-base": map.get($varsAlt, "text-main"),
+	"secondary-text-hover": map.get($varsAlt, "text-main"),
+	"secondary-text-active": map.get($varsAlt, "text-main"),
+	"secondary-text-disabled": #57667B,
+	"secondary-bg-base": #3E4C60,
+	"secondary-bg-hover": #475569,
+	"secondary-bg-hover-rgb": (71, 85, 105),
+	"secondary-bg-active": #3E4C60,
+	"secondary-bg-disabled": #334155
+);
+
+// Variables (alt): Datatable "paging" = "dark"
+$pagingAlt: (
+	"text-base": map.get($btnsAlt, "secondary-text-base"),
+	"text-hover": map.get($btnsAlt, "secondary-text-hover"),
+	"text-active": map.get($btnsAlt, "primary-text-active"),
+	"text-disabled": map.get($btnsAlt, "secondary-text-disabled"),
+	"bg-base": map.get($btnsAlt, "secondary-bg-base"),
+	"bg-hover": map.get($btnsAlt, "secondary-bg-hover"),
+	"bg-active": map.get($btnsAlt, "primary-bg-active"),
+	"bg-disabled": map.get($btnsAlt, "secondary-bg-disabled")
+);
+
+// Variables (alt): Datatable "dropdown" = "dark"
+$dropdownAlt: (
+	"container-bg": map.get($varsAlt, "widget-first"),
+	"color-text": map.get($varsAlt, "text-main")
+);
+
+// Variables (alt): Datatable "container" = "dark"
+$containerAlt: (
+	"text": map.get($varsAlt, "text-main"),
+	"bg": map.get($varsAlt, "widget-first"),
+	"bg-alt": map.get($varsAlt, "widget-second")
+);
+
+// Variables (alt): Datatable "forms" = "dark"
+$formsAlt: (
+	"input-text": map.get($varsAlt, "text-extra"),
+	"input-bg": map.get($varsAlt, "widget-second")
+);
+
+// Variables (alt): Datatable "head" = "dark"
+$headAlt: (
+	"text": map.get($varsAlt, "text-extra"),
+	"bg": map.get($varsAlt, "widget-second"),
+	"icon": map.get($varsAlt, "text-extra"),
+	"icon-hover": map.get($containerAlt, "text")
+);
+
+// Variables (alt): Datatable "body" = "dark"
+$bodyAlt: (
+	"text": map.get($containerAlt, "text"),
+	"bg": map.get($containerAlt, "bg"),
+	"bg-alt": map.get($containerAlt, "bg-alt"),
+	"border": #353A44,
+	"border-rgb": (53, 58, 68)
+);
+
+// Variables (alt): Datatable "color control" = "dark"
+$ccAlt: (
+	"dropdown-text": map.get($containerAlt, "text"),
+	"dropdown-bg": map.get($containerAlt, "bg"),
+	"dropdown-bg-alt": map.get($containerAlt, "bg-alt"),
+	"dropdown-border": map.get($headAlt, "bg"),
+	"search-text": map.get($containerAlt, "text"),
+	"search-text-active": map.get($headAlt, "text"),
+	"search-bg": map.get($headAlt, "bg"),
+	"search-bg-alt": map.get($containerAlt, "bg")
+);
+
+// Variables (alt): Datatable "cell-border" = "dark"
+$cellAlt: (
+	"border": 1px solid map.get($vars, "text-extra")
+);

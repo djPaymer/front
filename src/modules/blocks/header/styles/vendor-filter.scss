@@ -1,0 +1,336 @@
+@use "sass:map";
+
+&:not(.va-widget--custom) {
+	&:not(.va-widget--custom-input) {
+		&:not(.va-widget--filter-alt) {
+			.va-widget-body-container {
+				.rb-filter-container {
+					.rb-filter-header-container {
+						@include form-control-alt();
+					}
+				}
+			}
+		}
+
+		&.va-widget--filter-inline {
+			@include isolation-widget-inline();
+			@include isolation-widget-label-filter-classes(
+				$pixel: ("min": 50, "max": 500, "step": 5),
+				$percent: ("min": 25, "max": 75, "step": 5)
+			);
+
+			&.va-widget--filter-inline-alt {
+				> .va-widget-header-container {
+					width: (100 / 3 * 2%);
+				}
+
+				.rb-filter-header-container {
+					padding-left: add((100 / 3 * 2%), $input-height) !important;
+
+					.fa {
+						left: (100 / 3 * 2%) !important;
+					}
+				}
+			}
+
+			&.va-widget--filter-inline-same {
+				> .va-widget-header-container {
+					width: 50%;
+				}
+
+				.rb-filter-header-container {
+					padding-left: add(50%, $input-height) !important;
+
+					.fa {
+						left: 50% !important;
+					}
+				}
+			}
+
+			.rb-filter-header-container {
+				padding-left: add((100 / 3 * 1%), $input-height) !important;
+
+				.fa {
+					left: (100 / 3 * 1%) !important;
+				}
+			}
+		}
+	}
+
+	.va-widget-body-container {
+		.rb-filter-container {
+			&:not(.rb-filter-multi-selection) .rb-filter-list-item .rb-filter-list-item-text,
+			&.rb-filter-multi-selection .rb-filter-list-item-container .rb-filter-list-item-icon + .rb-filter-list-item-text {
+				margin: 0;
+
+				&:before {
+					position: absolute;
+					display: inline-block;
+					width: $form-check-input-width;
+					height: $form-check-input-width;
+					top: 1px;
+					left: 0;
+					vertical-align: top;
+					appearance: none;
+					background-color: $form-check-input-bg;
+					border: $form-check-input-border;
+					print-color-adjust: exact;
+				}
+			}
+
+			&:not(.rb-filter-multi-selection) {
+				.rb-filter-list-item {
+					&, &.selected {
+						background-color: transparent;
+					}
+
+					&.selected {
+						.rb-filter-list-item-text:before {
+							background-color: $form-check-input-checked-bg;
+							border-color: $form-check-input-checked-border;
+							border-width: 5px;
+						}
+					}
+
+					.rb-filter-list-item-text {
+						cursor: $form-check-label-cursor;
+						position: relative;
+						color: $form-check-label-color;
+						padding: 0 0 0 $form-check-padding-start;
+
+						&:before {
+							content: '';
+							@include border-radius($form-check-radio-border-radius);
+						}
+
+						&:after {
+							display: none;
+						}
+					}
+				}
+			}
+
+			&.rb-filter-multi-selection {
+				.rb-filter-list-container {
+					border-color: var(--dashboard-theme-btns-primary-bg-disabled);
+				}
+
+				.rb-filter-list-item-container {
+					.rb-filter-list-item-icon {
+						display: none;
+
+						&.selected + .rb-filter-list-item-text:before {
+							color: $form-check-input-checked-bg;
+							background-color: $form-check-input-checked-border;
+							border-color: $form-check-input-checked-border;
+						}
+
+						+ .rb-filter-list-item-text {
+							cursor: $form-check-label-cursor;
+							position: relative;
+							color: $form-check-label-color;
+							padding: 0 0 0 $form-check-padding-start;
+
+							&:before {
+								content: $fa-var-check;
+								font-family: 'FontAwesome';
+								font-size: var(--dashboard-font-size-small-extra);
+								line-height: 14px;
+								color: transparent;
+								text-align: center;
+								@include border-radius($form-check-input-border-radius);
+							}
+						}
+					}
+				}
+			}
+
+			.rb-filter-header-container {
+				position: relative;
+				@include form-control();
+				padding-left: add($input-height, map.get($template-margin, "small-extra"));
+
+				.fa {
+					&.rb-filter-header-arrow, &.rb-filter-header-close {
+						position: absolute;
+						width: $input-height;
+						height: $input-height;
+						top: 0;
+						left: 0;
+						right: auto;
+						font-size: $input-font-size;
+						line-height: $input-line-height;
+						text-align: center;
+						color: inherit;
+						padding: $input-padding-y;
+						box-sizing: border-box;
+					}
+
+					&.rb-filter-header-arrow {
+						pointer-events: none;
+
+						&:before {
+							content: $fa-var-filter;
+						}
+					}
+				}
+			}
+
+			.rb-filter-body-container {
+				min-width: 300px;
+				color: var(--dashboard-theme-text-main);
+				margin-top: var(--dashboard-margin-base) !important;
+				padding: var(--dashboard-margin-large) !important;
+				background-color: var(--dashboard-theme-widget-first) !important;
+				border: 2px solid var(--dashboard-theme-widget-second);
+				border-radius: var(--dashboard-border-radius-large);
+
+				&, .button, .rb-filter-cloud-tag-container, .rb-filter-exclude-container {
+					font-size: var(--dashboard-font-size-base);
+				}
+
+				> :first-child.rb-filter-list-container {
+					&, .rb-filter-list {
+						margin-top: 0 !important;
+					}
+				}
+				
+				> :last-child.rb-filter-list-container {
+					&, .rb-filter-list {
+						margin-bottom: 0 !important;
+					}
+				}
+
+				input.rb-filter-search {
+					@include form-control(true);
+				}
+
+				.rb-filter-list-item-container {
+					min-height: 20px;
+
+					&, &:hover {
+						background-color: transparent;
+					}
+				}
+
+				.rb-filter-exclude-container,
+				.rb-filter-selection-buttons-container,
+				.rb-filter-list-container,
+				.rb-actions-buttons-container {
+					margin: var(--dashboard-margin-base) 0 0 0;
+					padding: 0;
+				}
+
+				.rb-filter-cloud-tag-container {
+					margin: 0 0 var(--dashboard-margin-base) 0;
+					padding: 0;
+
+					.rb-filter-cloud-tag-list {
+						position: relative;
+						min-height: $input-height;
+						max-height: 136px;
+						@include form-control();
+						margin: var(--dashboard-margin-base) 0 0 0;
+						padding-left: add($input-height, map.get($template-margin, "small-extra"));
+
+						&:before, > li .rb-filter-tag-close-button {
+							position: absolute;
+							display: inline-block;
+							width: $input-height;
+							height: $input-height;
+							font-size: $input-font-size;
+							line-height: $input-line-height;
+							text-align: center;
+							color: inherit;
+							padding: $input-padding-y;
+							box-sizing: border-box;
+						}
+
+						&:before {
+							content: $fa-var-list-ul;
+							top: 50%;
+							left: 0;
+							font-family: 'FontAwesome';
+							margin-top: ($input-height * -0.5);
+						}
+
+						> li {
+							@include form-control();
+							@include form-control-alt();
+							position: relative;
+							display: inline-block;
+							width: auto;
+							padding-right: add($input-height, map.get($template-margin, "small-extra"));
+
+							span {
+								color: inherit;
+							}
+
+							.rb-filter-tag-close-button {
+								top: 0;
+								right: 0;
+
+								&:before {
+									content: $fa-var-times;
+								}
+							}
+						}
+					}
+				}
+
+				.rb-filter-exclude-container, .rb-filter-selection-buttons-container {
+					gap: var(--dashboard-margin-base);
+				}
+
+				.rb-filter-selection-buttons-container .button {
+					color: var(--dashboard-color-primary-blue-active);
+					text-decoration: none;
+					padding-right: 0;
+
+					&:hover {
+						color: var(--dashboard-color-primary-blue-600);
+						text-decoration: underline;
+						opacity: 1;
+					}
+				}
+
+				.rb-filter-list-container {
+					> ul {
+						margin: var(--dashboard-margin-base) 0 !important;
+						padding-left: 0;	
+					}
+
+					.rb-filter-list-item-container {
+						padding: 0;
+					}
+
+					.rb-filter-list-item + .rb-filter-list-item {
+						margin-top: var(--dashboard-margin-small);
+					}
+				}
+
+				.rb-actions-buttons-container {
+					flex-wrap: wrap;
+					gap: var(--dashboard-margin-small);
+
+					.button {
+						@extend .btn;
+						margin: 0;
+
+						&:not(.rb-filter-apply-button) {
+							@extend .btn-secondary;
+						}
+
+						&.rb-filter-apply-button {
+							@extend .btn-primary;
+						}
+					}
+				}
+			}
+
+			.rb-filter-not-found-label {
+				color: var(--dashboard-theme-text-main);
+			}
+		}
+	}
+}

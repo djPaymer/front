@@ -1,0 +1,105 @@
+[
+	{
+		"general": {
+			"renderTo": "f2d3a9a5450e4f2fbfd6ca611c05526a",
+			"type": "UserWidget",
+			"drillPath": [],
+			"animation": true
+		},
+		"colors": [
+			"rgba(40, 238, 150, 1)",
+			"rgba(255, 217, 0, 1)",
+			"rgba(255, 70, 69, 1)",
+			"rgba(181, 181, 181, 1)",
+			"rgba(60, 146, 255, 1)",
+			"rgba(100, 229, 114, 1)",
+			"rgba(255, 150, 85, 1)",
+			"rgba(255, 242, 99, 1)",
+			"rgba(106, 249, 196, 1)",
+			"rgba(145, 232, 225, 1)"
+		],
+		"data": {
+			"primaryData": {
+				"keys": [
+					"root"
+				],
+				"values": [],
+				"items": [],
+				"metadata": [],
+				"cols": []
+			},
+			"secondaryData": null
+		},
+		"props": {
+			"msTemplateCustomMap": true,
+			"msTemplateCustomPath": "/admin/portal/resolution-779/scheme-krsk-779.json",
+			"msTemplateIokkMap": false,
+			"msTemplateOmsu61Map": false,
+			"msDisplayColumnName": "",
+			"msDisplayTooltip": true,
+			"msHeaderTooltipShow": false,
+			"msHeaderTooltipContent": "",
+			"msNamingFull": false,
+			"msNamingAdm": false,
+			"msNamingUsePostfix": false,
+			"msNamingPostfix": "Красноярского края",
+			"msLegendHiddenTitle": false,
+			"msLegendShowCount": false,
+			"msLegendMinimize": true,
+			"msLegendGradient": false,
+			"msLegendGradientMin": "rgb(20,174,92)",
+			"msLegendGradientMax": "rgb(206,52,52)",
+			"msLegendTextMin": "MIN",
+			"msLegendTextMax": "MAX",
+			"msLegendGradientUseThirdColor": false,
+			"msLegendGradientCenter": "rgb(229,151,8)",
+			"msBaseItemColorUse": false,
+			"msBaseItemColor": "rgb(48,51,61)",
+			"msSelectDataByCubeLegend": true,
+			"msSelectDataByMapCell": true,
+			"msSelectDataByMapCellWithActiveCell": true,
+			"msLegendItems": {
+				"max": {
+					"title": "Произведена замена менее 50% котлов",
+					"color": "#ce3434",
+					"col": "Процент замены",
+					"operator": "<",
+					"value": 0.5,
+					"min": null,
+					"max": null,
+					"id": 0
+				},
+				"avg": {
+					"title": "Произведена замена менее от 50% до 80% котлов",
+					"color": "#e59708",
+					"col": "Процент замены",
+					"operator": "<|<=|==|!=|>=|>",
+					"value": null,
+					"min": 0.5,
+					"max": 0.8,
+					"id": 0
+				},
+				"min": {
+					"title": "Произведена замена более 80% котлов",
+					"color": "#14ae5c",
+					"col": "Процент замены",
+					"operator": ">",
+					"value": 0.8,
+					"min": null,
+					"max": null,
+					"id": 0
+				},
+				"null": {
+					"title": "Данные остутствуют",
+					"color": "var(--dashboard-theme-widget-second)",
+					"col": "Процент замены",
+					"operator": "=",
+					"value": 0,
+					"min": null,
+					"max": null,
+					"id": 0
+				}
+			}
+		}
+	}
+]

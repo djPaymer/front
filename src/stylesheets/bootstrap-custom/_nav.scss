@@ -1,0 +1,245 @@
+@use "sass:map";
+
+.nav {
+	--bs-nav-link-disabled-color: #{$nav-link-disabled-color};
+	gap: var(--dashboard-margin-small-extra);
+
+	&.nav-tabs, &.nav-pills {
+		.dropdown-menu {
+			border-radius: var(--bs-dropdown-border-radius);
+
+			.nav-link {
+				border-color: transparent !important;
+
+				&:not(.active) {
+					&, &:hover {
+						border-color: transparent !important;
+					}
+				}
+			}
+		}
+	}
+
+	&.nav-tabs .nav-link {
+		font-weight: #{$btn-font-weight};
+		padding: calc($nav-link-padding-y - 1px) calc($nav-link-padding-x - 1px);
+		border-bottom-color: var(--dashboard-theme-btns-primary-bg-disabled) !important;
+	}
+
+	&.nav-pills .nav-link {
+		@extend .btn;
+
+		&:not(.active) {
+			@extend .btn-secondary;
+		}
+
+		&.active {
+			@extend .btn-primary;
+		}
+	}
+}
+
+.tab-container {
+	&:not(.tab-container--column) {
+		--tab-container-nav-size-h: #{(map.get($template-font, "size-base") * map.get($template-font, "line-height-base")) + (map.get($template-margin, "small") * 2)};
+		--tab-container-nav-size-p: #{map.get($template-margin, "large")};
+
+		&.tab-container--nav-size-lg {
+			--tab-container-nav-size-h: #{(map.get($template-font, "size-base") * map.get($template-font, "line-height-base")) + (map.get($template-margin, "base") * 2)};
+		}
+
+		&.tab-container--nav-size-sm {
+			--tab-container-nav-size-h: #{(map.get($template-font, "size-small") * map.get($template-font, "line-height-small")) + (map.get($template-margin, "small-extra") * 2)};
+		}
+
+		.nav-content {
+			margin-bottom: var(--dashboard-margin-large);
+
+			&.nav-content--tabs {
+				border-bottom: #{$nav-tabs-border-width} solid #{$nav-tabs-border-color};
+			}
+
+			&:not(.d-none) {
+				height: var(--tab-container-nav-size-h);
+			}
+
+			&.d-none + .tab-content {
+				--tab-container-nav-size-h: 0px;
+				--tab-container-nav-size-p: 0px;
+			}
+
+			.nav-tabs .nav-item.dropdown.active .nav-link[data-bs-toggle="dropdown"] {
+				border-bottom-color: var(--dashboard-theme-btns-primary-bg-disabled) !important;
+			}
+		}
+	}
+
+	&.tab-container--height-limit {
+		&.tab-container--column .tab-content {
+			--tab-container-nav-size-h: 0px;
+			--tab-container-nav-size-p: 0px;
+		}
+
+		.tab-content {
+			height: calc(100% - (var(--tab-container-nav-size-h) + var(--tab-container-nav-size-p)));
+			overflow-y: auto;
+		}
+	}
+
+	&.tab-container--column {
+		@extend .d-flex;
+		@extend .align-items-stretch;
+
+		.dropdown-menu {
+			margin-top: calc(var(--#{$prefix}dropdown-padding-y) * -1) !important;
+			margin-bottom: calc(var(--#{$prefix}dropdown-padding-y) * -1) !important;
+		}
+
+		.nav-content {
+			@extend .flex-column;
+			margin-right: var(--dashboard-margin-large);
+			margin-bottom: 0;
+			flex: 0 0 25%;
+			max-width: 200px;
+			overflow: hidden;
+
+			&.nav-content--tabs {
+				border-right: #{$nav-tabs-border-width} solid #{$nav-tabs-border-color};
+			}
+
+			.nav {
+				flex-direction: column;
+				height: 100%;
+				max-height: 100%;
+
+				&.nav-tabs {
+					border-bottom: none;
+
+					.nav-link {
+						margin-bottom: 0;
+						border-right-color: transparent !important;
+						border-bottom-color: transparent !important;
+						border-radius: var(--#{$prefix}nav-tabs-border-radius) 0 0 var(--#{$prefix}nav-tabs-border-radius);
+
+						&:not(.active) {
+							&:hover, &:focus {
+								border-bottom-color: var(--#{$prefix}nav-tabs-link-hover-border-color) !important;
+							}
+						}
+
+						&.active {
+							border-bottom-color: var(--#{$prefix}nav-tabs-link-active-border-color) !important;
+						}
+					}
+
+					.nav-item.dropdown {
+						.nav-link:not([data-bs-toggle="dropdown"]) {
+							border-color: transparent !important;
+
+							&:not(.active) {
+								&, &:hover, &:focus {
+									border-color: transparent !important;
+								}
+							}
+						}
+					}
+				}
+
+				.nav-link {
+					&, .text {
+						width: 100%;
+					}
+				}
+			}
+
+			+ .tab-content {
+				flex: 1 1 auto;
+			}
+		}
+	}
+
+	&.tab-container--nav-size-lg .nav {
+		&.nav-tabs .nav-link,
+		&.nav-pills .nav-link {
+			font-size: $btn-font-size-lg;
+		}
+
+		&.nav-tabs .nav-link {
+			padding: calc($btn-padding-y-lg - 1px) calc($nav-link-padding-x - 1px);
+		}
+
+		&.nav-pills .nav-link {
+			@extend .btn-lg;
+		}
+	}
+
+	&.tab-container--nav-size-sm .nav {
+		&.nav-tabs .nav-link,
+		&.nav-pills .nav-link {
+			font-size: $btn-font-size-sm;
+			line-height: var(--dashboard-font-line-height-small);
+		}
+
+		&.nav-tabs .nav-link {
+			padding: calc($btn-padding-y-sm - 1px) calc($nav-link-padding-x - 1px);
+		}
+
+		&.nav-pills .nav-link {
+			@extend .btn-sm;
+		}
+	}
+
+	&.ready .nav-content {
+		overflow: visible;
+	}
+
+	.nav-content {
+		overflow: hidden;
+
+		.nav {
+			display: flex;
+			flex-wrap: nowrap;
+			width: 100%;
+
+			.nav-link {
+				@include text-truncate();
+			}
+		}
+
+		.nav-tabs .nav-item.dropdown.active .nav-link[data-bs-toggle="dropdown"] {
+			color: var(--#{$prefix}nav-tabs-link-active-color) !important;
+			background-color: var(--#{$prefix}nav-tabs-link-active-bg) !important;
+			border-color: transparent !important;
+		}
+
+		.nav-pills .nav-item.dropdown.active .nav-link[data-bs-toggle="dropdown"],
+		.nav-item.dropdown .nav-link:not([data-bs-toggle="dropdown"]).active {
+			color: var(--dashboard-theme-btns-primary-text-base) !important;
+			background-color: var(--dashboard-theme-btns-primary-bg-base) !important;
+			border-color: var(--dashboard-theme-btns-primary-bg-base) !important;
+		}
+
+		.nav-item.dropdown .nav-link:not([data-bs-toggle="dropdown"]) {
+			width: 100%;
+			text-align: left;
+			margin: 0 !important;
+			border-radius: 0 !important;
+			padding-left: var(--dashboard-margin-large);
+			padding-right: var(--dashboard-margin-large);
+
+			&:not(.active) {
+				color: inherit !important;
+				background-color: transparent !important;
+				border-color: transparent !important;
+
+				&:hover {
+					background-color: var(--dashboard-theme-elems-tooltip-bg-hover) !important;
+				}
+			}
+
+			&[disabled], &:disabled {
+				color: var(--bs-nav-link-disabled-color) !important;
+			}
+		}
+	}
+}

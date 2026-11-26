@@ -1,0 +1,10 @@
+@import "../bootstrap";
+@import "../bootstrap-custom/modal";
+
+& {
+	font-family: var(--dashboard-font-family);
+	font-size: var(--dashboard-font-size-base);
+	font-weight: var(--dashboard-font-weight-normal);
+	line-height: var(--dashboard-font-line-height-base);
+	color: var(--dashboard-theme-text-main);
+}

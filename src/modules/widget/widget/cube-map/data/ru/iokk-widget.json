@@ -1,0 +1,203 @@
+[
+	{
+		"general": {
+			"renderTo": "3fbd78a7dabe4bcc98708908f974319b",
+			"type": "UserWidget",
+			"drillPath": []
+		},
+		"colors": [
+			"rgba(40, 238, 150, 1)",
+			"rgba(255, 217, 0, 1)",
+			"rgba(255, 70, 69, 1)",
+			"rgba(181, 181, 181, 1)",
+			"rgba(60, 146, 255, 1)",
+			"rgba(100, 229, 114, 1)",
+			"rgba(255, 150, 85, 1)",
+			"rgba(255, 242, 99, 1)",
+			"rgba(106, 249, 196, 1)",
+			"rgba(145, 232, 225, 1)"
+		],
+		"data": {
+			"primaryData": {
+				"keys": [
+					"root"
+				],
+				"values": [],
+				"items": [],
+				"metadata": [],
+				"cols": []
+			},
+			"secondaryData": null
+		},
+		"props": {
+			"msDataTemplate": {
+				"Total": null
+			},
+			"msColumns": {
+				"keys": [
+					"Sender"
+				],
+				"values": [
+					"Total"
+				]
+			},
+			"msTemplatePath": "/admin/portal/assets/config/widget-cube-map/scheme-krsk-iokk.json",
+			"msTemplateClass": "iokk",
+			"msNamingKey": "name",
+			"msLegendItems": {
+				"max": {
+					"title": "MAX",
+					"color": "#14ae5c",
+					"col": "",
+					"operator": "<|<=|==|!=|>=|>",
+					"value": 80,
+					"min": null,
+					"max": null
+				},
+				"avg": {
+					"title": "AVG",
+					"color": "#e59708",
+					"col": "",
+					"operator": "<|<=|==|!=|>=|>",
+					"value": null,
+					"min": 50,
+					"max": 80
+				},
+				"min": {
+					"title": "MIN",
+					"color": "#ce3434",
+					"col": "",
+					"operator": "<|<=|==|!=|>=|>",
+					"value": 50,
+					"min": null,
+					"max": null
+				}
+			},
+			"msTemplateCustomMap": false,
+			"msTemplateCustomPath": "/admin/portal/assets/config/widget-cube-map",
+			"msTemplateIokkMap": true,
+			"msTemplateOmsu61Map": false,
+			"msDisplayColumnName": "Total",
+			"msDisplayTooltip": false,
+			"msHeaderTooltipShow": false,
+			"msHeaderTooltipContent": "",
+			"msNamingFull": false,
+			"msNamingAdm": false,
+			"msNamingUsePostfix": false,
+			"msNamingPostfix": "",
+			"msLegendHiddenTitle": false,
+			"msLegendShowCount": false,
+			"msLegendMinimize": false,
+			"msLegendGradient": true,
+			"msLegendGradientMin": "rgb(110,165,243)",
+			"msLegendGradientMax": "rgb(5,60,142)",
+			"msLegendGradientUseThirdColor": false,
+			"msLegendGradientCenter": "rgb(229,151,8)",
+			"msBaseItemColorUse": false,
+			"msBaseItemColor": "rgb(110,165,243)",
+			"msDataMaxValueDisplayColumn": 853,
+			"msSelectDataByCubeLegend": true
+		},
+		"maper": {}
+	},
+	{
+		"general": {
+			"renderTo": "2e7583e329b24ee5a74703fb98f6eee4",
+			"type": "UserWidget",
+			"drillPath": []
+		},
+		"colors": [
+			"rgba(40, 238, 150, 1)",
+			"rgba(255, 217, 0, 1)",
+			"rgba(255, 70, 69, 1)",
+			"rgba(181, 181, 181, 1)",
+			"rgba(60, 146, 255, 1)",
+			"rgba(100, 229, 114, 1)",
+			"rgba(255, 150, 85, 1)",
+			"rgba(255, 242, 99, 1)",
+			"rgba(106, 249, 196, 1)",
+			"rgba(145, 232, 225, 1)"
+		],
+		"data": {
+			"primaryData": {
+				"keys": [
+					"root"
+				],
+				"values": [],
+				"items": [],
+				"metadata": [],
+				"cols": []
+			},
+			"secondaryData": null
+		},
+		"props": {
+			"msDataTemplate": {
+				"Всего поступило сообщений": null,
+				"На модерации": null,
+				"В работе": null,
+				"Обработано": null,
+				"% исполнения": null
+			},
+			"msColumns": {
+				"keys": [
+					"Executor"
+				],
+				"values": [
+					"Всего поступило сообщений",
+					"На модерации",
+					"В работе",
+					"Обработано",
+					"% исполнения"
+				]
+			},
+			"msTemplatePath": "/admin/portal/assets/config/widget-cube-map/scheme-krsk-iokk.json",
+			"msTemplateClass": "iokk",
+			"msNamingKey": "name",
+			"msLegendItems": {
+				"max": {
+					"title": "Нет нарушения срока",
+					"color": "#38a169",
+					"col": "% исполнения",
+					"operator": "==",
+					"value": 100,
+					"min": null,
+					"max": null
+				},
+				"min": {
+					"title": "Нарушение срока",
+					"color": "#d64545",
+					"col": "% исполнения",
+					"operator": "<",
+					"value": 100,
+					"min": null,
+					"max": null
+				}
+			},
+			"msTemplateCustomMap": false,
+			"msTemplateCustomPath": "/admin/portal/assets/config/widget-cube-map",
+			"msTemplateIokkMap": true,
+			"msTemplateOmsu61Map": false,
+			"msDisplayColumnName": "Обработано",
+			"msDisplayTooltip": true,
+			"msHeaderTooltipShow": true,
+			"msHeaderTooltipContent": "XX/YY,<br>где XX - общее количестов ГТС в ОМСУ,<br>YY - количество ГТС с РВВ",
+			"msNamingFull": false,
+			"msNamingAdm": false,
+			"msNamingUsePostfix": false,
+			"msNamingPostfix": "",
+			"msLegendHiddenTitle": false,
+			"msLegendShowCount": true,
+			"msLegendMinimize": false,
+			"msLegendGradient": false,
+			"msLegendGradientMin": "rgb(20,174,92)",
+			"msLegendGradientMax": "rgb(206,52,52)",
+			"msLegendGradientUseThirdColor": false,
+			"msLegendGradientCenter": "rgb(229,151,8)",
+			"msBaseItemColorUse": true,
+			"msBaseItemColor": "rgb(56, 161, 105)",
+			"msDataMaxValueDisplayColumn": 108,
+			"msSelectDataByCubeLegend": false
+		},
+		"maper": {}
+	}
+]

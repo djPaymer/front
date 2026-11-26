@@ -1,0 +1,25 @@
+.navbar, .navbar-nav {
+	--bs-navbar-color: #{$navbar-light-color};
+	--bs-navbar-hover-color: #{$navbar-light-hover-color};
+	--bs-navbar-active-color: #{$navbar-light-active-color};
+	--bs-navbar-disabled-color: #{$navbar-light-disabled-color};
+}
+
+.navbar-nav {
+	--bs-nav-link-color: var(--dashboard-color-primary-blue-active);
+	--bs-nav-link-hover-color: var(--dashboard-color-primary-blue-600);
+	--bs-nav-link-disabled-color: #{$navbar-light-disabled-color};
+
+	ul {
+		list-style: none;
+		padding-left: 1rem;
+	}
+
+	.nav-link {
+		&.active, &.show {
+			font-weight: var(--dashboard-font-weight-bold);
+			text-decoration: underline;
+			color: var(--bs-navbar-active-color);
+		}
+	}
+}

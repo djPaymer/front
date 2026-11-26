@@ -1,0 +1,129 @@
+@use "sass:map";
+@use "sass:math";
+
+@mixin isolation-widget-base($radius: var(--dashboard-border-radius-large)) {
+	font-family: var(--dashboard-font-family) !important;
+	font-size: var(--dashboard-font-size-base) !important;
+	font-weight: var(--dashboard-font-weight-normal) !important;
+	line-height: var(--dashboard-font-line-height-base) !important;
+	color: var(--dashboard-theme-text-main) !important;
+	background: var(--dashboard-theme-widget-first) !important;
+	border: none !important;
+	border-radius: #{$radius} !important;
+	box-shadow: none !important;
+
+	.va-widget-header-container, .va-widget-body-container, .va-widget-body {
+		border-radius: var(--dashboard-border-radius-none) !important;
+		background: none !important;
+		background-color: transparent !important;
+	}
+}
+
+@mixin isolation-widget-header() {
+	font-family: var(--dashboard-font-family) !important;
+	font-size: var(--dashboard-font-size-h2) !important;
+	font-weight: var(--dashboard-font-weight-heading) !important;
+	line-height: var(--dashboard-font-line-height-h2) !important;
+	color: var(--dashboard-theme-text-main) !important;
+	text-decoration: none !important;
+	padding-bottom: var(--dashboard-margin-base) !important;
+}
+
+@mixin isolation-widget-inline() {
+	position: relative;
+	flex-direction: row;
+	padding: 0 !important;
+
+	> .va-widget-header-container {
+		pointer-events: none;
+		width: (100 / 3 * 1%);
+		position: absolute;
+		top: 0;
+		left: 0;
+		z-index: 1 !important;
+
+		.va-widget-header {
+			font-size: var(--dashboard-font-size-base) !important;
+			font-weight: var(--dashboard-font-weight-heading) !important;
+			line-height: var(--dashboard-font-line-height-base) !important;
+			color: var(--dashboard-theme-text-main) !important;
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap !important;
+			padding: var(--dashboard-margin-small) 0 var(--dashboard-margin-small) var(--dashboard-margin-base) !important;
+		}
+	}
+
+	> .va-widget-body-container {
+		flex: 0 0 100%;
+		z-index: 0 !important;
+	}
+}
+
+@mixin isolation-widget-label-calendar-classes($pixel: ("min": 50, "max": 500, "step": 5), $percent: ("min": 25, "max": 75, "step": 5)) {
+	@for $i from (math.div(map.get($pixel, "min"), map.get($pixel, "step"))) through (math.div(map.get($pixel, "max"), map.get($pixel, "step"))) {
+		$val-int: $i * map.get($pixel, "step");
+		$val: $val-int * 1px;
+		&.w-fixed-label-#{$val-int} {
+			> .va-widget-header-container {
+				width: #{$val};
+			}
+
+			.va-date-filter-container .va-date-filter {
+				padding-left: add(#{$val}, var(--dashboard-margin-base)) !important;
+			}
+		}
+	}
+
+	@for $i from (math.div(map.get($percent, "min"), map.get($percent, "step"))) through (math.div(map.get($percent, "max"), map.get($percent, "step"))) {
+		$val-int: $i * map.get($percent, "step");
+		$val: $val-int * 1%;
+		&.w-fixed-label-#{$val-int}--percent {
+			> .va-widget-header-container {
+				width: #{$val};
+			}
+
+			.va-date-filter-container .va-date-filter {
+				padding-left: add(#{$val}, var(--dashboard-margin-base)) !important;
+			}
+		}
+	}
+}
+
+@mixin isolation-widget-label-filter-classes($pixel: ("min": 50, "max": 500, "step": 5), $percent: ("min": 25, "max": 75, "step": 5)) {
+	@for $i from (math.div(map.get($pixel, "min"), map.get($pixel, "step"))) through (math.div(map.get($pixel, "max"), map.get($pixel, "step"))) {
+		$val-int: $i * map.get($pixel, "step");
+		$val: $val-int * 1px;
+		&.w-fixed-label-#{$val-int} {
+			> .va-widget-header-container {
+				width: #{$val};
+			}
+
+			.rb-filter-header-container {
+				padding-left: add(#{$val}, $input-height) !important;
+
+				.fa {
+					left: #{$val} !important;
+				}
+			}
+		}
+	}
+
+	@for $i from (math.div(map.get($percent, "min"), map.get($percent, "step"))) through (math.div(map.get($percent, "max"), map.get($percent, "step"))) {
+		$val-int: $i * map.get($percent, "step");
+		$val: $val-int * 1%;
+		&.w-fixed-label-#{$val-int}--percent {
+			> .va-widget-header-container {
+				width: #{$val};
+			}
+
+			.rb-filter-header-container {
+				padding-left: add(#{$val}, $input-height) !important;
+
+				.fa {
+					left: #{$val} !important;
+				}
+			}
+		}
+	}
+}

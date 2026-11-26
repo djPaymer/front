@@ -1,0 +1,42 @@
+.va-widget-error {
+	transition: filter .3s;
+
+	&:not(.va-widget-error--loaded) {
+		filter: blur(3px);
+
+		> .va-widget-error-content .va-widget-error-message {
+			text-indent: -9999px;
+		}
+	}
+
+	> .va-widget-error-content {
+		&:before {
+			content: $fa-var-info;
+			@extend .btn-icon;
+			@extend .btn-lg;
+			font-family: 'FontAwesome';
+			text-align: center;
+			color: var(--dashboard-theme-btns-secondary-text-base);
+			background-color: var(--dashboard-theme-btns-secondary-bg-base);
+			border-color: var(--dashboard-theme-btns-secondary-bg-base);
+		}
+
+		> img {
+			display: none;
+		}
+
+		.va-widget-error-message {
+			font-family: var(--dashboard-font-family);
+			font-size: var(--dashboard-font-size-base);
+			font-weight: var(--dashboard-font-weight-normal);
+			line-height: var(--dashboard-font-line-height-base);
+			color: var(--dashboard-theme-text-main);
+
+			.va-widget-error-message-details-button {
+				@extend .btn;
+				@extend .btn-secondary;
+				height: auto;
+			}
+		}
+	}
+}

@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  build:
+    image: repos.krskcit.ru:5050/open/docker-images:node_22.19.0-slim
+    ports:
+      - 3000:3000
+      - 3001:3001
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: bash -c "npm run dev"

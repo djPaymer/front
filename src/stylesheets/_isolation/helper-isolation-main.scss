@@ -1,0 +1,11 @@
+// Compiling a list of table helper classes
+@include helper-table-value-classes(50, 500, 5);
+@include helper-table-percent-classes(5, 100, 5);
+
+.text-main {
+	color: var(--dashboard-theme-text-main);
+}
+
+.text-extra {
+	color: var(--dashboard-theme-text-extra);
+}

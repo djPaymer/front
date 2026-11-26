@@ -1,0 +1,1094 @@
+[
+	[
+		{
+			"keys": [
+				"Агентство молодежной политики и реализации программ общественного развития"
+			],
+			"values": [
+				7
+			],
+			"items": [],
+			"metadata": [
+				{
+					"columnName": "Total",
+					"displayName": "Total",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				}
+			],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Агентство молодежной политики и реализации программ общественного развития"
+			],
+			"formattedValues": [
+				"7"
+			]
+		},
+		{
+			"keys": [
+				"Агентство печати и массовых коммуникаций"
+			],
+			"values": [
+				2
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Агентство печати и массовых коммуникаций"
+			],
+			"formattedValues": [
+				"2"
+			]
+		},
+		{
+			"keys": [
+				"Агентство по гражданской обороне, чрезвычайным ситуациям и пожарной безопасности"
+			],
+			"values": [
+				2
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Агентство по гражданской обороне, чрезвычайным ситуациям и пожарной безопасности"
+			],
+			"formattedValues": [
+				"2"
+			]
+		},
+		{
+			"keys": [
+				"Агентство по развитию северных территорий и поддержке коренных малочисленных народов"
+			],
+			"values": [
+				11
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Агентство по развитию северных территорий и поддержке коренных малочисленных народов"
+			],
+			"formattedValues": [
+				"11"
+			]
+		},
+		{
+			"keys": [
+				"Агентство по управлению государственным имуществом"
+			],
+			"values": [
+				3
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Агентство по управлению государственным имуществом"
+			],
+			"formattedValues": [
+				"3"
+			]
+		},
+		{
+			"keys": [
+				"Агентство развития малого и среднего предпринимательства"
+			],
+			"values": [
+				12
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Агентство развития малого и среднего предпринимательства"
+			],
+			"formattedValues": [
+				"12"
+			]
+		},
+		{
+			"keys": [
+				"Агентство труда и занятости населения"
+			],
+			"values": [
+				56
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Агентство труда и занятости населения"
+			],
+			"formattedValues": [
+				"56"
+			]
+		},
+		{
+			"keys": [
+				"Министерство здравоохранения"
+			],
+			"values": [
+				188
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство здравоохранения"
+			],
+			"formattedValues": [
+				"188"
+			]
+		},
+		{
+			"keys": [
+				"Министерство культуры"
+			],
+			"values": [
+				44
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство культуры"
+			],
+			"formattedValues": [
+				"44"
+			]
+		},
+		{
+			"keys": [
+				"Министерство образования"
+			],
+			"values": [
+				214
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство образования"
+			],
+			"formattedValues": [
+				"214"
+			]
+		},
+		{
+			"keys": [
+				"Министерство природных ресурсов и лесного комплекса"
+			],
+			"values": [
+				30
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство природных ресурсов и лесного комплекса"
+			],
+			"formattedValues": [
+				"30"
+			]
+		},
+		{
+			"keys": [
+				"Министерство промышленности и торговли"
+			],
+			"values": [
+				340
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство промышленности и торговли"
+			],
+			"formattedValues": [
+				"340"
+			]
+		},
+		{
+			"keys": [
+				"Министерство сельского хозяйства"
+			],
+			"values": [
+				170
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство сельского хозяйства"
+			],
+			"formattedValues": [
+				"170"
+			]
+		},
+		{
+			"keys": [
+				"Министерство социальной политики"
+			],
+			"values": [
+				853
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство социальной политики"
+			],
+			"formattedValues": [
+				"853"
+			]
+		},
+		{
+			"keys": [
+				"Министерство спорта"
+			],
+			"values": [
+				8
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство спорта"
+			],
+			"formattedValues": [
+				"8"
+			]
+		},
+		{
+			"keys": [
+				"Министерство строительства и жилищно-коммунального хозяйства"
+			],
+			"values": [
+				711
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство строительства и жилищно-коммунального хозяйства"
+			],
+			"formattedValues": [
+				"711"
+			]
+		},
+		{
+			"keys": [
+				"Министерство тарифной политики"
+			],
+			"values": [
+				152
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство тарифной политики"
+			],
+			"formattedValues": [
+				"152"
+			]
+		},
+		{
+			"keys": [
+				"Министерство транспорта"
+			],
+			"values": [
+				155
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство транспорта"
+			],
+			"formattedValues": [
+				"155"
+			]
+		},
+		{
+			"keys": [
+				"Министерство финансов"
+			],
+			"values": [
+				261
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство финансов"
+			],
+			"formattedValues": [
+				"261"
+			]
+		},
+		{
+			"keys": [
+				"Министерство цифрового развития"
+			],
+			"values": [
+				142
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство цифрового развития"
+			],
+			"formattedValues": [
+				"142"
+			]
+		},
+		{
+			"keys": [
+				"Министерство экологии"
+			],
+			"values": [
+				133
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство экологии"
+			],
+			"formattedValues": [
+				"133"
+			]
+		},
+		{
+			"keys": [
+				"Министерство экономики и регионального развития"
+			],
+			"values": [
+				144
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Министерство экономики и регионального развития"
+			],
+			"formattedValues": [
+				"144"
+			]
+		},
+		{
+			"keys": [
+				"Служба по ветеринарному надзору"
+			],
+			"values": [
+				13
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Служба по ветеринарному надзору"
+			],
+			"formattedValues": [
+				"13"
+			]
+		},
+		{
+			"keys": [
+				"Служба по контролю в области градостроительной деятельности"
+			],
+			"values": [
+				9
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Служба по контролю в области градостроительной деятельности"
+			],
+			"formattedValues": [
+				"9"
+			]
+		},
+		{
+			"keys": [
+				"Служба строительного надзора и жилищного контроля"
+			],
+			"values": [
+				15
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Служба строительного надзора и жилищного контроля"
+			],
+			"formattedValues": [
+				"15"
+			]
+		},
+		{
+			"keys": [
+				"Служба финансово-экономического контроля и контроля в сфере закупок"
+			],
+			"values": [
+				4
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Sender",
+				"Total"
+			],
+			"formattedKeys": [
+				"Служба финансово-экономического контроля и контроля в сфере закупок"
+			],
+			"formattedValues": [
+				"4"
+			]
+		}
+	],
+	[
+		{
+			"keys": [
+				"Агентство по туризму"
+			],
+			"values": [
+				1,
+				0,
+				0,
+				1,
+				100
+			],
+			"items": [],
+			"metadata": [
+				{
+					"columnName": "Total",
+					"displayName": "Всего поступило сообщений",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				},
+				{
+					"columnName": "InModeration",
+					"displayName": "На модерации",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				},
+				{
+					"columnName": "InWork",
+					"displayName": "В работе",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				},
+				{
+					"columnName": "CompletedByDepartment",
+					"displayName": "Обработано",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Int64",
+					"columnType": 0,
+					"min": null,
+					"max": null
+				},
+				{
+					"columnName": "Исполнение",
+					"displayName": "% исполнения",
+					"tableName": "Народный фронт - Прямая линия",
+					"dataType": "Double",
+					"columnType": 2,
+					"min": null,
+					"max": null
+				}
+			],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Агентство по туризму"
+			],
+			"formattedValues": [
+				"1",
+				"0",
+				"0",
+				"1",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Агентство труда и занятости населения"
+			],
+			"values": [
+				2,
+				0,
+				0,
+				2,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Агентство труда и занятости населения"
+			],
+			"formattedValues": [
+				"2",
+				"0",
+				"0",
+				"2",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Архивное агентство"
+			],
+			"values": [
+				1,
+				0,
+				0,
+				1,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Архивное агентство"
+			],
+			"formattedValues": [
+				"1",
+				"0",
+				"0",
+				"1",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство здравоохранения"
+			],
+			"values": [
+				28,
+				0,
+				0,
+				28,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство здравоохранения"
+			],
+			"formattedValues": [
+				"28",
+				"0",
+				"0",
+				"28",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство культуры"
+			],
+			"values": [
+				4,
+				0,
+				0,
+				4,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство культуры"
+			],
+			"formattedValues": [
+				"4",
+				"0",
+				"0",
+				"4",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство образования"
+			],
+			"values": [
+				8,
+				0,
+				0,
+				8,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство образования"
+			],
+			"formattedValues": [
+				"8",
+				"0",
+				"0",
+				"8",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство промышленности и торговли"
+			],
+			"values": [
+				8,
+				0,
+				0,
+				8,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство промышленности и торговли"
+			],
+			"formattedValues": [
+				"8",
+				"0",
+				"0",
+				"8",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство сельского хозяйства"
+			],
+			"values": [
+				1,
+				0,
+				0,
+				1,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство сельского хозяйства"
+			],
+			"formattedValues": [
+				"1",
+				"0",
+				"0",
+				"1",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство социальной политики"
+			],
+			"values": [
+				8,
+				0,
+				0,
+				8,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство социальной политики"
+			],
+			"formattedValues": [
+				"8",
+				"0",
+				"0",
+				"8",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство строительства и жилищно-коммунального хозяйства"
+			],
+			"values": [
+				10,
+				1,
+				6,
+				3,
+				30
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство строительства и жилищно-коммунального хозяйства"
+			],
+			"formattedValues": [
+				"10",
+				"1",
+				"6",
+				"3",
+				"30"
+			]
+		},
+		{
+			"keys": [
+				"Министерство тарифной политики"
+			],
+			"values": [
+				2,
+				2,
+				0,
+				0,
+				0
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство тарифной политики"
+			],
+			"formattedValues": [
+				"2",
+				"2",
+				"0",
+				"0",
+				"0"
+			]
+		},
+		{
+			"keys": [
+				"Министерство транспорта"
+			],
+			"values": [
+				110,
+				1,
+				1,
+				108,
+				98.18181818181819
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство транспорта"
+			],
+			"formattedValues": [
+				"110",
+				"1",
+				"1",
+				"108",
+				"98,18181818181819"
+			]
+		},
+		{
+			"keys": [
+				"Министерство цифрового развития"
+			],
+			"values": [
+				3,
+				0,
+				0,
+				3,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство цифрового развития"
+			],
+			"formattedValues": [
+				"3",
+				"0",
+				"0",
+				"3",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Министерство экологии"
+			],
+			"values": [
+				3,
+				0,
+				3,
+				0,
+				0
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Министерство экологии"
+			],
+			"formattedValues": [
+				"3",
+				"0",
+				"3",
+				"0",
+				"0"
+			]
+		},
+		{
+			"keys": [
+				"Служба по ветеринарному надзору"
+			],
+			"values": [
+				2,
+				0,
+				0,
+				2,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Служба по ветеринарному надзору"
+			],
+			"formattedValues": [
+				"2",
+				"0",
+				"0",
+				"2",
+				"100"
+			]
+		},
+		{
+			"keys": [
+				"Служба строительного надзора и жилищного контроля"
+			],
+			"values": [
+				3,
+				0,
+				0,
+				3,
+				100
+			],
+			"items": [],
+			"metadata": [],
+			"cols": [
+				"Executor",
+				"Total",
+				"InModeration",
+				"InWork",
+				"CompletedByDepartment",
+				"Исполнение"
+			],
+			"formattedKeys": [
+				"Служба строительного надзора и жилищного контроля"
+			],
+			"formattedValues": [
+				"3",
+				"0",
+				"0",
+				"3",
+				"100"
+			]
+		}
+	]
+]

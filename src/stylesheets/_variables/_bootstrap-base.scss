@@ -1,0 +1,435 @@
+@use "sass:math" as *;
+@use "sass:map";
+
+// scss-docs-start: Options
+$enable-dark-mode: 					false;
+// scss-docs-end: Options
+
+// scss-docs-start: Links
+$link-color: 						map.get($template-color, "primary-blue-active");
+$link-decoration: 					none;
+$link-hover-color: 					map.get($template-color, "primary-blue-600");
+$link-hover-decoration: 			underline;
+// scss-docs-end: Links
+
+// scss-docs-start: Paragraphs
+$paragraph-margin-bottom: 			var(--dashboard-margin-small);
+// scss-docs-end: Paragraphs
+
+// scss-docs-start: Grid breakpoints
+$grid-breakpoints: (
+	xs: 0,
+	sm: 576px,
+	md: 768px,
+	lg: 992px,
+	xl: 1200px,
+	xxl: 1400px,
+	full: map.get($template-grid, "breakpoints")
+);
+// scss-docs-end: Grid breakpoints
+
+// scss-docs-start: Grid containers
+$container-max-widths: (
+	sm: map.get($template-grid, "container"),
+	md: map.get($template-grid, "container"),
+	lg: map.get($template-grid, "container"),
+	xl: map.get($template-grid, "container"),
+	xxl: map.get($template-grid, "container"),
+	full: map.get($template-grid, "container")
+);
+// scss-docs-end: Grid containers
+
+// scss-docs-start: Grid columns
+$grid-columns: 						map.get($template-grid, "columns");
+$grid-gutter-width: 				map.get($template-grid, "padding");
+$grid-row-columns: 					6;
+
+// Container padding
+$container-padding-x: 				$grid-gutter-width;
+// scss-docs-end: Grid columns
+
+// scss-docs-start: Components
+$component-active-color: 			var(--dashboard-theme-btns-primary-text-base);
+$component-active-bg: 				var(--dashboard-theme-btns-primary-bg-base);
+// scss-docs-end: Components
+
+// scss-docs-start: Box-shadow
+$box-shadow: 						none;
+$box-shadow-sm: 					none;
+$box-shadow-lg: 					none;
+$box-shadow-inset: 					none;
+// scss-docs-end: Box-shadow
+
+// scss-docs-start: Focus
+$focus-ring-width: 					0px;
+$focus-ring-opacity: 				0.25;
+$focus-ring-color: 					transparent;
+$focus-ring-blur: 					0;
+$focus-ring-box-shadow: 			none;
+// scss-docs-end: Focus
+
+// scss-docs-start: Typography
+$font-family-base: 					var(--dashboard-font-family);
+$font-family-code: 					$font-family-base;
+$font-family-sans-serif: 			$font-family-base;
+$font-family-monospace: 			$font-family-base;
+
+$font-size-base: 					var(--dashboard-font-size-base);
+$font-size-sm: 						var(--dashboard-font-size-small);
+$font-size-lg: 						var(--dashboard-font-size-large);
+
+$font-weight-normal: 				var(--dashboard-font-weight-normal);
+$font-weight-lighter: 				$font-weight-normal;
+$font-weight-light: 				$font-weight-normal;
+$font-weight-medium: 				var(--dashboard-font-weight-medium);
+$font-weight-semibold: 				var(--dashboard-font-weight-bold);
+$font-weight-bold: 					$font-weight-semibold;
+$font-weight-bolder: 				$font-weight-semibold;
+
+$font-weight-base: 					$font-weight-normal;
+
+$line-height-base: 					var(--dashboard-font-line-height-base);
+$line-height-sm: 					var(--dashboard-font-line-height-small);
+$line-height-lg: 					var(--dashboard-font-line-height-large);
+
+$h1-font-size: 						var(--dashboard-font-size-h1);
+$h2-font-size: 						var(--dashboard-font-size-h2);
+$h3-font-size: 						var(--dashboard-font-size-h3);
+$h4-font-size: 						var(--dashboard-font-size-large);
+$h5-font-size: 						var(--dashboard-font-size-base);
+$h6-font-size: 						var(--dashboard-font-size-base);
+
+$small-font-size: 					$font-size-sm;
+// scss-docs-end: Typography
+
+// scss-docs-start: Buttons + Forms
+$input-btn-padding-y: 				var(--dashboard-margin-small);
+$input-btn-padding-x: 				var(--dashboard-margin-large-extra);
+$input-btn-font-family: 			$font-family-base;
+$input-btn-font-size: 				var(--dashboard-font-size-base);
+$input-btn-line-height: 			var(--dashboard-font-line-height-base);
+
+$input-btn-focus-box-shadow: 		none;
+
+$input-btn-padding-y-sm: 			var(--dashboard-margin-small-extra);
+$input-btn-padding-x-sm: 			$input-btn-padding-x;
+$input-btn-font-size-sm: 			var(--dashboard-font-size-small);
+
+$input-btn-padding-y-lg: 			var(--dashboard-margin-base);
+$input-btn-padding-x-lg: 			$input-btn-padding-x;
+$input-btn-font-size-lg: 			$input-btn-font-size;
+// scss-docs-end: Buttons + Forms
+
+// scss-docs-start: Buttons
+$btn-color: 						var(--dashboard-theme-btns-default-text-base);
+$btn-padding-y: 					$input-btn-padding-y;
+$btn-padding-x: 					$input-btn-padding-x;
+$btn-font-family: 					$input-btn-font-family;
+$btn-font-size: 					$input-btn-font-size;
+$btn-line-height: 					$input-btn-line-height;
+
+$btn-padding-y-sm: 					$input-btn-padding-y-sm;
+$btn-padding-x-sm: 					$input-btn-padding-x-sm;
+$btn-font-size-sm: 					$input-btn-font-size-sm;
+
+$btn-padding-y-lg: 					$input-btn-padding-y-lg;
+$btn-padding-x-lg: 					$input-btn-padding-x-lg;
+$btn-font-size-lg: 					$input-btn-font-size-lg;
+
+$btn-border-width: 					0;
+
+$btn-font-weight: 					var(--dashboard-font-weight-bold);
+$btn-box-shadow: 					none;
+$btn-focus-box-shadow: 				$input-btn-focus-box-shadow;
+$btn-disabled-opacity: 				1;
+$btn-active-box-shadow: 			$input-btn-focus-box-shadow;
+
+$btn-link-color: 					$link-color;
+$btn-link-hover-color: 				$link-hover-color;
+
+// Allows for customizing button radius independently from global border radius
+$btn-border-radius: 				var(--dashboard-border-radius-base);
+$btn-border-radius-sm: 				var(--dashboard-border-radius-base);
+$btn-border-radius-lg: 				var(--dashboard-border-radius-base);
+
+$btn-transition: 					none;
+// scss-docs-end: Buttons
+
+// scss-docs-start: Forms
+$form-text-margin-top: 				var(--dashboard-margin-small);
+$form-text-font-size: 				$input-btn-font-size-sm;
+$form-text-font-style: 				normal;
+$form-text-font-weight: 			$font-weight-base;
+$form-text-color: 					var(--dashboard-theme-text-main);
+
+$form-label-margin-bottom: 			var(--dashboard-margin-small);
+$form-label-font-size: 				$input-btn-font-size;
+$form-label-font-style: 			$form-text-font-style;
+$form-label-font-weight: 			$form-text-font-weight;
+$form-label-color: 					$form-text-color;
+
+$input-padding-y: 					$input-btn-padding-y;
+$input-padding-x: 					var(--dashboard-margin-base);
+$input-font-family: 				$input-btn-font-family;
+$input-font-size: 					$input-btn-font-size;
+$input-font-weight: 				$font-weight-base;
+$input-line-height: 				$input-btn-line-height;
+
+$input-padding-y-sm: 				$input-btn-padding-y-sm;
+$input-padding-x-sm: 				$input-padding-x;
+$input-font-size-sm: 				$input-btn-font-size-sm;
+$input-line-height-sm: 				var(--dashboard-font-line-height-small);
+
+$input-padding-y-lg: 				$input-btn-padding-y-lg;
+$input-padding-x-lg: 				$input-padding-x;
+$input-font-size-lg: 				$input-btn-font-size-lg;
+$input-line-height-lg: 				var(--dashboard-font-line-height-base);
+
+$input-bg: 							var(--dashboard-theme-elems-form-control-bg-base);
+$input-disabled-color: 				var(--dashboard-theme-elems-form-control-text-disabled);
+$input-disabled-bg: 				var(--dashboard-theme-elems-form-control-bg-disabled);
+$input-disabled-border-color: 		transparent;
+
+$input-color: 						var(--dashboard-theme-elems-form-control-text-base);
+$input-border-color: 				transparent;
+$input-border-width: 				0;
+$input-box-shadow: 					none;
+
+$input-border-radius: 				var(--dashboard-border-radius-base);
+$input-border-radius-sm: 			$input-border-radius;
+$input-border-radius-lg: 			$input-border-radius;
+
+$input-focus-bg: 					$input-bg;
+$input-focus-border-color: 			$input-border-color;
+$input-focus-color: 				$input-color;
+$input-focus-width: 				$input-border-width;
+$input-focus-box-shadow: 			$input-box-shadow;
+
+$input-placeholder-color: 			var(--dashboard-theme-text-extra);
+$input-plaintext-color: 			var(--dashboard-theme-text-main);
+
+$input-height: 						add(map.get($template-font, "size-base") * map.get($template-font, "line-height-base"), add(map.get($template-margin, "small") * 2, 0));
+$input-height-sm: 					add(map.get($template-font, "size-small") * map.get($template-font, "line-height-small"), add(map.get($template-margin, "small-extra") * 2, 0));
+$input-height-lg: 					add(map.get($template-font, "size-base") * map.get($template-font, "line-height-base"), add(map.get($template-margin, "base") * 2, 0));
+
+$input-transition: 					none;
+
+$form-color-width: 					$input-height;
+$form-color-width-sm: 				$input-height-sm;
+$form-color-width-lg: 				$input-height-lg;
+
+$form-check-input-width: 					18px;
+$form-check-min-height: 					$form-check-input-width;
+$form-check-padding-start: 					add($form-check-input-width, map.get($template-margin, "small"));
+$form-check-margin-bottom: 					var(--dashboard-margin-base);
+$form-check-label-cursor: 					pointer;
+
+$form-check-input-active-filter: 			brightness(90%);
+
+$form-check-input-bg: 						transparent;
+$form-check-input-border-color: 			var(--dashboard-theme-text-main);
+$form-check-input-border: 					2px solid $form-check-input-border-color;
+$form-check-input-border-radius: 			var(--dashboard-border-radius-base);
+$form-check-radio-border-radius: 			50%;
+$form-check-input-focus-border: 			$input-focus-border-color;
+$form-check-input-focus-box-shadow: 		$focus-ring-box-shadow;
+
+$form-check-input-checked-color: 			$component-active-color;
+$form-check-input-checked-bg: 				$component-active-color;
+$form-check-input-checked-border: 			$component-active-bg;
+
+$form-check-btn-check-disabled-opacity: 	$btn-disabled-opacity;
+$form-check-input-disabled-checked-color: 	var(--dashboard-theme-elems-form-control-text-disabled);
+$form-check-input-disabled-checked-bg: 		var(--dashboard-theme-btns-primary-text-disabled);
+$form-check-input-disabled-checked-border: 	var(--dashboard-theme-btns-primary-bg-disabled);
+
+$form-check-inline-margin-end: 				$form-check-margin-bottom;
+
+$form-switch-width: 				32px;
+$form-switch-padding-start: 		add($form-switch-width, map.get($template-margin, "small"));
+$form-switch-border-radius: 		$form-switch-width;
+$form-switch-transition: 			all .2s ease-in-out;
+$form-switch-focus-color: 			$input-focus-border-color;
+$form-switch-checked-color: 		$component-active-color;
+// scss-docs-end: Forms
+
+// scss-docs-start: Forms (alt)
+$alt-input-color: 					var(--dashboard-theme-elems-form-control-alt-text-base);
+$alt-input-bg: 						var(--dashboard-theme-elems-form-control-alt-bg-base);
+$alt-input-border-color: 			$input-border-color;
+
+$alt-input-focus-color: 			$alt-input-color;
+$alt-input-focus-bg: 				$alt-input-bg;
+$alt-input-focus-border-color: 		$alt-input-border-color;
+
+$alt-input-placeholder-color: 		$input-placeholder-color;
+
+$alt-input-disabled-color: 			var(--dashboard-theme-elems-form-control-alt-text-disabled);
+$alt-input-disabled-bg: 			var(--dashboard-theme-elems-form-control-alt-bg-disabled);
+$alt-input-disabled-border-color: 	$alt-input-border-color;
+// scss-docs-end: Forms (alt)
+
+// scss-docs-start: Navs
+$nav-link-padding-y: 				$input-btn-padding-y;
+$nav-link-padding-x: 				var(--dashboard-margin-large);
+$nav-link-font-size: 				$input-btn-font-size;
+$nav-link-color: 					$link-color;
+$nav-link-hover-color: 				$link-hover-color;
+$nav-link-transition: 				none;
+$nav-link-disabled-color: 			$input-disabled-color;
+$nav-link-focus-box-shadow: 		none;
+
+$nav-tabs-border-color: 			var(--dashboard-theme-btns-primary-bg-disabled);
+$nav-tabs-link-hover-border-color: 	var(--dashboard-theme-btns-primary-bg-disabled);
+$nav-tabs-link-active-color: 		var(--dashboard-theme-btns-secondary-text-base);
+$nav-tabs-link-active-bg: 			var(--dashboard-theme-btns-secondary-bg-base);
+$nav-tabs-link-active-border-color: $nav-tabs-link-active-bg;
+// scss-docs-end: Navs
+
+// scss-docs-start: Navbar
+$navbar-light-color: 				$nav-link-color;
+$navbar-light-hover-color: 			$nav-link-hover-color;
+$navbar-light-active-color: 		$nav-link-color;
+$navbar-light-disabled-color: 		$nav-link-disabled-color;
+
+$navbar-dark-color: 				$nav-link-color;
+$navbar-dark-hover-color: 			$nav-link-hover-color;
+$navbar-dark-active-color: 			$nav-link-color;
+$navbar-dark-disabled-color: 		$nav-link-disabled-color;
+// scss-docs-start: Navbar
+
+// scss-docs-start: Dropdowns
+$dropdown-min-width: 				var(--dashboard-size-dropdown-width-min);
+$dropdown-padding-x: 				0;
+$dropdown-padding-y: 				var(--dashboard-margin-small);
+$dropdown-font-size: 				$font-size-base;
+$dropdown-color: 					var(--dashboard-theme-elems-tooltip-text-base);
+$dropdown-bg: 						var(--dashboard-theme-elems-tooltip-bg-base);
+$dropdown-border-color: 			transparent;
+$dropdown-border-radius: 			var(--dashboard-border-radius-base);
+$dropdown-border-width: 			0;
+$dropdown-box-shadow: 				none;
+// scss-docs-end: Dropdowns
+
+// scss-docs-start: Tooltips
+$tooltip-font-size: 				var(--dashboard-font-size-small);
+$tooltip-max-width: 				var(--dashboard-size-dropdown-width-max);
+$tooltip-color: 					var(--dashboard-theme-elems-tooltip-text-base);
+$tooltip-bg: 						var(--dashboard-theme-elems-tooltip-bg-base);
+$tooltip-border-radius: 			var(--dashboard-border-radius-base);
+$tooltip-opacity: 					.9;
+$tooltip-padding-y: 				var(--dashboard-margin-base);
+$tooltip-padding-x: 				var(--dashboard-margin-base);
+$tooltip-margin: 					null; // TODO: remove this in v6
+
+$tooltip-arrow-width: 				var(--dashboard-margin-large);
+$tooltip-arrow-height: 				var(--dashboard-margin-small);
+$tooltip-arrow-color: 				null; // Deprecated in Bootstrap 5.2.0 for CSS variables
+
+// Form tooltips must come after regular tooltips
+$form-feedback-tooltip-padding-y: 		$tooltip-padding-y;
+$form-feedback-tooltip-padding-x: 		$tooltip-padding-x;
+$form-feedback-tooltip-font-size: 		$tooltip-font-size;
+$form-feedback-tooltip-line-height: 	null;
+$form-feedback-tooltip-opacity: 		$tooltip-opacity;
+$form-feedback-tooltip-border-radius: 	$tooltip-border-radius;
+// scss-docs-end: Tooltips
+
+// scss-docs-start: Modals
+$modal-inner-padding: 					var(--dashboard-margin-large);
+
+$modal-footer-margin-between: 			var(--dashboard-margin-small-extra);
+
+$modal-dialog-margin: 					map.get($template-grid, "padding");
+$modal-dialog-margin-y-sm-up: 			$modal-dialog-margin;
+
+$modal-title-line-height: 				var(--dashboard-font-line-height-h2);
+
+$modal-content-color: 					var(--dashboard-theme-text-main);
+$modal-content-bg: 						var(--dashboard-theme-widget-first);
+$modal-content-border-color: 			transparent;
+$modal-content-border-width: 			0px;
+$modal-content-border-radius: 			var(--dashboard-border-radius-large);
+$modal-content-inner-border-radius: 	subtract($modal-content-border-radius, $modal-content-border-width);
+$modal-content-box-shadow-xs: 			$box-shadow-sm;
+$modal-content-box-shadow-sm-up: 		$box-shadow;
+
+$modal-backdrop-bg: 					var(--dashboard-color-other-grey-700);
+$modal-backdrop-opacity: 				.5;
+
+$modal-header-border-color: 			$modal-content-border-color;
+$modal-header-border-width: 			$modal-content-border-width;
+$modal-header-padding-y: 				$modal-inner-padding;
+$modal-header-padding-x: 				$modal-inner-padding;
+$modal-header-padding: 					$modal-header-padding-y $modal-header-padding-x; // Keep this for backwards compatibility
+
+$modal-footer-bg: 						transparent;
+$modal-footer-border-color: 			$modal-header-border-color;
+$modal-footer-border-width: 			$modal-header-border-width;
+
+$modal-sm: 								600px;
+$modal-md: 								1220px;
+$modal-lg: 								1840px;
+$modal-xl: 								1900px;
+
+$modal-fade-transform: 					translate(0, -50px);
+$modal-show-transform: 					none;
+$modal-transition: 						transform .3s ease-out;
+$modal-scale-transform: 				scale(1.02);
+// scss-docs-end: Modals
+
+// scss-docs-start: Alerts
+$alert-padding-y: 						map.get($template-margin, "small");
+$alert-padding-x: 						map.get($template-margin, "base");
+$alert-margin-bottom: 					0;
+$alert-border-radius: 					var(--dashboard-border-radius-large);
+$alert-link-font-weight: 				var(--dashboard-font-weight-bold);
+$alert-border-width: 					2px;
+$alert-dismissible-padding-r: 			(map.get($template-margin, "base") * 3) + map.get($template-margin, "small");
+// scss-docs-end: Alerts
+
+// scss-docs-start: Progress bars
+$progress-height: 						28px;
+$progress-font-size: 					$font-size-sm;
+$progress-bg: 							var(--dashboard-color-primary-blue-active-rgb);
+$progress-border-radius: 				($progress-height * 0.5);
+$progress-box-shadow: 					var(--#{$prefix}box-shadow-inset);
+$progress-bar-color: 					var(--dashboard-color-primary-white);
+$progress-bar-bg: 						var(--dashboard-color-primary-blue-active-rgb);
+$progress-bar-animation-timing: 		1s linear infinite;
+$progress-bar-transition: 				width .6s ease;
+// scss-docs-end: Progress bars
+
+// scss-docs-start: Breadcrumbs
+$breadcrumb-font-size: 					$font-size-base;
+$breadcrumb-padding-y: 					0;
+$breadcrumb-padding-x: 					0;
+$breadcrumb-item-padding-x: 			var(--dashboard-margin-small);
+$breadcrumb-margin-bottom: 				0;
+$breadcrumb-bg: 						transparent;
+$breadcrumb-divider-color: 				var(--dashboard-theme-elems-tooltip-text-base);
+$breadcrumb-active-color: 				var(--dashboard-theme-elems-tooltip-text-base);
+$breadcrumb-divider: 					quote("\f105");
+$breadcrumb-divider-flipped: 			$breadcrumb-divider;
+$breadcrumb-border-radius: 				var(--dashboard-border-radius-none);
+// scss-docs-end: Breadcrumbs
+
+// scss-docs-start: Offcanvas
+$offcanvas-padding-y: 					0;
+$offcanvas-padding-x: 					0;
+$offcanvas-horizontal-width: 			445px;
+$offcanvas-vertical-height: 			30vh;
+$offcanvas-transition-duration: 		.3s;
+$offcanvas-border-color: 				transparent;
+$offcanvas-border-width: 				0px;
+$offcanvas-title-line-height: 			$modal-title-line-height;
+$offcanvas-bg-color: 					transparent;
+$offcanvas-color: 						var(--dashboard-theme-text-main);
+$offcanvas-box-shadow: 					none;
+$offcanvas-backdrop-bg: 				transparent;
+$offcanvas-backdrop-opacity: 			0;
+// scss-docs-end: Offcanvas
+
+// scss-docs-start: Code
+$code-font-size: 					$small-font-size;
+// scss-docs-end: Code

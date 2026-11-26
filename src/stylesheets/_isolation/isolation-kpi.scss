@@ -1,0 +1,198 @@
+/* Cтили для карточки KPI */
+.trend {
+	display: inline-block;
+	font-size: var(--dashboard-font-size-base);
+	font-weight: var(--dashboard-font-weight-bold);
+	line-height: var(--dashboard-font-line-height-base);
+	margin: 0 var(--dashboard-margin-small-extra);
+	user-select: none;
+
+	&:not(.colored-bg) {
+		.fa {
+			color: var(--dashboard-color-other-grey-300);
+		}
+
+		&.trend-up .fa {
+			color: var(--dashboard-color-status-green);
+		}
+
+		&.trend-down .fa {
+			color: var(--dashboard-color-status-red);
+		}
+
+		&.trend-none.colored-empty .fa {
+			color: var(--dashboard-color-status-yellow);
+		}
+	}
+
+	&.trend--action {
+		cursor: pointer;
+	}
+
+	&.colored-bg {
+		margin-top: -2px;
+		margin-bottom: -2px;
+		padding: 2px var(--dashboard-margin-base);
+		color: var(--dashboard-color-other-grey-700);
+		background-color: var(--dashboard-color-other-grey-300);
+		border-radius: var(--dashboard-border-radius-large);
+
+		&.trend-up {
+			color: var(--dashboard-color-secondary-green-700);
+			background-color: var(--dashboard-color-secondary-green-300);
+		}
+
+		&.trend-down {
+			color: var(--dashboard-color-status-red);
+			background-color: var(--dashboard-color-other-red-300);
+		}
+
+		&.trend-none.colored-empty {
+			color: var(--dashboard-color-secondary-orange-700);
+			background-color: var(--dashboard-color-secondary-orange-300);
+		}
+	}
+
+	.fa {
+		display: inline-block;
+		width: var(--dashboard-font-size-base);
+		line-height: inherit;
+		text-align: center;
+		vertical-align: top;
+		padding-right: var(--dashboard-margin-small-extra);
+	}
+}
+
+.widget-kpi {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: var(--dashboard-margin-small-extra);
+	font-size: var(--dashboard-font-size-base);
+	line-height: var(--dashboard-font-line-height-base);
+
+	&.direction-reverse {
+		flex-direction: column-reverse;
+
+		.widget-kpi-number.direction-column {
+			flex-direction: column-reverse;
+		}
+	}
+
+	+ .widget-kpi {
+		margin-top: var(--dashboard-margin-large-extra);
+	}
+
+	.widget-kpi-number {
+		display: flex;
+		flex-wrap: nowrap;
+		align-items: center;
+		width: 100%;
+
+		&__val {
+			flex: 0 0 auto;
+			font-size: var(--dashboard-font-size-h1);
+			font-weight: var(--dashboard-font-weight-bold);
+			line-height: var(--dashboard-font-line-height-h1);
+			margin-right: var(--dashboard-margin-small-extra);
+
+			&.size-lg {
+				font-size: var(--dashboard-font-size-x2);
+				line-height: var(--dashboard-font-line-height-x2);
+			}
+
+			&.size-sm {
+				font-size: var(--dashboard-font-size-h2);
+				line-height: var(--dashboard-font-line-height-h2);
+			}
+
+			&.size-xs {
+				font-size: var(--dashboard-font-size-h3);
+				line-height: var(--dashboard-font-line-height-h3);
+			}
+		}
+
+		&__trend {
+			flex: 1 1 auto;
+			margin: auto 0;
+
+			.trend.colored-bg {
+				margin-top: 0;
+				margin-bottom: 0;
+			}
+		}
+
+		&.direction-column {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: var(--dashboard-margin-small-extra);
+
+			.trend {
+				margin-left: 0;
+				margin-right: 0;
+			}
+		}
+	}
+
+	.widget-kpi-label {
+		display: flex;
+		align-items: center;
+		gap: var(--dashboard-margin-small);
+
+		&__val {
+			flex: 1 1 auto;
+			word-break: break-word;
+		}
+
+		.widget-kpi-addit {
+			flex: 0 0 auto;
+		}
+	}
+
+	.widget-kpi-addit {
+		&--action {
+			cursor: pointer !important;
+		}
+
+		&--status {
+			width: 20px;
+			height: 20px;
+			background-color: var(--dashboard-color-other-grey-300);
+			border-radius: 50%;
+		}
+
+		&--icon {
+			@extend .btn;
+			@extend .btn-icon;
+			@extend .btn-secondary;
+			cursor: default;
+		}
+
+		&--badge {
+			font-weight: var(--dashboard-font-weight-medium);
+			padding: 2px var(--dashboard-margin-base);
+			color: var(--dashboard-color-primary-white);
+			background-color: var(--dashboard-color-other-grey-300);
+			border-radius: var(--dashboard-border-radius-small);
+		}
+
+		&--badge-empty {
+			display: none;
+		}
+
+		&.state-up {
+			color: var(--dashboard-color-primary-white);
+			background-color: var(--dashboard-color-status-green);
+		}
+
+		&.state-down {
+			color: var(--dashboard-color-primary-white);
+			background-color: var(--dashboard-color-status-red);
+		}
+
+		&.state-none.colored-empty {
+			color: var(--dashboard-color-primary-white);
+			background-color: var(--dashboard-color-status-yellow);
+		}
+	}
+}

@@ -1,0 +1,209 @@
+@use "sass:map";
+
+.va-widget.va-widget--calendar {
+	.va-date-filter-container {
+		.datepicker-inline {
+			&, .datepicker, .datepicker.active {
+				display: none !important;
+			}
+		}
+	}
+
+	&:not(.va-widget--custom-input) {
+		&:not(.va-widget--calendar-alt) {
+			.va-widget-body-container .va-date-filter-container .va-date-filter {
+				@include form-control-alt(true);
+			}
+		}
+
+		&:not(.va-widget--custom).va-widget--calendar-inline {
+			@include isolation-widget-inline();
+			@include isolation-widget-label-calendar-classes(
+				$pixel: ("min": 50, "max": 500, "step": 5),
+				$percent: ("min": 25, "max": 75, "step": 5)
+			);
+
+			.va-date-filter-container {
+				> i {
+					left: auto !important;
+					right: 0 !important;
+
+					+ .va-date-filter {
+						padding-right: add($input-height, map.get($template-margin, "small-extra")) !important;
+					}
+				}
+
+				.va-date-filter {
+					text-align: right !important;
+					padding-left: add((100 / 3 * 1%), var(--dashboard-margin-base)) !important;
+				}
+			}
+		}
+
+		.va-widget-header-container, .va-widget-body-container {
+			background-color: transparent !important;
+			border-radius: 0 !important;
+		}
+
+		.va-widget-header-container {
+			height: auto !important;
+			min-height: auto !important;
+
+			.va-widget-header {
+				color: var(--dashboard-theme-text-main) !important;
+			}
+		}
+
+		.va-widget-body-container {
+			.va-date-filter-container {
+				position: relative;
+
+				> i {
+					transform: none !important;
+					pointer-events: none;
+					position: absolute;
+					display: inline-block;
+					width: $input-height;
+					height: $input-height;
+					top: 0 !important;
+					left: 0 !important;
+					right: auto !important;
+					font-size: $input-font-size !important;
+					line-height: $input-line-height !important;
+					text-align: center;
+					color: inherit !important;
+					padding: $input-padding-y !important;
+					box-sizing: border-box;
+
+					+ .va-date-filter {
+						padding-left: add($input-height, map.get($template-margin, "small-extra")) !important;
+					}
+				}
+
+				.va-date-filter {
+					@include form-control(true);
+				}
+			}
+		}
+	}
+}
+
+[data-vc="calendar"] {
+	[data-vc-arrow] {
+		@extend .btn-secondary;
+	}
+
+	.vc-row-controls, .vc-row-presets {
+		display: flex;
+		flex-direction: row;
+		gap: var(--dashboard-margin-base);
+	}
+
+	.vc-wrapper-controls {
+		width: 292px;
+
+		.vc-header--controls {
+			width: 100%;
+			margin-bottom: var(--dashboard-margin-base);
+
+			&, .icon-group {
+				display: flex;
+			}
+			
+			.icon-group {
+				flex: 0 0 auto;
+				gap: var(--dashboard-margin-base);
+				margin-right: var(--dashboard-margin-base);
+				padding-right: var(--dashboard-margin-base);
+				border-right: 1px solid var(--dashboard-theme-btns-primary-bg-disabled);
+			}
+
+			.vc-header {
+				flex: 1 1 auto;
+				margin-bottom: 0;
+			}
+		}
+	}
+
+	.vc-row-presets {
+		width: 422px;
+
+		.vc-col-presets {
+			flex: 0 0 auto;
+			flex-direction: column;
+			width: 130px;
+
+			&, .icon-group {
+				display: flex;
+				gap: var(--dashboard-margin-base);
+			}
+
+			ul {
+				width: 100%;
+				list-style: none !important;
+				margin: 0 !important;
+				padding: 0 !important;
+			}
+
+			.icon-group {
+				justify-content: center;
+			}
+
+			.radio {
+				position: relative;
+
+				&, label {
+					width: 100%;
+				}
+
+				input {
+					position: absolute;
+					top: 0;
+					left: 0;
+					opacity: 0;
+					visibility: hidden;
+
+					&:not(:checked) + label {
+						@extend .btn-transparent !optional;
+					}
+
+					&:checked + label {
+						@extend .btn-secondary;
+					}
+
+					+ label {
+						@extend .btn;
+					}
+				}
+			}
+		}
+
+		.vc-col-calendar {
+			display: flex;
+			flex: 1 1 auto;
+			flex-direction: column;
+		}
+	}
+
+	.vc-info {
+		font-size: var(--dashboard-font-size-small);
+		line-height: var(--dashboard-font-line-height-small);
+		text-align: center;
+		margin-top: var(--dashboard-margin-base);
+		padding-top: var(--dashboard-margin-base);
+		border-top: 1px solid var(--dashboard-theme-btns-primary-bg-disabled);
+
+		.icon-group {
+			> * {
+				font-size: inherit;
+				line-height: inherit;
+				vertical-align: top;
+			}
+
+			.icon, .fa {
+				color: var(--dashboard-color-status-yellow);
+				margin-right: var(--dashboard-margin-small);
+			}
+		}
+	}
+}
